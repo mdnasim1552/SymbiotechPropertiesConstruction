@@ -1,0 +1,1202 @@
+# Copyright (C) 2026 The Premium Homes Ltd
+# This file is distributed under the Proprietary.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-03T10:27:37+06:00\n"
+"Project-Id-Version: Premium Homes 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/premiumhomes\n"
+"X-Domain: premiumhomes\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Premium Homes"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "http://localhost:8080/premiumhomes"
+msgstr ""
+
+#. Description of the theme
+#: style.css:5
+msgid "Custom real estate theme — projects with filters, project pages with gallery, floor plans and progress, consultation leads, team, reviews, FAQ and wishlist."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "The Premium Homes Ltd"
+msgstr ""
+
+#: 404.php:8
+msgid "This page could not be found"
+msgstr ""
+
+#: 404.php:9
+msgid "The page may have moved. Browse our projects or go back to the homepage."
+msgstr ""
+
+#: 404.php:11
+msgid "View projects"
+msgstr ""
+
+#: 404.php:12
+#: inc/customizer.php:31
+msgid "Homepage"
+msgstr ""
+
+#: archive-project.php:13
+#: footer.php:52
+msgid "projects"
+msgstr ""
+
+#: archive-project.php:14
+#: archive-project.php:17
+#: footer.php:44
+#: inc/helpers.php:259
+#: inc/post-types.php:12
+#: single-project.php:48
+msgid "Projects"
+msgstr ""
+
+#: archive-project.php:16
+#: front-page.php:95
+msgid "Our projects"
+msgstr ""
+
+#: archive-project.php:22
+msgid "Residential and commercial projects across Dhaka — filter by location, status or type."
+msgstr ""
+
+#. translators: %d: number of projects
+#: archive-project.php:34
+#, php-format
+msgid "%d project found"
+msgid_plural "%d projects found"
+msgstr[0] ""
+msgstr[1] ""
+
+#: archive-project.php:36
+msgid "Clear filters"
+msgstr ""
+
+#: archive-project.php:50
+msgid "No projects match your search"
+msgstr ""
+
+#: archive-project.php:51
+msgid "Try another location or status — or ask us and we will tell you about upcoming projects first."
+msgstr ""
+
+#: archive-project.php:52
+msgid "Ask an advisor"
+msgstr ""
+
+#: footer.php:8
+msgid "Ready to find your dream home?"
+msgstr ""
+
+#: footer.php:9
+msgid "Talk to our property advisors — free consultation, site visits and transparent pricing."
+msgstr ""
+
+#: footer.php:12
+#: footer.php:90
+#: header.php:53
+#: header.php:63
+msgid "Book a consultation"
+msgstr ""
+
+#: footer.php:31
+msgid "Quick links"
+msgstr ""
+
+#. Template Name of the theme
+#: footer.php:56
+#: single-project.php:95
+#: templates/progress.php:3
+msgid "Construction progress"
+msgstr ""
+
+#. Template Name of the theme
+#: footer.php:61
+#: inc/helpers.php:265
+#: templates/contact.php:3
+msgid "Contact"
+msgstr ""
+
+#: footer.php:73
+msgid "All rights reserved."
+msgstr ""
+
+#: footer.php:75
+msgid "Privacy policy"
+msgstr ""
+
+#: footer.php:83
+#: templates/faq.php:40
+msgid "Call us"
+msgstr ""
+
+#: footer.php:88
+#: footer.php:97
+msgid "Close"
+msgstr ""
+
+#: footer.php:89
+#: front-page.php:173
+msgid "Free consultation"
+msgstr ""
+
+#: footer.php:91
+msgid "Leave your number and a property advisor will call you back within one working day."
+msgstr ""
+
+#: footer.php:96
+msgid "Image viewer"
+msgstr ""
+
+#: footer.php:98
+msgid "Previous image"
+msgstr ""
+
+#: footer.php:100
+msgid "Next image"
+msgstr ""
+
+#: front-page.php:22
+msgid "Featured projects"
+msgstr ""
+
+#: front-page.php:39
+msgid "View project"
+msgstr ""
+
+#: front-page.php:40
+#: single-project.php:59
+msgid "Book a site visit"
+msgstr ""
+
+#: front-page.php:59
+msgid "Previous slide"
+msgstr ""
+
+#: front-page.php:61
+msgid "Next slide"
+msgstr ""
+
+#: front-page.php:73
+msgid "Welcome"
+msgstr ""
+
+#: front-page.php:76
+msgid "More about us"
+msgstr ""
+
+#: front-page.php:96
+msgid "Homes designed for better living"
+msgstr ""
+
+#: front-page.php:100
+msgid "All"
+msgstr ""
+
+#: front-page.php:113
+msgid "No projects in this category yet."
+msgstr ""
+
+#: front-page.php:115
+msgid "View all projects"
+msgstr ""
+
+#: front-page.php:130
+#: templates/reviews.php:18
+msgid "Client reviews"
+msgstr ""
+
+#: front-page.php:131
+msgid "What our homeowners say"
+msgstr ""
+
+#: front-page.php:134
+msgid "Previous reviews"
+msgstr ""
+
+#: front-page.php:135
+msgid "Next reviews"
+msgstr ""
+
+#: front-page.php:155
+msgid "Insights"
+msgstr ""
+
+#: front-page.php:156
+msgid "Guides for home buyers"
+msgstr ""
+
+#: front-page.php:158
+msgid "All articles"
+msgstr ""
+
+#: front-page.php:174
+msgid "Let’s find the right home for your family"
+msgstr ""
+
+#: front-page.php:175
+msgid "Tell us what you are looking for. Our advisors will share available units, prices and payment plans — and arrange a site visit at your convenience."
+msgstr ""
+
+#: front-page.php:177
+msgid "Flexible instalment plans"
+msgstr ""
+
+#: front-page.php:178
+msgid "Home loan assistance"
+msgstr ""
+
+#: front-page.php:179
+msgid "Free site visit with transport"
+msgstr ""
+
+#: header.php:12
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:17
+#: inc/customizer.php:18
+#: templates/contact.php:15
+msgid "Hotline"
+msgstr ""
+
+#: header.php:36
+msgid "Your dream home awaits"
+msgstr ""
+
+#: header.php:41
+msgid "Main"
+msgstr ""
+
+#. Template Name of the theme
+#: header.php:59
+#: templates/wishlist.php:3
+msgid "Wishlist"
+msgstr ""
+
+#: header.php:64
+msgid "Open menu"
+msgstr ""
+
+#: inc/customizer.php:12
+msgid "Premium Homes settings"
+msgstr ""
+
+#: inc/customizer.php:17
+msgid "Contact details"
+msgstr ""
+
+#: inc/customizer.php:19
+msgid "WhatsApp number (with country code)"
+msgstr ""
+
+#: inc/customizer.php:20
+#: inc/leads.php:115
+#: inc/leads.php:166
+#: inc/leads.php:275
+#: templates/contact.php:17
+msgid "Email"
+msgstr ""
+
+#: inc/customizer.php:21
+msgid "Office address"
+msgstr ""
+
+#: inc/customizer.php:22
+#: templates/contact.php:18
+msgid "Office hours"
+msgstr ""
+
+#: inc/customizer.php:23
+msgid "Send new leads to (email)"
+msgstr ""
+
+#: inc/customizer.php:25
+msgid "Social links"
+msgstr ""
+
+#: inc/customizer.php:32
+msgid "Intro heading"
+msgstr ""
+
+#: inc/customizer.php:33
+msgid "Intro text"
+msgstr ""
+
+#: inc/customizer.php:34
+msgid "Stat 1 number"
+msgstr ""
+
+#: inc/customizer.php:35
+msgid "Stat 1 label"
+msgstr ""
+
+#: inc/customizer.php:36
+msgid "Stat 2 number"
+msgstr ""
+
+#: inc/customizer.php:37
+msgid "Stat 2 label"
+msgstr ""
+
+#: inc/customizer.php:38
+msgid "Stat 3 number"
+msgstr ""
+
+#: inc/customizer.php:39
+msgid "Stat 3 label"
+msgstr ""
+
+#: inc/customizer.php:40
+msgid "Stat 4 number"
+msgstr ""
+
+#: inc/customizer.php:41
+msgid "Stat 4 label"
+msgstr ""
+
+#: inc/helpers.php:99
+msgid "Language"
+msgstr ""
+
+#: inc/helpers.php:137
+msgid "Cr"
+msgstr ""
+
+#: inc/helpers.php:141
+msgid "Lac"
+msgstr ""
+
+#: inc/helpers.php:258
+#: inc/helpers.php:278
+msgid "Home"
+msgstr ""
+
+#. Template Name of the theme
+#: inc/helpers.php:260
+#: templates/about.php:3
+msgid "About"
+msgstr ""
+
+#. Template Name of the theme
+#: inc/helpers.php:261
+#: inc/post-types.php:47
+#: templates/team.php:3
+msgid "Team"
+msgstr ""
+
+#: inc/helpers.php:262
+#: index.php:15
+#: single.php:14
+msgid "Blog"
+msgstr ""
+
+#. Template Name of the theme
+#: inc/helpers.php:263
+#: inc/post-types.php:62
+#: templates/reviews.php:3
+msgid "Reviews"
+msgstr ""
+
+#. Template Name of the theme
+#: inc/helpers.php:264
+#: inc/post-types.php:77
+#: templates/faq.php:3
+msgid "FAQ"
+msgstr ""
+
+#: inc/helpers.php:277
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/leads.php:11
+msgid "New"
+msgstr ""
+
+#: inc/leads.php:12
+msgid "Contacted"
+msgstr ""
+
+#: inc/leads.php:13
+msgid "Site visit booked"
+msgstr ""
+
+#: inc/leads.php:14
+msgid "Booked / sold"
+msgstr ""
+
+#: inc/leads.php:15
+msgid "Not interested"
+msgstr ""
+
+#: inc/leads.php:41
+msgid "Enquiry not sent"
+msgstr ""
+
+#: inc/leads.php:44
+#: template-parts/lead-form.php:60
+msgid "Thank you! Our team will call you shortly."
+msgstr ""
+
+#: inc/leads.php:47
+msgid "Your session expired. Please reload the page and try again."
+msgstr ""
+
+#: inc/leads.php:62
+#: inc/setup.php:53
+msgid "Please enter your name."
+msgstr ""
+
+#: inc/leads.php:66
+#: inc/setup.php:54
+msgid "Please enter a valid phone number."
+msgstr ""
+
+#: inc/leads.php:69
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: inc/leads.php:80
+msgid "Too many requests. Please call us or try again in a few minutes."
+msgstr ""
+
+#: inc/leads.php:91
+#: inc/setup.php:49
+msgid "Something went wrong. Please call us instead."
+msgstr ""
+
+#: inc/leads.php:111
+msgid "New enquiry from the website"
+msgstr ""
+
+#: inc/leads.php:113
+#: inc/leads.php:273
+msgid "Name"
+msgstr ""
+
+#: inc/leads.php:114
+#: inc/leads.php:274
+#: template-parts/lead-form.php:35
+msgid "Phone"
+msgstr ""
+
+#: inc/leads.php:116
+#: inc/leads.php:165
+#: inc/leads.php:276
+#: inc/post-types.php:13
+msgid "Project"
+msgstr ""
+
+#: inc/leads.php:117
+#: inc/leads.php:277
+msgid "Message"
+msgstr ""
+
+#: inc/leads.php:119
+msgid "Page"
+msgstr ""
+
+#: inc/leads.php:123
+#, php-format
+msgid "New enquiry: %s"
+msgstr ""
+
+#: inc/leads.php:164
+msgid "Name / phone"
+msgstr ""
+
+#: inc/leads.php:167
+#: inc/leads.php:292
+#: inc/post-types.php:29
+#: template-parts/project-filter.php:22
+msgid "Status"
+msgstr ""
+
+#: inc/leads.php:168
+#: inc/leads.php:279
+msgid "Received"
+msgstr ""
+
+#: inc/leads.php:196
+msgid "All statuses"
+msgstr ""
+
+#: inc/leads.php:222
+msgid "Export CSV"
+msgstr ""
+
+#: inc/leads.php:228
+msgid "Not allowed."
+msgstr ""
+
+#: inc/leads.php:263
+msgid "Enquiry"
+msgstr ""
+
+#: inc/leads.php:264
+msgid "Follow-up"
+msgstr ""
+
+#: inc/leads.php:278
+msgid "Sent from"
+msgstr ""
+
+#: inc/leads.php:297
+msgid "Notes"
+msgstr ""
+
+#: inc/leads.php:299
+msgid "Save"
+msgstr ""
+
+#: inc/leads.php:301
+msgid "Move to Trash"
+msgstr ""
+
+#: inc/meta-boxes.php:12
+msgid "Project details"
+msgstr ""
+
+#: inc/meta-boxes.php:14
+msgid "Tagline"
+msgstr ""
+
+#: inc/meta-boxes.php:15
+msgid "Full address"
+msgstr ""
+
+#: inc/meta-boxes.php:16
+#: single-project.php:23
+msgid "Land size"
+msgstr ""
+
+#: inc/meta-boxes.php:17
+#: single-project.php:24
+msgid "Floors"
+msgstr ""
+
+#: inc/meta-boxes.php:18
+#: single-project.php:25
+msgid "Total units"
+msgstr ""
+
+#: inc/meta-boxes.php:19
+#: single-project.php:26
+msgid "Apartment size"
+msgstr ""
+
+#: inc/meta-boxes.php:20
+#: single-project.php:27
+msgid "Bedrooms"
+msgstr ""
+
+#: inc/meta-boxes.php:21
+#: single-project.php:28
+msgid "Parking"
+msgstr ""
+
+#: inc/meta-boxes.php:22
+msgid "Starting price (BDT)"
+msgstr ""
+
+#: inc/meta-boxes.php:22
+msgid "Leave empty to show \"Price on request\"."
+msgstr ""
+
+#: inc/meta-boxes.php:23
+#: single-project.php:29
+msgid "Handover"
+msgstr ""
+
+#: inc/meta-boxes.php:24
+msgid "Construction progress (%)"
+msgstr ""
+
+#: inc/meta-boxes.php:25
+msgid "Show in homepage slider"
+msgstr ""
+
+#: inc/meta-boxes.php:26
+msgid "YouTube video URL"
+msgstr ""
+
+#: inc/meta-boxes.php:27
+msgid "Map location"
+msgstr ""
+
+#: inc/meta-boxes.php:27
+msgid "Coordinates or a search text for Google Maps."
+msgstr ""
+
+#: inc/meta-boxes.php:28
+msgid "Amenities (one per line)"
+msgstr ""
+
+#: inc/meta-boxes.php:29
+msgid "Photo gallery"
+msgstr ""
+
+#: inc/meta-boxes.php:30
+#: single-project.php:36
+#: single-project.php:122
+msgid "Floor plans"
+msgstr ""
+
+#: inc/meta-boxes.php:34
+msgid "Team member details"
+msgstr ""
+
+#: inc/meta-boxes.php:36
+msgid "Designation"
+msgstr ""
+
+#: inc/meta-boxes.php:37
+msgid "LinkedIn URL"
+msgstr ""
+
+#: inc/meta-boxes.php:41
+msgid "Review details"
+msgstr ""
+
+#: inc/meta-boxes.php:43
+msgid "Client info"
+msgstr ""
+
+#: inc/meta-boxes.php:44
+msgid "Rating (1–5)"
+msgstr ""
+
+#: inc/meta-boxes.php:106
+msgid "Select images"
+msgstr ""
+
+#: inc/meta-boxes.php:107
+msgid "Clear"
+msgstr ""
+
+#: inc/meta-boxes.php:197
+msgid "From"
+msgstr ""
+
+#: inc/meta-boxes.php:198
+msgid "Progress"
+msgstr ""
+
+#: inc/post-types.php:14
+msgid "Add new project"
+msgstr ""
+
+#: inc/post-types.php:15
+msgid "Edit project"
+msgstr ""
+
+#: inc/post-types.php:16
+msgid "All projects"
+msgstr ""
+
+#: inc/post-types.php:17
+msgid "Search projects"
+msgstr ""
+
+#: inc/post-types.php:29
+msgid "Project status"
+msgstr ""
+
+#: inc/post-types.php:30
+msgid "Locations"
+msgstr ""
+
+#: inc/post-types.php:30
+#: single-project.php:39
+#: single-project.php:162
+#: template-parts/project-filter.php:21
+msgid "Location"
+msgstr ""
+
+#: inc/post-types.php:31
+msgid "Project types"
+msgstr ""
+
+#: inc/post-types.php:31
+#: template-parts/project-filter.php:23
+msgid "Type"
+msgstr ""
+
+#: inc/post-types.php:48
+msgid "Team member"
+msgstr ""
+
+#: inc/post-types.php:49
+msgid "Add team member"
+msgstr ""
+
+#: inc/post-types.php:50
+msgid "Edit team member"
+msgstr ""
+
+#: inc/post-types.php:57
+#: inc/post-types.php:111
+msgid "Full name"
+msgstr ""
+
+#: inc/post-types.php:63
+msgid "Review"
+msgstr ""
+
+#: inc/post-types.php:64
+msgid "Add review"
+msgstr ""
+
+#: inc/post-types.php:65
+msgid "Edit review"
+msgstr ""
+
+#: inc/post-types.php:76
+msgid "FAQs"
+msgstr ""
+
+#: inc/post-types.php:78
+msgid "Add question"
+msgstr ""
+
+#: inc/post-types.php:79
+msgid "Edit question"
+msgstr ""
+
+#: inc/post-types.php:90
+msgid "Leads"
+msgstr ""
+
+#: inc/post-types.php:91
+msgid "Lead"
+msgstr ""
+
+#: inc/post-types.php:92
+msgid "Lead details"
+msgstr ""
+
+#: inc/post-types.php:93
+msgid "Search leads"
+msgstr ""
+
+#: inc/post-types.php:94
+msgid "No leads yet."
+msgstr ""
+
+#: inc/post-types.php:112
+msgid "Client name"
+msgstr ""
+
+#: inc/post-types.php:113
+msgid "Question"
+msgstr ""
+
+#: inc/post-types.php:114
+msgid "Project name"
+msgstr ""
+
+#: inc/setup.php:26
+msgid "Primary menu"
+msgstr ""
+
+#: inc/setup.php:27
+msgid "Footer menu"
+msgstr ""
+
+#: inc/setup.php:48
+msgid "Sending…"
+msgstr ""
+
+#: inc/setup.php:50
+msgid "Your wishlist is empty. Tap the heart on any project to save it here."
+msgstr ""
+
+#: inc/setup.php:51
+msgid "Saved to wishlist"
+msgstr ""
+
+#: inc/setup.php:52
+#: single-project.php:60
+msgid "Save to wishlist"
+msgstr ""
+
+#: inc/setup.php:55
+msgid "Slide"
+msgstr ""
+
+#: index.php:10
+#, php-format
+msgid "Search results for “%s”"
+msgstr ""
+
+#: index.php:20
+msgid "Guides, market insights and news for home buyers in Bangladesh."
+msgstr ""
+
+#: index.php:35
+msgid "Nothing found"
+msgstr ""
+
+#: index.php:36
+msgid "Try a different search."
+msgstr ""
+
+#: single-project.php:30
+msgid "Starting price"
+msgstr ""
+
+#: single-project.php:34
+#: single-project.php:89
+msgid "Overview"
+msgstr ""
+
+#: single-project.php:35
+#: single-project.php:105
+msgid "Gallery"
+msgstr ""
+
+#: single-project.php:37
+#: single-project.php:141
+msgid "Amenities"
+msgstr ""
+
+#: single-project.php:38
+msgid "Video"
+msgstr ""
+
+#: single-project.php:66
+msgid "Project sections"
+msgstr ""
+
+#: single-project.php:99
+msgid "complete"
+msgstr ""
+
+#: single-project.php:99
+#, php-format
+msgid "Expected handover: %s"
+msgstr ""
+
+#: single-project.php:113
+#, php-format
+msgid "%1$s photo %2$d"
+msgstr ""
+
+#: single-project.php:152
+msgid "Video tour"
+msgstr ""
+
+#: single-project.php:155
+msgid "Play video"
+msgstr ""
+
+#: single-project.php:164
+#, php-format
+msgid "Map of %s"
+msgstr ""
+
+#: single-project.php:174
+#: template-parts/project-card.php:40
+msgid "Starting from"
+msgstr ""
+
+#: single-project.php:177
+#: template-parts/project-card.php:42
+msgid "Price on request"
+msgstr ""
+
+#: single-project.php:181
+msgid "Call"
+msgstr ""
+
+#: single-project.php:182
+#, php-format
+msgid "Hi, I am interested in %s. Please share details."
+msgstr ""
+
+#: single-project.php:184
+msgid "Get price & availability"
+msgstr ""
+
+#: single-project.php:185
+msgid "Send enquiry"
+msgstr ""
+
+#: single-project.php:206
+msgid "You may also like"
+msgstr ""
+
+#: single-project.php:207
+msgid "Similar projects"
+msgstr ""
+
+#. translators: %d: minutes
+#: single.php:23
+#: template-parts/post-card.php:8
+#, php-format
+msgid "%d min read"
+msgstr ""
+
+#: single.php:34
+msgid "Share:"
+msgstr ""
+
+#: single.php:42
+msgid "Previous"
+msgstr ""
+
+#: single.php:43
+msgid "Next"
+msgstr ""
+
+#: template-parts/lead-form.php:10
+msgid "Request a call back"
+msgstr ""
+
+#: template-parts/lead-form.php:30
+msgid "Your name"
+msgstr ""
+
+#: template-parts/lead-form.php:39
+msgid "Email (optional)"
+msgstr ""
+
+#: template-parts/lead-form.php:44
+msgid "Interested in"
+msgstr ""
+
+#: template-parts/lead-form.php:46
+msgid "Any project / not sure yet"
+msgstr ""
+
+#: template-parts/lead-form.php:53
+msgid "Message (optional)"
+msgstr ""
+
+#: template-parts/lead-form.php:54
+msgid "Preferred size, budget or a good time to call"
+msgstr ""
+
+#: template-parts/lead-form.php:63
+msgid "We only use your details to reply to this enquiry."
+msgstr ""
+
+#: template-parts/post-card.php:11
+msgid "Read more"
+msgstr ""
+
+#: template-parts/project-card.php:13
+#, php-format
+msgid "%s beds"
+msgstr ""
+
+#: template-parts/project-card.php:23
+#, php-format
+msgid "Save %s to wishlist"
+msgstr ""
+
+#: template-parts/project-card.php:45
+msgid "Details"
+msgstr ""
+
+#: template-parts/project-filter.php:21
+msgid "All locations"
+msgstr ""
+
+#: template-parts/project-filter.php:22
+msgid "Any status"
+msgstr ""
+
+#: template-parts/project-filter.php:23
+msgid "Any type"
+msgstr ""
+
+#: template-parts/project-filter.php:28
+msgid "Search"
+msgstr ""
+
+#: template-parts/project-filter.php:30
+msgid "Project name or area…"
+msgstr ""
+
+#: template-parts/project-filter.php:49
+msgid "Sort by"
+msgstr ""
+
+#: template-parts/project-filter.php:51
+msgid "Featured"
+msgstr ""
+
+#: template-parts/project-filter.php:52
+msgid "Price: low to high"
+msgstr ""
+
+#: template-parts/project-filter.php:53
+msgid "Price: high to low"
+msgstr ""
+
+#: template-parts/project-filter.php:54
+msgid "Name A–Z"
+msgstr ""
+
+#: template-parts/project-filter.php:58
+msgid "Find projects"
+msgstr ""
+
+#: template-parts/testimonial.php:9
+#, php-format
+msgid "%d out of 5 stars"
+msgstr ""
+
+#: template-parts/why-us.php:5
+msgid "RAJUK approved"
+msgstr ""
+
+#: template-parts/why-us.php:5
+msgid "Every project is built on clear land titles with approved designs — documents you can verify before you pay."
+msgstr ""
+
+#: template-parts/why-us.php:6
+msgid "On-time handover"
+msgstr ""
+
+#: template-parts/why-us.php:6
+msgid "Realistic schedules, monthly construction updates and a track record of keys delivered on the promised date."
+msgstr ""
+
+#: template-parts/why-us.php:7
+msgid "Prime locations"
+msgstr ""
+
+#: template-parts/why-us.php:7
+msgid "Carefully chosen neighbourhoods close to schools, hospitals and main roads, with room for your family to grow."
+msgstr ""
+
+#: template-parts/why-us.php:8
+msgid "Transparent pricing"
+msgstr ""
+
+#: template-parts/why-us.php:8
+msgid "No hidden charges. Flexible instalment plans and support with home loans from leading banks."
+msgstr ""
+
+#: template-parts/why-us.php:14
+msgid "Why choose us"
+msgstr ""
+
+#: template-parts/why-us.php:15
+msgid "Built on trust, delivered with care"
+msgstr ""
+
+#: templates/about.php:10
+msgid "Who we are"
+msgstr ""
+
+#: templates/contact.php:11
+msgid "Get in touch"
+msgstr ""
+
+#: templates/contact.php:12
+msgid "Visit our office, call our hotline or send us a message — we reply within one working day."
+msgstr ""
+
+#: templates/contact.php:16
+msgid "Chat with an advisor"
+msgstr ""
+
+#: templates/contact.php:27
+msgid "Head office"
+msgstr ""
+
+#: templates/contact.php:50
+msgid "Send us a message"
+msgstr ""
+
+#: templates/contact.php:51
+msgid "Send message"
+msgstr ""
+
+#: templates/contact.php:57
+msgid "Office location map"
+msgstr ""
+
+#: templates/faq.php:10
+msgid "Help centre"
+msgstr ""
+
+#: templates/faq.php:36
+msgid "Still have a question?"
+msgstr ""
+
+#: templates/faq.php:37
+msgid "Our advisors are happy to help by phone or WhatsApp."
+msgstr ""
+
+#: templates/progress.php:11
+msgid "Transparency"
+msgstr ""
+
+#: templates/progress.php:12
+msgid "Track how construction is going on each of our ongoing projects. Updated every month."
+msgstr ""
+
+#: templates/progress.php:43
+#, php-format
+msgid "Handover: %s"
+msgstr ""
+
+#: templates/progress.php:51
+msgid "Set \"Construction progress (%)\" on a project to show it here."
+msgstr ""
+
+#: templates/reviews.php:21
+#, php-format
+msgid "Rated %1$s out of 5 by %2$d homeowners"
+msgstr ""
+
+#: templates/team.php:10
+msgid "Our people"
+msgstr ""
+
+#: templates/team.php:35
+#, php-format
+msgid "%s on LinkedIn"
+msgstr ""
+
+#: templates/team.php:42
+msgid "Add team members in the dashboard under Team."
+msgstr ""
+
+#: templates/wishlist.php:11
+msgid "Saved projects"
+msgstr ""
+
+#: templates/wishlist.php:12
+msgid "Projects you saved on this device. Compare them and ask us about any of them."
+msgstr ""
+
+#: templates/wishlist.php:20
+msgid "No saved projects yet"
+msgstr ""
+
+#: templates/wishlist.php:21
+msgid "Tap the heart on any project to save it here."
+msgstr ""
+
+#: templates/wishlist.php:22
+msgid "Browse projects"
+msgstr ""

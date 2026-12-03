@@ -1,0 +1,1130 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Premium Homes 1.0.0\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: premiumhomes\n"
+
+msgid "Skip to content"
+msgstr "মূল বিষয়বস্তুতে যান"
+
+msgid "Hotline"
+msgstr "হটলাইন"
+
+msgid "Your dream home awaits"
+msgstr "আপনার স্বপ্নের বাড়ি অপেক্ষা করছে"
+
+msgid "Main"
+msgstr "প্রধান"
+
+msgid "Wishlist"
+msgstr "পছন্দের তালিকা"
+
+msgid "Open menu"
+msgstr "মেনু খুলুন"
+
+msgid "Language"
+msgstr "ভাষা"
+
+msgid "Home"
+msgstr "হোম"
+
+msgid "Projects"
+msgstr "প্রকল্প"
+
+msgid "projects"
+msgstr "প্রকল্প"
+
+msgid "About"
+msgstr "আমাদের সম্পর্কে"
+
+msgid "Team"
+msgstr "টিম"
+
+msgid "Blog"
+msgstr "ব্লগ"
+
+msgid "Reviews"
+msgstr "রিভিউ"
+
+msgid "FAQ"
+msgstr "প্রশ্নোত্তর"
+
+msgid "Contact"
+msgstr "যোগাযোগ"
+
+msgid "Breadcrumb"
+msgstr "অবস্থান"
+
+msgid "Book a consultation"
+msgstr "পরামর্শ বুক করুন"
+
+msgid "Ready to find your dream home?"
+msgstr "আপনার স্বপ্নের বাড়ি খুঁজতে প্রস্তুত?"
+
+msgid "Talk to our property advisors — free consultation, site visits and transparent pricing."
+msgstr "আমাদের প্রপার্টি পরামর্শকদের সাথে কথা বলুন — ফ্রি পরামর্শ, সাইট ভিজিট ও স্বচ্ছ মূল্য।"
+
+msgid "Quick links"
+msgstr "দ্রুত লিংক"
+
+msgid "Construction progress"
+msgstr "নির্মাণ অগ্রগতি"
+
+msgid "All rights reserved."
+msgstr "সর্বস্বত্ব সংরক্ষিত।"
+
+msgid "Privacy policy"
+msgstr "গোপনীয়তা নীতি"
+
+msgid "Call us"
+msgstr "কল করুন"
+
+msgid "Close"
+msgstr "বন্ধ করুন"
+
+msgid "Free consultation"
+msgstr "ফ্রি পরামর্শ"
+
+msgid "Leave your number and a property advisor will call you back within one working day."
+msgstr "আপনার নম্বর দিন, একজন প্রপার্টি পরামর্শক এক কর্মদিবসের মধ্যে আপনাকে কল করবেন।"
+
+msgid "Image viewer"
+msgstr "ছবি দেখুন"
+
+msgid "Previous image"
+msgstr "আগের ছবি"
+
+msgid "Next image"
+msgstr "পরের ছবি"
+
+msgid "Featured projects"
+msgstr "বিশেষ প্রকল্পসমূহ"
+
+msgid "View project"
+msgstr "প্রকল্প দেখুন"
+
+msgid "Book a site visit"
+msgstr "সাইট ভিজিট বুক করুন"
+
+msgid "Previous slide"
+msgstr "আগের স্লাইড"
+
+msgid "Next slide"
+msgstr "পরের স্লাইড"
+
+msgid "Slide"
+msgstr "স্লাইড"
+
+msgid "Welcome"
+msgstr "স্বাগতম"
+
+msgid "More about us"
+msgstr "আমাদের সম্পর্কে আরও জানুন"
+
+msgid "Our projects"
+msgstr "আমাদের প্রকল্পসমূহ"
+
+msgid "Homes designed for better living"
+msgstr "উন্নত জীবনের জন্য পরিকল্পিত বাড়ি"
+
+msgid "All"
+msgstr "সব"
+
+msgid "No projects in this category yet."
+msgstr "এই ক্যাটাগরিতে এখনো কোনো প্রকল্প নেই।"
+
+msgid "View all projects"
+msgstr "সব প্রকল্প দেখুন"
+
+msgid "Client reviews"
+msgstr "গ্রাহকদের মতামত"
+
+msgid "What our homeowners say"
+msgstr "আমাদের বাড়ির মালিকরা যা বলেন"
+
+msgid "Previous reviews"
+msgstr "আগের রিভিউ"
+
+msgid "Next reviews"
+msgstr "পরের রিভিউ"
+
+msgid "Insights"
+msgstr "পরামর্শ ও তথ্য"
+
+msgid "Guides for home buyers"
+msgstr "বাড়ি ক্রেতাদের জন্য গাইড"
+
+msgid "All articles"
+msgstr "সব লেখা"
+
+msgid "Let’s find the right home for your family"
+msgstr "চলুন আপনার পরিবারের জন্য সঠিক বাড়িটি খুঁজি"
+
+msgid "Tell us what you are looking for. Our advisors will share available units, prices and payment plans — and arrange a site visit at your convenience."
+msgstr "আপনি কী খুঁজছেন জানান। আমাদের পরামর্শকরা খালি ইউনিট, মূল্য ও পেমেন্ট প্ল্যান জানাবেন — এবং আপনার সুবিধামতো সময়ে সাইট ভিজিটের ব্যবস্থা করবেন।"
+
+msgid "Flexible instalment plans"
+msgstr "সহজ কিস্তি সুবিধা"
+
+msgid "Home loan assistance"
+msgstr "হোম লোনে সহায়তা"
+
+msgid "Free site visit with transport"
+msgstr "যাতায়াতসহ ফ্রি সাইট ভিজিট"
+
+msgid "Why choose us"
+msgstr "কেন আমাদের বেছে নেবেন"
+
+msgid "Built on trust, delivered with care"
+msgstr "বিশ্বাসে নির্মিত, যত্নে হস্তান্তরিত"
+
+msgid "RAJUK approved"
+msgstr "রাজউক অনুমোদিত"
+
+msgid "Every project is built on clear land titles with approved designs — documents you can verify before you pay."
+msgstr "প্রতিটি প্রকল্প নিষ্কণ্টক জমি ও অনুমোদিত নকশায় নির্মিত — টাকা দেওয়ার আগেই কাগজপত্র যাচাই করে নিন।"
+
+msgid "On-time handover"
+msgstr "সময়মতো হস্তান্তর"
+
+msgid "Realistic schedules, monthly construction updates and a track record of keys delivered on the promised date."
+msgstr "বাস্তবসম্মত সময়সূচি, মাসিক নির্মাণ আপডেট এবং প্রতিশ্রুত তারিখে চাবি হস্তান্তরের রেকর্ড।"
+
+msgid "Prime locations"
+msgstr "প্রাইম লোকেশন"
+
+msgid "Carefully chosen neighbourhoods close to schools, hospitals and main roads, with room for your family to grow."
+msgstr "স্কুল, হাসপাতাল ও প্রধান সড়কের কাছে যত্নে বাছাই করা এলাকা — পরিবারের বেড়ে ওঠার জন্য উপযুক্ত।"
+
+msgid "Transparent pricing"
+msgstr "স্বচ্ছ মূল্য"
+
+msgid "No hidden charges. Flexible instalment plans and support with home loans from leading banks."
+msgstr "কোনো লুকানো চার্জ নেই। সহজ কিস্তি এবং শীর্ষ ব্যাংক থেকে হোম লোনে সহায়তা।"
+
+msgid "Starting from"
+msgstr "শুরু"
+
+msgid "Price on request"
+msgstr "মূল্য জানতে যোগাযোগ করুন"
+
+msgid "Details"
+msgstr "বিস্তারিত"
+
+msgid "%s beds"
+msgstr "%s বেড"
+
+msgid "Save %s to wishlist"
+msgstr "%s পছন্দের তালিকায় রাখুন"
+
+msgid "Cr"
+msgstr "কোটি"
+
+msgid "Lac"
+msgstr "লাখ"
+
+msgid "Search"
+msgstr "খুঁজুন"
+
+msgid "Project name or area…"
+msgstr "প্রকল্পের নাম বা এলাকা…"
+
+msgid "Location"
+msgstr "লোকেশন"
+
+msgid "Status"
+msgstr "অবস্থা"
+
+msgid "Type"
+msgstr "ধরন"
+
+msgid "All locations"
+msgstr "সব লোকেশন"
+
+msgid "Any status"
+msgstr "যেকোনো অবস্থা"
+
+msgid "Any type"
+msgstr "যেকোনো ধরন"
+
+msgid "Sort by"
+msgstr "সাজান"
+
+msgid "Featured"
+msgstr "বিশেষ"
+
+msgid "Price: low to high"
+msgstr "মূল্য: কম থেকে বেশি"
+
+msgid "Price: high to low"
+msgstr "মূল্য: বেশি থেকে কম"
+
+msgid "Name A–Z"
+msgstr "নাম অনুযায়ী"
+
+msgid "Find projects"
+msgstr "প্রকল্প খুঁজুন"
+
+msgid "Residential and commercial projects across Dhaka — filter by location, status or type."
+msgstr "ঢাকা জুড়ে আবাসিক ও বাণিজ্যিক প্রকল্প — লোকেশন, অবস্থা বা ধরন অনুযায়ী খুঁজুন।"
+
+msgid "Clear filters"
+msgstr "ফিল্টার মুছুন"
+
+msgid "No projects match your search"
+msgstr "আপনার খোঁজার সাথে কোনো প্রকল্প মেলেনি"
+
+msgid "Try another location or status — or ask us and we will tell you about upcoming projects first."
+msgstr "অন্য লোকেশন বা অবস্থা দিয়ে চেষ্টা করুন — অথবা আমাদের জিজ্ঞেস করুন, আসন্ন প্রকল্পের খবর আগে জানাব।"
+
+msgid "Ask an advisor"
+msgstr "পরামর্শকের সাথে কথা বলুন"
+
+msgid "Project sections"
+msgstr "প্রকল্পের অংশ"
+
+msgid "Overview"
+msgstr "সংক্ষিপ্ত বিবরণ"
+
+msgid "Gallery"
+msgstr "গ্যালারি"
+
+msgid "Floor plans"
+msgstr "ফ্লোর প্ল্যান"
+
+msgid "Amenities"
+msgstr "সুযোগ-সুবিধা"
+
+msgid "Video"
+msgstr "ভিডিও"
+
+msgid "Video tour"
+msgstr "ভিডিও ট্যুর"
+
+msgid "Play video"
+msgstr "ভিডিও চালান"
+
+msgid "Land size"
+msgstr "জমির পরিমাণ"
+
+msgid "Floors"
+msgstr "তলা"
+
+msgid "Total units"
+msgstr "মোট ইউনিট"
+
+msgid "Apartment size"
+msgstr "অ্যাপার্টমেন্টের আকার"
+
+msgid "Bedrooms"
+msgstr "বেডরুম"
+
+msgid "Parking"
+msgstr "পার্কিং"
+
+msgid "Handover"
+msgstr "হস্তান্তর"
+
+msgid "Starting price"
+msgstr "শুরুর মূল্য"
+
+msgid "complete"
+msgstr "সম্পন্ন"
+
+msgid "Expected handover: %s"
+msgstr "সম্ভাব্য হস্তান্তর: %s"
+
+msgid "%1$s photo %2$d"
+msgstr "%1$s ছবি %2$d"
+
+msgid "Map of %s"
+msgstr "%s এর মানচিত্র"
+
+msgid "Call"
+msgstr "কল"
+
+msgid "Hi, I am interested in %s. Please share details."
+msgstr "আসসালামু আলাইকুম, আমি %s প্রকল্পে আগ্রহী। বিস্তারিত জানাবেন।"
+
+msgid "Get price & availability"
+msgstr "মূল্য ও প্রাপ্যতা জানুন"
+
+msgid "Send enquiry"
+msgstr "তথ্য জানতে চাই"
+
+msgid "You may also like"
+msgstr "আপনার পছন্দ হতে পারে"
+
+msgid "Similar projects"
+msgstr "একই ধরনের প্রকল্প"
+
+msgid "Save to wishlist"
+msgstr "পছন্দের তালিকায় রাখুন"
+
+msgid "Saved to wishlist"
+msgstr "পছন্দের তালিকায় রাখা হয়েছে"
+
+msgid "Your name"
+msgstr "আপনার নাম"
+
+msgid "Phone"
+msgstr "ফোন"
+
+msgid "Email (optional)"
+msgstr "ইমেইল (ঐচ্ছিক)"
+
+msgid "Interested in"
+msgstr "যে প্রকল্পে আগ্রহী"
+
+msgid "Any project / not sure yet"
+msgstr "যেকোনো প্রকল্প / এখনো ঠিক করিনি"
+
+msgid "Message (optional)"
+msgstr "বার্তা (ঐচ্ছিক)"
+
+msgid "Preferred size, budget or a good time to call"
+msgstr "পছন্দের আকার, বাজেট বা কল করার সুবিধাজনক সময়"
+
+msgid "Request a call back"
+msgstr "কল ব্যাক চাই"
+
+msgid "We only use your details to reply to this enquiry."
+msgstr "আপনার তথ্য শুধু এই অনুসন্ধানের উত্তর দিতে ব্যবহার করা হবে।"
+
+msgid "Sending…"
+msgstr "পাঠানো হচ্ছে…"
+
+msgid "Thank you! Our team will call you shortly."
+msgstr "ধন্যবাদ! আমাদের টিম শিগগিরই আপনাকে কল করবে।"
+
+msgid "Your session expired. Please reload the page and try again."
+msgstr "সেশনের মেয়াদ শেষ হয়েছে। পেজটি রিলোড করে আবার চেষ্টা করুন।"
+
+msgid "Please enter your name."
+msgstr "অনুগ্রহ করে আপনার নাম লিখুন।"
+
+msgid "Please enter a valid phone number."
+msgstr "অনুগ্রহ করে সঠিক ফোন নম্বর লিখুন।"
+
+msgid "Please enter a valid email address."
+msgstr "অনুগ্রহ করে সঠিক ইমেইল ঠিকানা লিখুন।"
+
+msgid "Too many requests. Please call us or try again in a few minutes."
+msgstr "অনেকবার চেষ্টা করা হয়েছে। অনুগ্রহ করে কল করুন বা কিছুক্ষণ পর আবার চেষ্টা করুন।"
+
+msgid "Something went wrong. Please call us instead."
+msgstr "কিছু একটা সমস্যা হয়েছে। অনুগ্রহ করে আমাদের কল করুন।"
+
+msgid "Enquiry not sent"
+msgstr "অনুসন্ধান পাঠানো যায়নি"
+
+msgid "Your wishlist is empty. Tap the heart on any project to save it here."
+msgstr "আপনার পছন্দের তালিকা খালি। যেকোনো প্রকল্পের হার্ট চিহ্নে চাপ দিয়ে এখানে রাখুন।"
+
+msgid "Saved projects"
+msgstr "সংরক্ষিত প্রকল্প"
+
+msgid "Projects you saved on this device. Compare them and ask us about any of them."
+msgstr "এই ডিভাইসে আপনার সংরক্ষিত প্রকল্প। তুলনা করুন এবং যেকোনোটি সম্পর্কে আমাদের জিজ্ঞেস করুন।"
+
+msgid "No saved projects yet"
+msgstr "এখনো কোনো প্রকল্প সংরক্ষণ করা হয়নি"
+
+msgid "Tap the heart on any project to save it here."
+msgstr "যেকোনো প্রকল্পের হার্ট চিহ্নে চাপ দিয়ে এখানে রাখুন।"
+
+msgid "Browse projects"
+msgstr "প্রকল্প দেখুন"
+
+msgid "Guides, market insights and news for home buyers in Bangladesh."
+msgstr "বাংলাদেশের বাড়ি ক্রেতাদের জন্য গাইড, বাজার বিশ্লেষণ ও খবর।"
+
+msgid "Search results for “%s”"
+msgstr "“%s” এর খোঁজ ফলাফল"
+
+msgid "Nothing found"
+msgstr "কিছু পাওয়া যায়নি"
+
+msgid "Try a different search."
+msgstr "অন্যভাবে খুঁজে দেখুন।"
+
+msgid "%d min read"
+msgstr "%d মিনিটে পড়ুন"
+
+msgid "Read more"
+msgstr "আরও পড়ুন"
+
+msgid "Share:"
+msgstr "শেয়ার করুন:"
+
+msgid "Previous"
+msgstr "আগের"
+
+msgid "Next"
+msgstr "পরের"
+
+msgid "This page could not be found"
+msgstr "পেজটি খুঁজে পাওয়া যায়নি"
+
+msgid "The page may have moved. Browse our projects or go back to the homepage."
+msgstr "পেজটি সরানো হয়ে থাকতে পারে। আমাদের প্রকল্পগুলো দেখুন অথবা হোমপেজে ফিরে যান।"
+
+msgid "View projects"
+msgstr "প্রকল্প দেখুন"
+
+msgid "Homepage"
+msgstr "হোমপেজ"
+
+msgid "Who we are"
+msgstr "আমরা কারা"
+
+msgid "Our people"
+msgstr "আমাদের মানুষ"
+
+msgid "%s on LinkedIn"
+msgstr "লিংকডইনে %s"
+
+msgid "Add team members in the dashboard under Team."
+msgstr "ড্যাশবোর্ডের Team অংশে টিম সদস্য যোগ করুন।"
+
+msgid "Rated %1$s out of 5 by %2$d homeowners"
+msgstr "%2$d জন বাড়ির মালিকের দেওয়া রেটিং ৫ এর মধ্যে %1$s"
+
+msgid "%d out of 5 stars"
+msgstr "৫ এর মধ্যে %d স্টার"
+
+msgid "Help centre"
+msgstr "সহায়তা কেন্দ্র"
+
+msgid "Still have a question?"
+msgstr "এখনো কোনো প্রশ্ন আছে?"
+
+msgid "Our advisors are happy to help by phone or WhatsApp."
+msgstr "ফোন বা হোয়াটসঅ্যাপে আমাদের পরামর্শকরা সাহায্য করতে প্রস্তুত।"
+
+msgid "Get in touch"
+msgstr "যোগাযোগ করুন"
+
+msgid "Visit our office, call our hotline or send us a message — we reply within one working day."
+msgstr "আমাদের অফিসে আসুন, হটলাইনে কল করুন বা বার্তা পাঠান — এক কর্মদিবসের মধ্যে উত্তর দেব।"
+
+msgid "Chat with an advisor"
+msgstr "পরামর্শকের সাথে চ্যাট করুন"
+
+msgid "Email"
+msgstr "ইমেইল"
+
+msgid "Office hours"
+msgstr "অফিস সময়"
+
+msgid "Head office"
+msgstr "প্রধান কার্যালয়"
+
+msgid "Send us a message"
+msgstr "আমাদের বার্তা পাঠান"
+
+msgid "Send message"
+msgstr "বার্তা পাঠান"
+
+msgid "Office location map"
+msgstr "অফিসের মানচিত্র"
+
+msgid "Transparency"
+msgstr "স্বচ্ছতা"
+
+msgid "Track how construction is going on each of our ongoing projects. Updated every month."
+msgstr "আমাদের চলমান প্রতিটি প্রকল্পের নির্মাণ অগ্রগতি দেখুন। প্রতি মাসে হালনাগাদ করা হয়।"
+
+msgid "Handover: %s"
+msgstr "হস্তান্তর: %s"
+
+msgid "%1$s. %2$s apartments in %3$s, Dhaka."
+msgstr "%1$s। ঢাকার %3$s-এ %2$s আয়তনের অ্যাপার্টমেন্ট।"
+
+msgid "%1$s. Commercial spaces of %2$s in %3$s, Dhaka."
+msgstr "%1$s। ঢাকার %3$s-এ %2$s আয়তনের বাণিজ্যিক স্পেস।"
+
+msgid "Starting from %s."
+msgstr "মূল্য শুরু %s থেকে।"
+
+msgid "Handover %s."
+msgstr "হস্তান্তর: %s।"
+
+msgid "Book a free site visit."
+msgstr "ফ্রি সাইট ভিজিট বুক করুন।"
+
+msgid "Price: %s."
+msgstr "মূল্য: %s।"
+
+msgid "Building type"
+msgstr "ভবনের ধরন"
+
+msgid "Units per floor"
+msgstr "প্রতি তলায় ইউনিট"
+
+msgid "Road access"
+msgstr "সামনের রাস্তা"
+
+msgid "Passenger lifts"
+msgstr "প্যাসেঞ্জার লিফট"
+
+msgid "Cargo lifts"
+msgstr "কার্গো লিফট"
+
+msgid "Electricity backup"
+msgstr "বিদ্যুৎ ব্যাকআপ"
+
+msgid "Price range"
+msgstr "মূল্য পরিসীমা"
+
+msgid "From %s"
+msgstr "%s থেকে"
+
+msgid "Available units"
+msgstr "ইউনিটসমূহ"
+
+msgid "sqft"
+msgstr "বর্গফুট"
+
+msgid "Bathrooms"
+msgstr "বাথরুম"
+
+msgid "Balconies"
+msgstr "বারান্দা"
+
+msgid "Ask about this unit"
+msgstr "এই ইউনিট সম্পর্কে জানুন"
+
+msgid "Nearby"
+msgstr "আশেপাশে"
+
+msgid "Get brochure"
+msgstr "ব্রোশিওর দেখুন"
+
+msgid "Eco Living"
+msgstr "ইকো লিভিং"
+
+msgid "Book a Consultation"
+msgstr "পরামর্শ বুক করুন"
+
+msgid "Projects by Community"
+msgstr "কমিউনিটি অনুযায়ী প্রকল্প"
+
+msgid "Featured Properties"
+msgstr "বিশেষ প্রপার্টি"
+
+msgid "Find the place you want to live in"
+msgstr "যেখানে থাকতে চান সেই জায়গাটি খুঁজে নিন"
+
+msgid "See all"
+msgstr "সব দেখুন"
+
+msgid "View all"
+msgstr "সব দেখুন"
+
+msgid "Learn more"
+msgstr "আরও জানুন"
+
+msgid "Client Reviews"
+msgstr "গ্রাহকদের মতামত"
+
+msgid "Hear from our satisfied clients about their experiences with us. Your trust is our greatest achievement."
+msgstr "আমাদের সন্তুষ্ট গ্রাহকদের অভিজ্ঞতা শুনুন। আপনার আস্থাই আমাদের সবচেয়ে বড় অর্জন।"
+
+msgid "Play review by %s"
+msgstr "%s এর রিভিউ দেখুন"
+
+msgid "Latest Blog Posts"
+msgstr "সর্বশেষ ব্লগ"
+
+msgid "Rest Assured, check everything in live to make yourself comfortable"
+msgstr "নিশ্চিন্ত থাকুন — সরাসরি সবকিছু দেখে নিন"
+
+msgid "Share your feedback"
+msgstr "আপনার মতামত দিন"
+
+msgid "Scan with your phone’s camera."
+msgstr "ফোনের ক্যামেরা দিয়ে স্ক্যান করুন।"
+
+msgid "Give Feedback"
+msgstr "মতামত দিন"
+
+msgid "Feedback QR code"
+msgstr "মতামতের কিউআর কোড"
+
+msgid "Quick Menu"
+msgstr "কুইক মেনু"
+
+msgid "Contact Us"
+msgstr "যোগাযোগ করুন"
+
+msgid "Address:"
+msgstr "ঠিকানা:"
+
+msgid "Phone:"
+msgstr "ফোন:"
+
+msgid "Email:"
+msgstr "ইমেইল:"
+
+msgid "Newsletter"
+msgstr "নিউজলেটার"
+
+msgid "Your email address"
+msgstr "আপনার ইমেইল ঠিকানা"
+
+msgid "Subscribe"
+msgstr "সাবস্ক্রাইব"
+
+msgid "Thank you for subscribing!"
+msgstr "সাবস্ক্রাইব করার জন্য ধন্যবাদ!"
+
+msgid "Play Store"
+msgstr "প্লে স্টোর"
+
+msgid "App Store"
+msgstr "অ্যাপ স্টোর"
+
+msgid "Meet our team"
+msgstr "আমাদের টিম"
+
+msgid "Board of"
+msgstr "পরিচালনা"
+
+msgid "Leadership"
+msgstr "পর্ষদ"
+
+msgid "Dedicated professionals committed to delivering excellence in every project we undertake."
+msgstr "প্রতিটি প্রকল্পে শ্রেষ্ঠত্ব নিশ্চিত করতে নিবেদিত পেশাদারগণ।"
+
+msgid "Categories"
+msgstr "বিভাগসমূহ"
+
+msgid "Find answers to common questions about Premium Homes Ltd."
+msgstr "প্রিমিয়াম হোমস লিমিটেড সম্পর্কে সাধারণ প্রশ্নের উত্তর খুঁজুন।"
+
+msgid "Need help? Talk to our expert."
+msgstr "সাহায্য দরকার? আমাদের বিশেষজ্ঞের সাথে কথা বলুন।"
+
+msgid "Talk to our experts or Browse through more flats."
+msgstr "আমাদের বিশেষজ্ঞদের সাথে কথা বলুন অথবা আরও ফ্ল্যাট দেখুন।"
+
+msgid "Other"
+msgstr "অন্যান্য"
+
+msgid "Send Us a Message"
+msgstr "আমাদের বার্তা পাঠান"
+
+msgid "Connect With Us"
+msgstr "আমাদের সাথে যুক্ত থাকুন"
+
+msgid "Your Name"
+msgstr "আপনার নাম"
+
+msgid "Email Address"
+msgstr "ইমেইল ঠিকানা"
+
+msgid "Phone Number"
+msgstr "ফোন নম্বর"
+
+msgid "Subject"
+msgstr "বিষয়"
+
+msgid "Message"
+msgstr "বার্তা"
+
+msgid "John Doe"
+msgstr "আপনার পূর্ণ নাম"
+
+msgid "Property inquiry"
+msgstr "প্রপার্টি সংক্রান্ত জিজ্ঞাসা"
+
+msgid "Tell us about your requirements..."
+msgstr "আপনার প্রয়োজন সম্পর্কে লিখুন..."
+
+msgid "Business Hours"
+msgstr "অফিস সময়"
+
+msgid "Departments"
+msgstr "বিভাগসমূহ"
+
+msgid "Reach the Right"
+msgstr "সঠিক"
+
+msgid "Department"
+msgstr "বিভাগে যোগাযোগ করুন"
+
+msgid "Contact the relevant team directly for faster and more personalised assistance."
+msgstr "দ্রুত ও ব্যক্তিগত সহায়তার জন্য সংশ্লিষ্ট টিমের সাথে সরাসরি যোগাযোগ করুন।"
+
+msgid "Please fill in the subject and your message."
+msgstr "অনুগ্রহ করে বিষয় ও বার্তা লিখুন।"
+
+msgid "All Policies"
+msgstr "সকল নীতিমালা"
+
+msgid "The following is a complete index of policies issued by The Premium Homes Ltd. Each link will direct you to the full policy document. Please read all relevant policies carefully before proceeding with any booking or registration."
+msgstr "নিচে দি প্রিমিয়াম হোমস লিঃ-এর সকল নীতিমালার তালিকা দেওয়া হলো। প্রতিটি লিংকে পূর্ণাঙ্গ নীতিমালা পাবেন। যেকোনো বুকিং বা রেজিস্ট্রেশনের আগে প্রযোজ্য নীতিমালাগুলো মনোযোগ দিয়ে পড়ুন।"
+
+msgid "Booking Policies"
+msgstr "বুকিং নীতিমালা"
+
+msgid "Refund Policies"
+msgstr "রিফান্ড নীতিমালা"
+
+msgid "Legal & Privacy"
+msgstr "আইনি ও গোপনীয়তা"
+
+msgid "Service Policies"
+msgstr "সেবা নীতিমালা"
+
+msgid "Booking"
+msgstr "বুকিং"
+
+msgid "Refund"
+msgstr "রিফান্ড"
+
+msgid "Legal"
+msgstr "আইনি"
+
+msgid "Service"
+msgstr "সেবা"
+
+msgid "The Premium Homes Limited"
+msgstr "দ্য প্রিমিয়াম হোমস লিমিটেড"
+
+msgid "Login to your account"
+msgstr "আপনার অ্যাকাউন্টে লগইন করুন"
+
+msgid "Create your new account"
+msgstr "নতুন অ্যাকাউন্ট তৈরি করুন"
+
+msgid "user email"
+msgstr "আপনার ইমেইল"
+
+msgid "Password"
+msgstr "পাসওয়ার্ড"
+
+msgid "Enter your password"
+msgstr "পাসওয়ার্ড লিখুন"
+
+msgid "Remember me"
+msgstr "মনে রাখুন"
+
+msgid "Forgot password?"
+msgstr "পাসওয়ার্ড ভুলে গেছেন?"
+
+msgid "Login"
+msgstr "লগইন"
+
+msgid "Don't have an account?"
+msgstr "অ্যাকাউন্ট নেই?"
+
+msgid "Register"
+msgstr "নিবন্ধন করুন"
+
+msgid "Already have an account?"
+msgstr "আগে থেকেই অ্যাকাউন্ট আছে?"
+
+msgid "Back to website"
+msgstr "ওয়েবসাইটে ফিরে যান"
+
+msgid "Back to login"
+msgstr "লগইনে ফিরে যান"
+
+msgid "Full Name"
+msgstr "পূর্ণ নাম"
+
+msgid "Enter your full name"
+msgstr "আপনার পূর্ণ নাম লিখুন"
+
+msgid "Enter your email"
+msgstr "আপনার ইমেইল লিখুন"
+
+msgid "e.g. +880 1712-345678"
+msgstr "যেমন +880 1712-345678"
+
+msgid "Enter password (min 8 characters)"
+msgstr "পাসওয়ার্ড দিন (কমপক্ষে ৮ অক্ষর)"
+
+msgid "Sign Up"
+msgstr "সাইন আপ"
+
+msgid "Show password"
+msgstr "পাসওয়ার্ড দেখুন"
+
+msgid "Choose a new password"
+msgstr "নতুন পাসওয়ার্ড দিন"
+
+msgid "New password"
+msgstr "নতুন পাসওয়ার্ড"
+
+msgid "Repeat new password"
+msgstr "নতুন পাসওয়ার্ড আবার দিন"
+
+msgid "At least 8 characters"
+msgstr "কমপক্ষে ৮ অক্ষর"
+
+msgid "Save new password"
+msgstr "নতুন পাসওয়ার্ড সংরক্ষণ করুন"
+
+msgid "Request a new link"
+msgstr "নতুন লিংক চান"
+
+msgid "Enter your email and we will send you a link to reset your password."
+msgstr "আপনার ইমেইল দিন, পাসওয়ার্ড রিসেট করার লিংক পাঠিয়ে দেব।"
+
+msgid "Send reset link"
+msgstr "রিসেট লিংক পাঠান"
+
+msgid "Your password has been reset. Please log in."
+msgstr "আপনার পাসওয়ার্ড রিসেট হয়েছে। অনুগ্রহ করে লগইন করুন।"
+
+msgid "Incorrect email or password."
+msgstr "ইমেইল বা পাসওয়ার্ড সঠিক নয়।"
+
+msgid "Too many failed attempts. Please wait 15 minutes and try again."
+msgstr "অনেকবার ভুল চেষ্টা হয়েছে। ১৫ মিনিট পর আবার চেষ্টা করুন।"
+
+msgid "Please enter your full name."
+msgstr "অনুগ্রহ করে আপনার পূর্ণ নাম লিখুন।"
+
+msgid "An account with this email already exists. Please log in instead."
+msgstr "এই ইমেইলে আগেই একটি অ্যাকাউন্ট আছে। অনুগ্রহ করে লগইন করুন।"
+
+msgid "Password must be at least 8 characters."
+msgstr "পাসওয়ার্ড কমপক্ষে ৮ অক্ষরের হতে হবে।"
+
+msgid "The two passwords do not match."
+msgstr "দুটি পাসওয়ার্ড মিলছে না।"
+
+msgid "This reset link is invalid or has expired. Please request a new one."
+msgstr "এই রিসেট লিংকটি সঠিক নয় বা মেয়াদ শেষ। নতুন লিংক চান।"
+
+msgid "If an account exists for this email, we have sent a link to reset your password."
+msgstr "এই ইমেইলে অ্যাকাউন্ট থাকলে পাসওয়ার্ড রিসেটের লিংক পাঠানো হয়েছে।"
+
+msgid "My Account"
+msgstr "আমার অ্যাকাউন্ট"
+
+msgid "Welcome, %s"
+msgstr "স্বাগতম, %s"
+
+msgid "Log out"
+msgstr "লগ আউট"
+
+msgid "Your account has been created. Welcome!"
+msgstr "আপনার অ্যাকাউন্ট তৈরি হয়েছে। স্বাগতম!"
+
+msgid "My enquiries"
+msgstr "আমার অনুসন্ধান"
+
+msgid "Date"
+msgstr "তারিখ"
+
+msgid "Project"
+msgstr "প্রকল্প"
+
+msgid "Newsletter subscription"
+msgstr "নিউজলেটার সাবস্ক্রিপশন"
+
+msgid "You have not sent any enquiries yet."
+msgstr "আপনি এখনো কোনো অনুসন্ধান পাঠাননি।"
+
+msgid "Profile"
+msgstr "প্রোফাইল"
+
+msgid "Save changes"
+msgstr "পরিবর্তন সংরক্ষণ করুন"
+
+msgid "Change password"
+msgstr "পাসওয়ার্ড পরিবর্তন"
+
+msgid "Current password"
+msgstr "বর্তমান পাসওয়ার্ড"
+
+msgid "Your profile has been updated."
+msgstr "আপনার প্রোফাইল হালনাগাদ হয়েছে।"
+
+msgid "Your current password is incorrect."
+msgstr "বর্তমান পাসওয়ার্ড সঠিক নয়।"
+
+msgid "Your password has been changed."
+msgstr "আপনার পাসওয়ার্ড পরিবর্তন হয়েছে।"
+
+msgid "New"
+msgstr "নতুন"
+
+msgid "Contacted"
+msgstr "যোগাযোগ করা হয়েছে"
+
+msgid "Site visit booked"
+msgstr "সাইট ভিজিট বুক হয়েছে"
+
+msgid "Booked / sold"
+msgstr "বুকড / বিক্রি হয়েছে"
+
+msgid "Not interested"
+msgstr "আগ্রহী নন"
+
+msgid "Welcome to The Premium Homes!"
+msgstr "দ্য প্রিমিয়াম হোমসে স্বাগতম!"
+
+msgid "Access your dashboard to manage your properties and investments"
+msgstr "আপনার প্রপার্টি ও বিনিয়োগ পরিচালনা করতে ড্যাশবোর্ডে প্রবেশ করুন"
+
+msgid "Secure Authentication"
+msgstr "নিরাপদ লগইন"
+
+msgid "Your data is protected with industry-standard encryption"
+msgstr "আপনার তথ্য আধুনিক এনক্রিপশনে সুরক্ষিত"
+
+msgid "Easy Access"
+msgstr "সহজ প্রবেশ"
+
+msgid "Sign in once and access all features seamlessly"
+msgstr "একবার লগইন করে সব সুবিধা ব্যবহার করুন"
+
+msgid "24/7 Support"
+msgstr "২৪/৭ সহায়তা"
+
+msgid "Our team is always here to help you"
+msgstr "আমাদের টিম সবসময় আপনার পাশে আছে"
+
+msgid "Join The Premium Homes!"
+msgstr "দ্য প্রিমিয়াম হোমসে যোগ দিন!"
+
+msgid "Start your journey towards finding your dream luxury property and smart investments."
+msgstr "আপনার স্বপ্নের বিলাসবহুল প্রপার্টি ও স্মার্ট বিনিয়োগের যাত্রা শুরু করুন।"
+
+msgid "Personalized Member Dashboard"
+msgstr "ব্যক্তিগত সদস্য ড্যাশবোর্ড"
+
+msgid "Save favorite apartments and track your inquiries effortlessly"
+msgstr "পছন্দের অ্যাপার্টমেন্ট সংরক্ষণ করুন এবং সহজে অনুসন্ধানের খোঁজ রাখুন"
+
+msgid "Secure Account"
+msgstr "নিরাপদ অ্যাকাউন্ট"
+
+msgid "Your password is encrypted and your details stay private"
+msgstr "আপনার পাসওয়ার্ড এনক্রিপ্ট করা এবং তথ্য গোপন থাকে"
+
+msgid "Dedicated Support"
+msgstr "নিবেদিত সহায়তা"
+
+msgid "Direct assistance from our dedicated real estate advisors"
+msgstr "আমাদের নিবেদিত রিয়েল এস্টেট পরামর্শকদের সরাসরি সহায়তা"
+
+msgid "Client"
+msgstr "গ্রাহকদের"
+
+msgid "Hear what our valued clients have to say about their experience with The Premium Homes"
+msgstr "দ্য প্রিমিয়াম হোমস নিয়ে আমাদের সম্মানিত গ্রাহকদের অভিজ্ঞতা শুনুন"
+
+msgid "Add reviews in the dashboard under Reviews."
+msgstr "ড্যাশবোর্ডের Reviews অংশে রিভিউ যোগ করুন।"
+
+msgid "Member Portal"
+msgstr "সদস্য পোর্টাল"
+
+msgid "Registered Member"
+msgstr "নিবন্ধিত সদস্য"
+
+msgid "Navigation"
+msgstr "নেভিগেশন"
+
+msgid "Saved Properties"
+msgstr "সংরক্ষিত প্রপার্টি"
+
+msgid "Explore Projects"
+msgstr "প্রকল্প দেখুন"
+
+msgid "Support & Inquiries"
+msgstr "সহায়তা ও অনুসন্ধান"
+
+msgid "Account Settings"
+msgstr "অ্যাকাউন্ট সেটিংস"
+
+msgid "Logout"
+msgstr "লগ আউট"
+
+msgid "Manage your saved properties and stay updated on our projects."
+msgstr "আপনার সংরক্ষিত প্রপার্টি দেখুন এবং আমাদের প্রকল্পের হালনাগাদ জানুন।"
+
+msgid "Become an Onboarded Client"
+msgstr "অনবোর্ডেড ক্লায়েন্ট হোন"
+
+msgid "Ongoing Projects"
+msgstr "চলমান প্রকল্প"
+
+msgid "Account Status"
+msgstr "অ্যাকাউন্টের অবস্থা"
+
+msgid "Active Member"
+msgstr "সক্রিয় সদস্য"
+
+msgid "Discover luxury residential & commercial complexes"
+msgstr "বিলাসবহুল আবাসিক ও বাণিজ্যিক কমপ্লেক্স দেখুন"
+
+msgid "Estimate real-estate market valuation using AI"
+msgstr "এআই দিয়ে প্রপার্টির বাজারমূল্য অনুমান করুন"
+
+msgid "View all (%s)"
+msgstr "সব দেখুন (%s)"
+
+msgid "No saved properties yet"
+msgstr "এখনো কোনো প্রপার্টি সংরক্ষণ করা হয়নি"
+
+msgid "Click the heart icon on any property to save it here for quick review."
+msgstr "দ্রুত দেখার জন্য যেকোনো প্রপার্টির হার্ট চিহ্নে ক্লিক করে এখানে রাখুন।"
+
+msgid "Properties you have bookmarked for future consultation or booking."
+msgstr "ভবিষ্যৎ পরামর্শ বা বুকিংয়ের জন্য আপনার সংরক্ষিত প্রপার্টি।"
+
+msgid "Your wishlist is empty"
+msgstr "আপনার পছন্দের তালিকা খালি"
+
+msgid "Find a property you like and tap the heart icon to add it here."
+msgstr "পছন্দের প্রপার্টি খুঁজে হার্ট চিহ্নে চাপ দিয়ে এখানে যোগ করুন।"
+
+msgid "Browse Projects"
+msgstr "প্রকল্প দেখুন"
+
+msgid "View Details"
+msgstr "বিস্তারিত দেখুন"
+
+msgid "Remove"
+msgstr "সরান"
+
+msgid "Remove from saved"
+msgstr "সংরক্ষিত তালিকা থেকে সরান"
+
+msgid "Ongoing & Upcoming Projects"
+msgstr "চলমান ও আসন্ন প্রকল্প"
+
+msgid "Explore our portfolio of premier commercial & residential buildings."
+msgstr "আমাদের প্রিমিয়াম বাণিজ্যিক ও আবাসিক ভবনগুলো দেখুন।"
+
+msgid "Explore Property"
+msgstr "প্রপার্টি দেখুন"
+
+msgid "Member Support & Consultation"
+msgstr "সদস্য সহায়তা ও পরামর্শ"
+
+msgid "Our customer relations officers are ready to answer your inquiries."
+msgstr "আপনার প্রশ্নের উত্তর দিতে আমাদের কাস্টমার রিলেশনস কর্মকর্তারা প্রস্তুত।"
+
+msgid "Call us directly for flat bookings and site visits."
+msgstr "ফ্ল্যাট বুকিং ও সাইট ভিজিটের জন্য সরাসরি কল করুন।"
+
+msgid "Head Office"
+msgstr "প্রধান কার্যালয়"
+
+msgid "%d project found"
+msgid_plural "%d projects found"
+msgstr[0] "%d টি প্রকল্প পাওয়া গেছে"
+msgstr[1] "%d টি প্রকল্প পাওয়া গেছে"

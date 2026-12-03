@@ -1,0 +1,16 @@
+.ph-fields { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px 18px; padding: 6px 0; }
+.ph-field label { display: block; font-weight: 600; margin-bottom: 4px; }
+.ph-field input[type="text"], .ph-field input[type="number"], .ph-field input[type="url"], .ph-field textarea { width: 100%; }
+.ph-field--wide { grid-column: 1 / -1; }
+.ph-field .ph-check { font-weight: 600; display: flex; gap: 6px; align-items: center; margin-top: 24px; }
+.ph-gallery-preview { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.ph-gallery-preview li { margin: 0; }
+.ph-gallery-preview img { width: 72px; height: 72px; object-fit: cover; border-radius: 4px; border: 1px solid #dcdcde; }
+.ph-lead-table th { text-align: left; width: 140px; padding: 6px 10px 6px 0; vertical-align: top; }
+.ph-lead-table td { padding: 6px 0; }
+.ph-status { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; }
+.ph-status--new { background: #fcf0c3; color: #7a5b00; }
+.ph-status--contacted { background: #d8ecff; color: #0a4b85; }
+.ph-status--visit { background: #e9ddff; color: #4b2a8a; }
+.ph-status--won { background: #d5f2df; color: #145c32; }
+.ph-status--lost { background: #f3d6d6; color: #8a1f1f; }
