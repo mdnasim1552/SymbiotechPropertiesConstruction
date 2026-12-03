@@ -33,7 +33,7 @@ if (is_user_logged_in() && !current_user_can('edit_posts')) {
     <?php if ($contact) : ?><input type="hidden" name="form" value="contact"><?php endif; ?>
 
     <div class="hp" aria-hidden="true">
-        <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        <label>Leave this field empty <input type="text" name="ph_hp" value="" tabindex="-1" autocomplete="one-time-code"></label>
     </div>
 
     <?php if ($contact) : ?>

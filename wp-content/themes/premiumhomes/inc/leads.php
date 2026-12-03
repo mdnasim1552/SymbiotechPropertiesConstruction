@@ -48,7 +48,7 @@ function ph_handle_lead(): void
     }
 
     // Honeypot: bots fill the hidden field. Pretend success, store nothing.
-    if (!empty($_POST['website'])) {
+    if (!empty($_POST['ph_hp'])) {
         $respond(true, $thanks);
     }
 
@@ -155,7 +155,7 @@ function ph_handle_subscribe(): void
     if (!isset($_POST['ph_nonce']) || !wp_verify_nonce(sanitize_key($_POST['ph_nonce']), 'ph_public')) {
         $done(false, __('Your session expired. Please reload the page and try again.', 'premiumhomes'), 403);
     }
-    if (!empty($_POST['website'])) {
+    if (!empty($_POST['ph_hp'])) {
         $done(true, $thanks);
     }
     $email = sanitize_email(wp_unslash($_POST['email'] ?? ''));

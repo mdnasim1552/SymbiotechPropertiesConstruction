@@ -73,7 +73,7 @@ $feedback    = ph_opt_url('ph_feedback_url') ?: ph_page_url('contact');
                 <input type="hidden" name="action" value="ph_subscribe">
                 <input type="hidden" name="ph_nonce" value="<?php echo esc_attr(wp_create_nonce('ph_public')); ?>">
                 <input type="hidden" name="lang" value="<?php echo esc_attr(ph_current_lang()); ?>">
-                <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+                <div class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="ph_hp" value="" tabindex="-1" autocomplete="one-time-code"></label></div>
                 <label class="screen-reader-text" for="nl-email"><?php esc_html_e('Your email address', 'premiumhomes'); ?></label>
                 <input id="nl-email" type="email" name="email" required autocomplete="email" placeholder="<?php esc_attr_e('Your email address', 'premiumhomes'); ?>">
                 <button type="submit" class="btn btn--emerald btn--block"><?php echo ph_icon('arrow-right'); ?> <?php esc_html_e('Subscribe', 'premiumhomes'); ?></button>

@@ -14,7 +14,7 @@ get_header('auth');
     <?php get_template_part('template-parts/auth-messages'); ?>
     <form class="auth__form" method="post" novalidate>
         <?php wp_nonce_field('ph_auth_register', '_ph_auth'); ?>
-        <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="ph_hp" value="" tabindex="-1" autocomplete="one-time-code"></label></div>
         <?php get_template_part('template-parts/auth-field', null, ['name' => 'full_name', 'label' => __('Full Name', 'premiumhomes'), 'icon' => 'user', 'placeholder' => __('Enter your full name', 'premiumhomes'), 'value' => $v['name'] ?? '', 'autocomplete' => 'name']); ?>
         <?php get_template_part('template-parts/auth-field', null, ['name' => 'email', 'label' => __('Email Address', 'premiumhomes'), 'type' => 'email', 'icon' => 'mail', 'placeholder' => __('Enter your email', 'premiumhomes'), 'value' => $v['email'] ?? '', 'autocomplete' => 'email']); ?>
         <?php get_template_part('template-parts/auth-field', null, ['name' => 'phone', 'label' => __('Phone Number', 'premiumhomes'), 'type' => 'tel', 'icon' => 'phone', 'placeholder' => __('e.g. +880 1712-345678', 'premiumhomes'), 'value' => $v['phone'] ?? '', 'autocomplete' => 'tel']); ?>

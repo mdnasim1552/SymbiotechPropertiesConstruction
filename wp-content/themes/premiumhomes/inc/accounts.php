@@ -164,7 +164,7 @@ function ph_auth_register(): array
     if (!ph_nonce_ok('ph_auth_register')) {
         return ph_auth_result([__('Your session expired. Please reload the page and try again.', 'premiumhomes')], '', $values);
     }
-    if (ph_post('website') !== '') { // honeypot
+    if (ph_post('ph_hp') !== '') { // honeypot (hidden field browsers don't autofill)
         return ph_auth_result([], '', $values);
     }
     $errors = [];

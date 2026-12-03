@@ -313,7 +313,7 @@
         return;
       }
 
-      const label = button.textContent;
+      const label = button.innerHTML;
       button.disabled = true;
       button.textContent = PHD.i18n.sending || 'Sending…';
       try {
@@ -331,7 +331,7 @@
         showStatus(PHD.i18n.error, false);
       } finally {
         button.disabled = false;
-        button.textContent = label;
+        button.innerHTML = label;
       }
     });
 
