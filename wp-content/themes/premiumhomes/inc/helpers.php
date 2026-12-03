@@ -42,9 +42,9 @@ function ph_defaults(): array
 
         // Homepage
         'ph_intro_title'  => 'YOUR DREAM HOME AWAITS',
-        'ph_intro_text'   => 'The Premium Homes Ltd. is a visionary real estate company dedicated to creating modern, community-focused living spaces. With a commitment to affordability, transparency, and smart innovation, we design homes where families feel secure, connected, and proud to belong.',
+        'ph_intro_text'   => 'Symbiotech Properties and Construction BD is a visionary real estate company dedicated to creating modern, community-focused living spaces. With a commitment to affordability, transparency, and smart innovation, we design homes where families feel secure, connected, and proud to belong.',
         'ph_find_title'   => 'FIND WHERE YOU WANT TO LIVE',
-        'ph_find_text'    => "Premium's vast range of developments are ongoing. Your home is a place that enlivens you. With all that Dhaka has to offer, choose a community that fits your lifestyle.",
+        'ph_find_text'    => "Symbiotech's vast range of developments are ongoing. Your home is a place that enlivens you. With all that Dhaka has to offer, choose a community that fits your lifestyle.",
         'ph_stat1_num'    => '1200+',
         'ph_stat1_label'  => 'Happy Clients',
         'ph_stat2_num'    => '4.9/5',

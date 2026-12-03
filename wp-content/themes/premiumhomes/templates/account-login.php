@@ -9,7 +9,7 @@ $notice = isset($_GET['reset']) ? __('Your password has been reset. Please log i
 get_header('auth');
 ?>
 <div class="auth__card">
-    <h1 class="auth__brand"><a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('The Premium Homes Limited', 'premiumhomes'); ?></a></h1>
+    <h1 class="auth__brand"><a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('Symbiotech Properties and Construction BD', 'premiumhomes'); ?></a></h1>
     <p class="auth__sub"><?php esc_html_e('Login to your account', 'premiumhomes'); ?></p>
     <?php get_template_part('template-parts/auth-messages', null, ['notice' => $notice]); ?>
     <form class="auth__form" method="post" novalidate>

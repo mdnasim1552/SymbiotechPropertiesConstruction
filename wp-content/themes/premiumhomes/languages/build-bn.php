@@ -268,7 +268,7 @@ $t = [
     'Leadership' => 'পর্ষদ',
     'Dedicated professionals committed to delivering excellence in every project we undertake.' => 'প্রতিটি প্রকল্পে শ্রেষ্ঠত্ব নিশ্চিত করতে নিবেদিত পেশাদারগণ।',
     'Categories' => 'বিভাগসমূহ',
-    'Find answers to common questions about Premium Homes Ltd.' => 'প্রিমিয়াম হোমস লিমিটেড সম্পর্কে সাধারণ প্রশ্নের উত্তর খুঁজুন।',
+    'Find answers to common questions about Symbiotech Properties and Construction BD.' => 'সিমবায়োটেক প্রপার্টিজ অ্যান্ড কনস্ট্রাকশন বিডি সম্পর্কে সাধারণ প্রশ্নের উত্তর খুঁজুন।',
     'Need help? Talk to our expert.' => 'সাহায্য দরকার? আমাদের বিশেষজ্ঞের সাথে কথা বলুন।',
     'Talk to our experts or Browse through more flats.' => 'আমাদের বিশেষজ্ঞদের সাথে কথা বলুন অথবা আরও ফ্ল্যাট দেখুন।',
     'Other' => 'অন্যান্য',
@@ -293,7 +293,7 @@ $t = [
 
     // Policies
     'All Policies' => 'সকল নীতিমালা',
-    'The following is a complete index of policies issued by The Premium Homes Ltd. Each link will direct you to the full policy document. Please read all relevant policies carefully before proceeding with any booking or registration.' => 'নিচে দি প্রিমিয়াম হোমস লিঃ-এর সকল নীতিমালার তালিকা দেওয়া হলো। প্রতিটি লিংকে পূর্ণাঙ্গ নীতিমালা পাবেন। যেকোনো বুকিং বা রেজিস্ট্রেশনের আগে প্রযোজ্য নীতিমালাগুলো মনোযোগ দিয়ে পড়ুন।',
+    'The following is a complete index of policies issued by Symbiotech Properties and Construction BD. Each link will direct you to the full policy document. Please read all relevant policies carefully before proceeding with any booking or registration.' => 'নিচে সিমবায়োটেক প্রপার্টিজ অ্যান্ড কনস্ট্রাকশন বিডি-এর সকল নীতিমালার তালিকা দেওয়া হলো। প্রতিটি লিংকে পূর্ণাঙ্গ নীতিমালা পাবেন। যেকোনো বুকিং বা রেজিস্ট্রেশনের আগে প্রযোজ্য নীতিমালাগুলো মনোযোগ দিয়ে পড়ুন।',
     'Booking Policies' => 'বুকিং নীতিমালা',
     'Refund Policies' => 'রিফান্ড নীতিমালা',
     'Legal & Privacy' => 'আইনি ও গোপনীয়তা',
@@ -304,7 +304,7 @@ $t = [
     'Service' => 'সেবা',
 
     // Customer accounts
-    'The Premium Homes Limited' => 'দ্য প্রিমিয়াম হোমস লিমিটেড',
+    'Symbiotech Properties and Construction BD' => 'সিমবায়োটেক প্রপার্টিজ অ্যান্ড কনস্ট্রাকশন বিডি',
     'Login to your account' => 'আপনার অ্যাকাউন্টে লগইন করুন',
     'Create your new account' => 'নতুন অ্যাকাউন্ট তৈরি করুন',
     'user email' => 'আপনার ইমেইল',
@@ -364,7 +364,7 @@ $t = [
     'Site visit booked' => 'সাইট ভিজিট বুক হয়েছে',
     'Booked / sold' => 'বুকড / বিক্রি হয়েছে',
     'Not interested' => 'আগ্রহী নন',
-    'Welcome to The Premium Homes!' => 'দ্য প্রিমিয়াম হোমসে স্বাগতম!',
+    'Welcome to Symbiotech!' => 'সিমবায়োটেকে স্বাগতম!',
     'Access your dashboard to manage your properties and investments' => 'আপনার প্রপার্টি ও বিনিয়োগ পরিচালনা করতে ড্যাশবোর্ডে প্রবেশ করুন',
     'Secure Authentication' => 'নিরাপদ লগইন',
     'Your data is protected with industry-standard encryption' => 'আপনার তথ্য আধুনিক এনক্রিপশনে সুরক্ষিত',
@@ -372,7 +372,7 @@ $t = [
     'Sign in once and access all features seamlessly' => 'একবার লগইন করে সব সুবিধা ব্যবহার করুন',
     '24/7 Support' => '২৪/৭ সহায়তা',
     'Our team is always here to help you' => 'আমাদের টিম সবসময় আপনার পাশে আছে',
-    'Join The Premium Homes!' => 'দ্য প্রিমিয়াম হোমসে যোগ দিন!',
+    'Join Symbiotech!' => 'সিমবায়োটেকে যোগ দিন!',
     'Start your journey towards finding your dream luxury property and smart investments.' => 'আপনার স্বপ্নের বিলাসবহুল প্রপার্টি ও স্মার্ট বিনিয়োগের যাত্রা শুরু করুন।',
     'Personalized Member Dashboard' => 'ব্যক্তিগত সদস্য ড্যাশবোর্ড',
     'Save favorite apartments and track your inquiries effortlessly' => 'পছন্দের অ্যাপার্টমেন্ট সংরক্ষণ করুন এবং সহজে অনুসন্ধানের খোঁজ রাখুন',
@@ -383,7 +383,7 @@ $t = [
 
     // Reviews page
     'Client' => 'গ্রাহকদের',
-    'Hear what our valued clients have to say about their experience with The Premium Homes' => 'দ্য প্রিমিয়াম হোমস নিয়ে আমাদের সম্মানিত গ্রাহকদের অভিজ্ঞতা শুনুন',
+    'Hear what our valued clients have to say about their experience with Symbiotech' => 'সিমবায়োটেক নিয়ে আমাদের সম্মানিত গ্রাহকদের অভিজ্ঞতা শুনুন',
     'Add reviews in the dashboard under Reviews.' => 'ড্যাশবোর্ডের Reviews অংশে রিভিউ যোগ করুন।',
 
     // Member Portal
@@ -427,7 +427,7 @@ $plurals = [
 ];
 
 $headers = [
-    'Project-Id-Version'        => 'Premium Homes 1.0.0',
+    'Project-Id-Version'        => 'Symbiotech 1.0.0',
     'Language'                  => 'bn_BD',
     'MIME-Version'              => '1.0',
     'Content-Type'              => 'text/plain; charset=UTF-8',

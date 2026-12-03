@@ -12,7 +12,7 @@ $v = $GLOBALS['ph_auth']['values'] ?? [];
 get_header('auth');
 ?>
 <div class="auth__card">
-    <h1 class="auth__brand"><a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('The Premium Homes Limited', 'premiumhomes'); ?></a></h1>
+    <h1 class="auth__brand"><a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('Symbiotech Properties and Construction BD', 'premiumhomes'); ?></a></h1>
     <?php if ($reset_mode) : ?>
         <p class="auth__sub"><?php esc_html_e('Choose a new password', 'premiumhomes'); ?></p>
         <?php get_template_part('template-parts/auth-messages'); ?>

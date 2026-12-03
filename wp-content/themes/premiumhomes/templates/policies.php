@@ -38,7 +38,7 @@ while (have_posts()) : the_post();
     <section class="section section--tight">
         <div class="container container--narrow">
             <h2 class="policies__title"><?php esc_html_e('All Policies', 'premiumhomes'); ?></h2>
-            <p class="policies__intro"><?php esc_html_e('The following is a complete index of policies issued by The Premium Homes Ltd. Each link will direct you to the full policy document. Please read all relevant policies carefully before proceeding with any booking or registration.', 'premiumhomes'); ?></p>
+            <p class="policies__intro"><?php esc_html_e('The following is a complete index of policies issued by Symbiotech Properties and Construction BD. Each link will direct you to the full policy document. Please read all relevant policies carefully before proceeding with any booking or registration.', 'premiumhomes'); ?></p>
             <?php foreach ($groups + ['other' => [__('Other', 'premiumhomes'), '', '']] as $key => [$label, $label_bn, $tag]) :
                 if (empty($by_group[$key])) {
                     continue;

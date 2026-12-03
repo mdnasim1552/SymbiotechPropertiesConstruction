@@ -31,7 +31,7 @@ while (have_posts()) : the_post();
     <section class="faq-hero">
         <div class="container">
             <h1><?php the_title(); ?></h1>
-            <p><?php echo esc_html(has_excerpt() ? get_the_excerpt() : __('Find answers to common questions about Premium Homes Ltd.', 'premiumhomes')); ?></p>
+            <p><?php echo esc_html(has_excerpt() ? get_the_excerpt() : __('Find answers to common questions about Symbiotech Properties and Construction BD.', 'premiumhomes')); ?></p>
         </div>
     </section>
 

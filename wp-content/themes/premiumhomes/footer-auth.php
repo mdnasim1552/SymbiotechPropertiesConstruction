@@ -4,7 +4,7 @@
 $panel = $GLOBALS['ph_auth_panel'] ?? 'login';
 $panels = [
     'login' => [
-        __('Welcome to The Premium Homes!', 'premiumhomes'),
+        __('Welcome to Symbiotech!', 'premiumhomes'),
         __('Access your dashboard to manage your properties and investments', 'premiumhomes'),
         [
             [__('Secure Authentication', 'premiumhomes'), __('Your data is protected with industry-standard encryption', 'premiumhomes')],
@@ -13,7 +13,7 @@ $panels = [
         ],
     ],
     'register' => [
-        __('Join The Premium Homes!', 'premiumhomes'),
+        __('Join Symbiotech!', 'premiumhomes'),
         __('Start your journey towards finding your dream luxury property and smart investments.', 'premiumhomes'),
         [
             [__('Personalized Member Dashboard', 'premiumhomes'), __('Save favorite apartments and track your inquiries effortlessly', 'premiumhomes')],

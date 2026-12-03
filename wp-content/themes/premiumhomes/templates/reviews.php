@@ -15,7 +15,7 @@ while (have_posts()) : the_post();
         <div class="container">
             <div class="reviews-page__head">
                 <h1><?php esc_html_e('Client', 'premiumhomes'); ?> <span><?php esc_html_e('Reviews', 'premiumhomes'); ?></span></h1>
-                <p><?php echo esc_html(has_excerpt() ? get_the_excerpt() : __('Hear what our valued clients have to say about their experience with The Premium Homes', 'premiumhomes')); ?></p>
+                <p><?php echo esc_html(has_excerpt() ? get_the_excerpt() : __('Hear what our valued clients have to say about their experience with Symbiotech', 'premiumhomes')); ?></p>
             </div>
 
             <?php if ($reviews) : ?>
