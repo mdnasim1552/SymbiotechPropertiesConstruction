@@ -34,9 +34,9 @@ function ph_defaults(): array
 
         // Header buttons
         'ph_nature_label'    => 'The Nature',
-        'ph_nature_url'      => 'https://thenaturebd.com',
+        'ph_nature_url'      => '',   // empty = button hidden
         'ph_predictor_label' => 'Property Price Predictor Ai',
-        'ph_predictor_url'   => 'https://prop-value.xyz/',
+        'ph_predictor_url'   => '',   // empty = button hidden
         'ph_login_label'     => 'Login',
         'ph_login_url'       => '',
 

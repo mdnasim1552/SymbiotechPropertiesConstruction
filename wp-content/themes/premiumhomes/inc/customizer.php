@@ -36,9 +36,9 @@ add_action('customize_register', function (WP_Customize_Manager $wp) {
         ]],
         'ph_header' => [__('Header buttons', 'premiumhomes'), [
             'ph_nature_label'    => [__('Green button label', 'premiumhomes'), 'text'],
-            'ph_nature_url'      => [__('Green button link', 'premiumhomes'), 'url'],
+            'ph_nature_url'      => [__('Green button link (leave empty to hide the button)', 'premiumhomes'), 'url'],
             'ph_predictor_label' => [__('Dark button label', 'premiumhomes'), 'text'],
-            'ph_predictor_url'   => [__('Dark button link', 'premiumhomes'), 'url'],
+            'ph_predictor_url'   => [__('Dark button link (leave empty to hide the button)', 'premiumhomes'), 'url'],
             'ph_login_label'     => [__('Login button label', 'premiumhomes'), 'text'],
             'ph_login_url'       => [__('Login button link (empty = WordPress login)', 'premiumhomes'), 'url'],
         ]],
