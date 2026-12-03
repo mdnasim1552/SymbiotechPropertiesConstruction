@@ -28,14 +28,16 @@ $feedback    = ph_opt_url('ph_feedback_url') ?: ph_page_url('contact');
                 <?php endif; ?>
             </a>
             <p><?php echo esc_html(ph_opt('ph_footer_text')); ?></p>
-            <div class="feedback">
-                <?php if ($qr) : ?>
-                    <span class="feedback__qr"><?php echo wp_get_attachment_image($qr, 'medium', false, ['alt' => esc_attr__('Feedback QR code', 'premiumhomes'), 'loading' => 'lazy']); ?></span>
-                <?php endif; ?>
-                <h3><?php esc_html_e('Share your feedback', 'premiumhomes'); ?></h3>
-                <p><?php esc_html_e('Scan with your phone’s camera.', 'premiumhomes'); ?></p>
-                <a class="btn-feedback" href="<?php echo esc_url($feedback); ?>"><?php esc_html_e('Give Feedback', 'premiumhomes'); ?> <?php echo ph_icon('arrow-right'); ?></a>
-            </div>
+            <?php if (get_theme_mod('ph_show_feedback', true)) : ?>
+                <div class="feedback">
+                    <?php if ($qr) : ?>
+                        <span class="feedback__qr"><?php echo wp_get_attachment_image($qr, 'medium', false, ['alt' => esc_attr__('Feedback QR code', 'premiumhomes'), 'loading' => 'lazy']); ?></span>
+                    <?php endif; ?>
+                    <h3><?php esc_html_e('Share your feedback', 'premiumhomes'); ?></h3>
+                    <p><?php esc_html_e('Scan with your phone’s camera.', 'premiumhomes'); ?></p>
+                    <a class="btn-feedback" href="<?php echo esc_url($feedback); ?>"><?php esc_html_e('Give Feedback', 'premiumhomes'); ?> <?php echo ph_icon('arrow-right'); ?></a>
+                </div>
+            <?php endif; ?>
             <?php ph_social_links('social social--footer'); ?>
         </div>
 

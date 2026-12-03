@@ -1037,6 +1037,9 @@ msgstr "কোনো অংশ লুকাতে টিক তুলে দি�
 msgid "Show %s"
 msgstr "%s দেখান"
 
+msgid "Show the \"Share your feedback\" block in the footer"
+msgstr "ফুটারে \"আপনার মতামত দিন\" অংশ দেখান"
+
 msgid "Show the Login / My Account button in the header"
 msgstr "হেডারে লগইন / আমার অ্যাকাউন্ট বাটন দেখান"
 

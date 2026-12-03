@@ -125,4 +125,10 @@ add_action('customize_register', function (WP_Customize_Manager $wp) {
         'section'     => 'ph_sections',
         'type'        => 'checkbox',
     ]);
+    $wp->add_setting('ph_show_feedback', ['default' => true, 'sanitize_callback' => fn($v) => (bool) $v]);
+    $wp->add_control('ph_show_feedback', [
+        'label'   => __('Show the "Share your feedback" block in the footer', 'premiumhomes'),
+        'section' => 'ph_sections',
+        'type'    => 'checkbox',
+    ]);
 }, 20);

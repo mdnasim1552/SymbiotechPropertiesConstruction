@@ -391,6 +391,7 @@ $t = [
     'Show / hide pages' => 'পেজ দেখান / লুকান',
     'Untick a section to hide it from the menus, the homepage and search engines. Nothing is deleted; tick it again to bring it back.' => 'কোনো অংশ লুকাতে টিক তুলে দিন — মেনু, হোমপেজ ও সার্চ ইঞ্জিন থেকে সরে যাবে। কিছুই মুছে যায় না; আবার টিক দিলে ফিরে আসবে।',
     'Show %s' => '%s দেখান',
+    'Show the "Share your feedback" block in the footer' => 'ফুটারে "আপনার মতামত দিন" অংশ দেখান',
     'Show the Login / My Account button in the header' => 'হেডারে লগইন / আমার অ্যাকাউন্ট বাটন দেখান',
     'The account pages keep working at their links; only the header button is hidden.' => 'অ্যাকাউন্ট পেজগুলো তাদের লিংকে চালু থাকবে; শুধু হেডারের বাটনটি লুকানো থাকবে।',
 
