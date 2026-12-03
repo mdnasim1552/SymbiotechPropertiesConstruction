@@ -162,7 +162,7 @@ $featured = array_values(array_filter($with_image, function ($p) {
 </section>
 
 <?php /* 6. Client reviews (videos) + stats */
-$reviews = get_posts(['post_type' => 'testimonial', 'posts_per_page' => 12, 'orderby' => ['menu_order' => 'ASC', 'date' => 'DESC']]);
+$reviews = !ph_section_on('reviews') ? [] : get_posts(['post_type' => 'testimonial', 'posts_per_page' => 12, 'orderby' => ['menu_order' => 'ASC', 'date' => 'DESC']]);
 ?>
 <section class="section section--tight hsec hsec--soft">
     <div class="container">
@@ -255,7 +255,7 @@ $reviews = get_posts(['post_type' => 'testimonial', 'posts_per_page' => 12, 'ord
 </section>
 
 <?php /* 8. Latest blog posts */
-$posts = get_posts(['post_type' => 'post', 'posts_per_page' => 12, 'ignore_sticky_posts' => true]);
+$posts = ph_section_on('blog') ? get_posts(['post_type' => 'post', 'posts_per_page' => 12, 'ignore_sticky_posts' => true]) : [];
 if ($posts) : ?>
 <section class="section section--tight hsec hsec--soft">
     <div class="container">

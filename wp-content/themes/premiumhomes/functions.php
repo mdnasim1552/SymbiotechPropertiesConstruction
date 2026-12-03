@@ -18,3 +18,4 @@ require PH_DIR . '/inc/customizer.php';
 require PH_DIR . '/inc/i18n.php';
 require PH_DIR . '/inc/seo.php';
 require PH_DIR . '/inc/accounts.php';
+require PH_DIR . '/inc/sections.php';

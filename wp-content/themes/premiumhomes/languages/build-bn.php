@@ -387,6 +387,11 @@ $t = [
     'Add reviews in the dashboard under Reviews.' => 'ড্যাশবোর্ডের Reviews অংশে রিভিউ যোগ করুন।',
 
 
+    // Show / hide pages
+    'Show / hide pages' => 'পেজ দেখান / লুকান',
+    'Untick a section to hide it from the menus, the homepage and search engines. Nothing is deleted; tick it again to bring it back.' => 'কোনো অংশ লুকাতে টিক তুলে দিন — মেনু, হোমপেজ ও সার্চ ইঞ্জিন থেকে সরে যাবে। কিছুই মুছে যায় না; আবার টিক দিলে ফিরে আসবে।',
+    'Show %s' => '%s দেখান',
+
     // Colour picker
     'Theme colour' => 'থিমের রং',
     'Theme colours' => 'থিমের রং',

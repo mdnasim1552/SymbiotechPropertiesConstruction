@@ -403,13 +403,13 @@ function ph_menu_fallback(array $args = []): void
         [__('Projects', 'premiumhomes'), get_post_type_archive_link('project') ?: home_url('/projects/')],
         [__('About', 'premiumhomes'), ph_page_url('about')],
         [__('Team', 'premiumhomes'), ph_page_url('team')],
-        [__('Blog', 'premiumhomes'), ph_page_url('blog')],
-        [__('Reviews', 'premiumhomes'), ph_page_url('reviews')],
-        [__('FAQ', 'premiumhomes'), ph_page_url('faq')],
+        ph_section_on('blog') ? [__('Blog', 'premiumhomes'), ph_page_url('blog')] : null,
+        ph_section_on('reviews') ? [__('Reviews', 'premiumhomes'), ph_page_url('reviews')] : null,
+        ph_section_on('faq') ? [__('FAQ', 'premiumhomes'), ph_page_url('faq')] : null,
         [__('Contact', 'premiumhomes'), ph_page_url('contact')],
     ];
     echo '<ul class="' . esc_attr($args['menu_class'] ?? 'menu') . '">';
-    foreach ($items as [$label, $url]) {
+    foreach (array_filter($items) as [$label, $url]) {
         printf('<li class="menu-item"><a href="%s">%s</a></li>', esc_url($url), esc_html($label));
     }
     echo '</ul>';
