@@ -8,11 +8,11 @@ if (is_user_logged_in()) {
 }
 ?>
 <!doctype html>
-<html <?php language_attributes(); ?>>
+<html <?php language_attributes(); ?> data-palette="<?php echo esc_attr(ph_palette()); ?>">
 <head>
     <meta charset="<?php bloginfo('charset'); ?>">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#065E33">
+    <?php ph_palette_head(); ?>
     <?php wp_head(); ?>
 </head>
 <body <?php body_class(); ?>>
@@ -66,6 +66,7 @@ if (is_user_logged_in()) {
             <?php endif; ?>
             <a class="btn-login hide-lg" href="<?php echo esc_url($login_url); ?>"><?php echo esc_html($login_label); ?></a>
             <?php ph_language_switcher('lang-switch lang-switch--header hide-lg', true); ?>
+            <?php ph_palette_picker(); ?>
             <button type="button" class="icon-btn nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="<?php esc_attr_e('Open menu', 'premiumhomes'); ?>" data-nav-toggle>
                 <span class="nav-toggle__open"><?php echo ph_icon('menu'); ?></span>
                 <span class="nav-toggle__close"><?php echo ph_icon('close'); ?></span>

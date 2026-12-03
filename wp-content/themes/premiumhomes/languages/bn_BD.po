@@ -1028,6 +1028,30 @@ msgstr "সিমবায়োটেক নিয়ে আমাদের স
 msgid "Add reviews in the dashboard under Reviews."
 msgstr "ড্যাশবোর্ডের Reviews অংশে রিভিউ যোগ করুন।"
 
+msgid "Theme colour"
+msgstr "থিমের রং"
+
+msgid "Theme colours"
+msgstr "থিমের রং"
+
+msgid "Symbiotech Blue"
+msgstr "সিমবায়োটেক নীল"
+
+msgid "Classic Green"
+msgstr "ক্লাসিক সবুজ"
+
+msgid "Ocean Teal"
+msgstr "সমুদ্র নীলাভ সবুজ"
+
+msgid "Royal Purple"
+msgstr "রাজকীয় বেগুনি"
+
+msgid "Maroon & Gold"
+msgstr "মেরুন ও সোনালি"
+
+msgid "Charcoal"
+msgstr "চারকোল"
+
 msgid "Member Portal"
 msgstr "সদস্য পোর্টাল"
 

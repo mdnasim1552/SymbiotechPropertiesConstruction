@@ -118,4 +118,18 @@ add_action('customize_register', function (WP_Customize_Manager $wp) {
             }
         }
     }
+
+    // Site colours: the default palette (visitors can still pick another in the header)
+    $wp->add_section('ph_colors', ['title' => __('Theme colours', 'premiumhomes'), 'panel' => 'ph_panel', 'priority' => 1]);
+    $wp->add_setting('ph_palette', [
+        'default'           => 'symbiotech',
+        'sanitize_callback' => fn($v) => isset(ph_palettes()[$v]) ? $v : 'symbiotech',
+    ]);
+    $wp->add_control('ph_palette', [
+        'label'       => __('Default colour palette', 'premiumhomes'),
+        'description' => __('Visitors can choose another palette with the colour button in the header; their choice is remembered on their device.', 'premiumhomes'),
+        'section'     => 'ph_colors',
+        'type'        => 'radio',
+        'choices'     => array_map(fn($p) => $p[0], ph_palettes()),
+    ]);
 });

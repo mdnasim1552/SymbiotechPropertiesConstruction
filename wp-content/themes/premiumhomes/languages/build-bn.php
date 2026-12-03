@@ -386,6 +386,17 @@ $t = [
     'Hear what our valued clients have to say about their experience with Symbiotech' => 'সিমবায়োটেক নিয়ে আমাদের সম্মানিত গ্রাহকদের অভিজ্ঞতা শুনুন',
     'Add reviews in the dashboard under Reviews.' => 'ড্যাশবোর্ডের Reviews অংশে রিভিউ যোগ করুন।',
 
+
+    // Colour picker
+    'Theme colour' => 'থিমের রং',
+    'Theme colours' => 'থিমের রং',
+    'Symbiotech Blue' => 'সিমবায়োটেক নীল',
+    'Classic Green' => 'ক্লাসিক সবুজ',
+    'Ocean Teal' => 'সমুদ্র নীলাভ সবুজ',
+    'Royal Purple' => 'রাজকীয় বেগুনি',
+    'Maroon & Gold' => 'মেরুন ও সোনালি',
+    'Charcoal' => 'চারকোল',
+
     // Member Portal
     'Member Portal' => 'সদস্য পোর্টাল',
     'Registered Member' => 'নিবন্ধিত সদস্য',

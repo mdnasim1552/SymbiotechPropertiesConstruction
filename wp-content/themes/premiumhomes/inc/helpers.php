@@ -479,3 +479,57 @@ function ph_icon(string $name, string $class = ''): string
     }
     return '<svg class="icon icon-' . esc_attr($name) . ($class ? ' ' . esc_attr($class) : '') . '" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . $paths[$name] . '</svg>';
 }
+
+/* ---------- Colour palettes ---------- */
+
+/** Palettes visitors can pick in the header: slug => [label, main colour, accent colour]. CSS lives in main.css. */
+function ph_palettes(): array
+{
+    return [
+        'symbiotech' => [__('Symbiotech Blue', 'premiumhomes'), '#0b3d91', '#f28c1b'],
+        'green'      => [__('Classic Green', 'premiumhomes'), '#065e33', '#16a34a'],
+        'teal'       => [__('Ocean Teal', 'premiumhomes'), '#0f766e', '#f59e0b'],
+        'purple'     => [__('Royal Purple', 'premiumhomes'), '#5b21b6', '#db2777'],
+        'maroon'     => [__('Maroon & Gold', 'premiumhomes'), '#8b1e1e', '#c99712'],
+        'charcoal'   => [__('Charcoal', 'premiumhomes'), '#262b33', '#f97316'],
+    ];
+}
+
+/** The site's default palette (Appearance → Customize → Colours). */
+function ph_palette(): string
+{
+    $p = (string) get_theme_mod('ph_palette', 'symbiotech');
+    return isset(ph_palettes()[$p]) ? $p : 'symbiotech';
+}
+
+/** <meta theme-color> plus a tiny script that applies the visitor's saved palette before the page paints. */
+function ph_palette_head(): void
+{
+    $palettes = ph_palettes();
+    $colors   = array_map(fn($p) => $p[1], $palettes);
+    printf('<meta name="theme-color" content="%s">' . "\n", esc_attr($colors[ph_palette()]));
+    echo '<script>(function(){try{var c=' . wp_json_encode($colors) . ',p=localStorage.getItem("ph_palette");'
+        . 'if(p&&c[p]){document.documentElement.setAttribute("data-palette",p);document.querySelector(\'meta[name="theme-color"]\').content=c[p];}}catch(e){}})();</script>' . "\n";
+}
+
+/** The colour picker button shown in the header. */
+function ph_palette_picker(string $class = ''): void
+{
+    $current = ph_palette();
+    ?>
+    <div class="palette-picker <?php echo esc_attr($class); ?>" data-palette-picker>
+        <button type="button" class="palette-picker__toggle" aria-expanded="false" aria-haspopup="true" aria-label="<?php esc_attr_e('Theme colour', 'premiumhomes'); ?>" title="<?php esc_attr_e('Theme colour', 'premiumhomes'); ?>">
+            <span class="palette-picker__dot" aria-hidden="true"></span>
+        </button>
+        <div class="palette-picker__menu" role="menu" hidden>
+            <p class="palette-picker__title"><?php esc_html_e('Theme colour', 'premiumhomes'); ?></p>
+            <?php foreach (ph_palettes() as $slug => [$label, $main, $accent]) : ?>
+                <button type="button" class="palette-picker__item" role="menuitemradio" aria-checked="<?php echo $slug === $current ? 'true' : 'false'; ?>" data-palette-set="<?php echo esc_attr($slug); ?>" data-color="<?php echo esc_attr($main); ?>">
+                    <span class="palette-picker__swatch" style="--sw-a:<?php echo esc_attr($main); ?>;--sw-b:<?php echo esc_attr($accent); ?>" aria-hidden="true"></span>
+                    <span><?php echo esc_html($label); ?></span>
+                </button>
+            <?php endforeach; ?>
+        </div>
+    </div>
+    <?php
+}

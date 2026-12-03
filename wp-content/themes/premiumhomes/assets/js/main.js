@@ -29,6 +29,42 @@
     window.matchMedia('(min-width: 1025px)').addEventListener('change', (m) => { if (m.matches) { setNav(false); nav.style.top = ''; } });
   }
 
+  /* ---------- Colour palette picker (choice remembered on this device) ---------- */
+  $$('[data-palette-picker]').forEach((picker) => {
+    const btn = $('.palette-picker__toggle', picker);
+    const menu = $('.palette-picker__menu', picker);
+    const items = $$('[data-palette-set]', picker);
+    const mark = () => {
+      const cur = document.documentElement.getAttribute('data-palette');
+      items.forEach((i) => i.setAttribute('aria-checked', String(i.dataset.paletteSet === cur)));
+    };
+    const open = (show) => {
+      menu.hidden = !show;
+      btn.setAttribute('aria-expanded', String(show));
+      if (show) ($('[aria-checked="true"]', menu) || items[0]).focus();
+    };
+    mark();
+    btn.addEventListener('click', (e) => { e.stopPropagation(); open(menu.hidden); });
+    items.forEach((item) => item.addEventListener('click', () => {
+      document.documentElement.setAttribute('data-palette', item.dataset.paletteSet);
+      const meta = $('meta[name="theme-color"]');
+      if (meta) meta.content = item.dataset.color;
+      try { localStorage.setItem('ph_palette', item.dataset.paletteSet); } catch (err) { /* private mode */ }
+      mark();
+      open(false);
+      btn.focus();
+    }));
+    menu.addEventListener('keydown', (e) => {
+      const i = items.indexOf(document.activeElement);
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        items[(i + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length].focus();
+      }
+    });
+    document.addEventListener('click', (e) => { if (!picker.contains(e.target)) open(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { open(false); btn.focus(); } });
+  });
+
   /* ---------- Modals (native <dialog>) ---------- */
   document.addEventListener('click', (e) => {
     const opener = e.target.closest('[data-open-modal]');

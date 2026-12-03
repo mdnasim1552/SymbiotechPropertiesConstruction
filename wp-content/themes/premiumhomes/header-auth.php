@@ -1,10 +1,10 @@
 <?php defined('ABSPATH') || exit; ?>
 <!doctype html>
-<html <?php language_attributes(); ?>>
+<html <?php language_attributes(); ?> data-palette="<?php echo esc_attr(ph_palette()); ?>">
 <head>
     <meta charset="<?php bloginfo('charset'); ?>">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#065E33">
+    <?php ph_palette_head(); ?>
     <?php wp_head(); ?>
 </head>
 <body <?php body_class('auth-body'); ?>>
