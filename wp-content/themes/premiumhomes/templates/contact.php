@@ -31,10 +31,6 @@ while (have_posts()) : the_post();
                         <h2><?php esc_html_e('Send Us a Message', 'premiumhomes'); ?></h2>
                         <?php get_template_part('template-parts/lead-form', null, ['id' => 'contact', 'variant' => 'contact', 'button' => __('Send Message', 'premiumhomes')]); ?>
                     </div>
-                    <div class="green-card green-card--small">
-                        <h2><?php esc_html_e('Connect With Us', 'premiumhomes'); ?></h2>
-                        <?php ph_social_links('social social--footer'); ?>
-                    </div>
                 </div>
 
                 <div class="contact2__right" data-office-tabs>
