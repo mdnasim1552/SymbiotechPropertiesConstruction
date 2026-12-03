@@ -48,7 +48,9 @@ if (is_user_logged_in()) {
                     <a class="btn btn--dark btn--block" href="<?php echo esc_url(ph_opt('ph_predictor_url')); ?>" target="_blank" rel="noopener"><?php echo esc_html(ph_opt('ph_predictor_label')); ?></a>
                 <?php endif; ?>
                 <button type="button" class="btn btn--primary btn--block" data-open-modal="consult"><?php esc_html_e('Book a Consultation', 'premiumhomes'); ?></button>
-                <a class="btn btn--outline btn--block" href="<?php echo esc_url($login_url); ?>"><?php echo esc_html($login_label); ?></a>
+                <?php if (ph_account_button_on()) : ?>
+                    <a class="btn btn--outline btn--block" href="<?php echo esc_url($login_url); ?>"><?php echo esc_html($login_label); ?></a>
+                <?php endif; ?>
                 <a class="main-nav__hotline" href="<?php echo esc_attr(ph_tel(ph_opt('ph_phone'))); ?>">
                     <span class="feature__icon"><?php echo ph_icon('phone'); ?></span>
                     <span><small><?php esc_html_e('Hotline', 'premiumhomes'); ?></small><strong><?php echo esc_html(ph_opt('ph_phone')); ?></strong></span>
@@ -64,7 +66,9 @@ if (is_user_logged_in()) {
             <?php if (ph_opt('ph_predictor_url')) : ?>
                 <a class="btn-predictor hide-lg" href="<?php echo esc_url(ph_opt('ph_predictor_url')); ?>" target="_blank" rel="noopener"><?php echo esc_html(ph_opt('ph_predictor_label')); ?></a>
             <?php endif; ?>
-            <a class="btn-login hide-lg" href="<?php echo esc_url($login_url); ?>"><?php echo esc_html($login_label); ?></a>
+            <?php if (ph_account_button_on()) : ?>
+                <a class="btn-login hide-lg" href="<?php echo esc_url($login_url); ?>"><?php echo esc_html($login_label); ?></a>
+            <?php endif; ?>
             <?php ph_language_switcher('lang-switch lang-switch--header hide-lg', true); ?>
             <?php ph_palette_picker(); ?>
             <button type="button" class="icon-btn nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="<?php esc_attr_e('Open menu', 'premiumhomes'); ?>" data-nav-toggle>
