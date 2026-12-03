@@ -82,33 +82,6 @@ $feedback    = ph_opt_url('ph_feedback_url') ?: ph_page_url('contact');
         </div>
     </div>
 
-    <div class="container">
-        <div class="app-band">
-            <div>
-                <h3><?php echo esc_html(ph_opt('ph_app_title')); ?></h3>
-                <p><?php echo esc_html(ph_opt('ph_app_text')); ?></p>
-                <p class="app-band__cta"><?php echo ph_icon('arrow-right'); ?> <?php echo esc_html(ph_opt('ph_app_cta')); ?></p>
-            </div>
-            <div class="app-band__right">
-                <div class="app-band__stores">
-                    <?php if (ph_opt('ph_play_store')) : ?>
-                        <a class="store-btn" href="<?php echo esc_url(ph_opt('ph_play_store')); ?>" target="_blank" rel="noopener">
-                            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11.3 11.3 2.4 2.4-11 6.3 8.6-8.7zm0-2.2L6.3 2.2l11 6.3-2.4 2.4zm3.4-1.4 3 1.7c.8.5.8 1.3 0 1.8l-3 1.7-2.7-2.7 2.7-2.5z"/></svg>
-                            <span><?php esc_html_e('Play Store', 'premiumhomes'); ?></span>
-                        </a>
-                    <?php endif; ?>
-                    <?php if (ph_opt('ph_app_store')) : ?>
-                        <a class="store-btn" href="<?php echo esc_url(ph_opt('ph_app_store')); ?>" target="_blank" rel="noopener">
-                            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
-                            <span><?php esc_html_e('App Store', 'premiumhomes'); ?></span>
-                        </a>
-                    <?php endif; ?>
-                </div>
-                <?php ph_social_links('social social--footer'); ?>
-            </div>
-        </div>
-    </div>
-
     <div class="site-footer__bottom">
         <div class="container site-footer__bottom-inner">
             <p>&copy; <?php echo esc_html(ph_num(wp_date('Y'))); ?> <?php bloginfo('name'); ?>. <?php esc_html_e('All rights reserved.', 'premiumhomes'); ?></p>

@@ -88,7 +88,7 @@
   // Click on the backdrop closes the dialog.
   $$('dialog.modal').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d) d.close(); }));
 
-  /* ---------- Hero slider (fade) ---------- */
+  /* ---------- Hero slider (fade, or slide right-to-left with data-transition="slide") ---------- */
   $$('[data-slider]').forEach((root) => {
     const slides = $$('[data-slide]', root);
     if (slides.length < 2) return;
@@ -96,18 +96,34 @@
     let index = 0;
     let timer = null;
     const delay = parseInt(root.dataset.autoplay || '0', 10);
+    const sliding = root.dataset.transition === 'slide';
 
     const dots = slides.map((_, i) => {
       const b = document.createElement('button');
       b.type = 'button';
       b.setAttribute('aria-label', (PHD.i18n.slide || 'Slide') + ' ' + (i + 1));
-      b.addEventListener('click', () => { go(i); restart(); });
+      b.addEventListener('click', () => { go(i, i < index ? -1 : 1); restart(); });
       dotsWrap && dotsWrap.appendChild(b);
       return b;
     });
 
-    function go(i) {
+    function go(i, dir = 1) {
+      const from = index;
       index = (i + slides.length) % slides.length;
+      if (sliding && index !== from) {
+        // New slide starts just off-screen (right when moving forward, left when going back),
+        // the current one slides out the other way.
+        const back = dir < 0;
+        root.classList.toggle('is-reverse', back);
+        const incoming = slides[index];
+        incoming.classList.remove('is-leaving');
+        incoming.style.transition = 'none';
+        incoming.style.transform = 'translateX(' + (back ? '-100%' : '100%') + ')';
+        void incoming.offsetWidth; // apply the start position before animating
+        incoming.style.transition = '';
+        incoming.style.transform = '';
+        slides.forEach((s, n) => s.classList.toggle('is-leaving', n === from));
+      }
       slides.forEach((s, n) => {
         const active = n === index;
         s.classList.toggle('is-active', active);
@@ -124,11 +140,17 @@
 
     const prev = $('[data-slider-prev]', root);
     const next = $('[data-slider-next]', root);
-    prev && prev.addEventListener('click', () => { go(index - 1); restart(); });
+    prev && prev.addEventListener('click', () => { go(index - 1, -1); restart(); });
     next && next.addEventListener('click', () => { go(index + 1); restart(); });
-    root.addEventListener('mouseenter', () => clearInterval(timer));
-    root.addEventListener('mouseleave', restart);
-    root.addEventListener('focusin', () => clearInterval(timer));
+    // Pause while hovered or keyboard-focused, except image-only sliding banners, which keep moving.
+    if (!sliding) {
+      root.addEventListener('mouseenter', () => clearInterval(timer));
+      root.addEventListener('mouseleave', restart);
+      root.addEventListener('focusin', () => clearInterval(timer));
+      root.addEventListener('focusout', (e) => { if (!root.contains(e.relatedTarget)) restart(); });
+    }
+    // Browsers throttle timers in background tabs; start a fresh cycle when the tab is shown again.
+    document.addEventListener('visibilitychange', () => { if (document.hidden) clearInterval(timer); else restart(); });
 
     // Swipe on touch screens.
     let startX = null;
@@ -136,7 +158,7 @@
     root.addEventListener('touchend', (e) => {
       if (startX === null) return;
       const dx = e.changedTouches[0].clientX - startX;
-      if (Math.abs(dx) > 50) { go(index + (dx < 0 ? 1 : -1)); restart(); }
+      if (Math.abs(dx) > 50) { go(index + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1); restart(); }
       startX = null;
     });
 

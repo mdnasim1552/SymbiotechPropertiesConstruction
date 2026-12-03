@@ -1,11 +1,12 @@
 # BEGIN WordPress
+# Works in any folder (http://localhost:8080/premiumhomes/ or a domain root), so the same
+# file is used locally and on the server. The theme stops WordPress from rewriting it.
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
-RewriteBase /premiumhomes/
 RewriteRule ^index\.php$ - [L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule . /premiumhomes/index.php [L]
+RewriteRule . index.php [L]
 </IfModule>
 # END WordPress

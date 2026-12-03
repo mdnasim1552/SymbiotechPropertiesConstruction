@@ -232,7 +232,7 @@ $t = [
     'Nearby' => 'আশেপাশে',
     'Get brochure' => 'ব্রোশিওর দেখুন',
 
-    // Header, homepage and footer (dpremiumhomes.com layout)
+    // Header, homepage and footer
     'Eco Living' => 'ইকো লিভিং',
     'Book a Consultation' => 'পরামর্শ বুক করুন',
     'Projects by Community' => 'কমিউনিটি অনুযায়ী প্রকল্প',

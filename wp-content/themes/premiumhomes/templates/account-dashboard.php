@@ -2,7 +2,7 @@
 /**
  * Template Name: Account – My Account
  *
- * Member Portal (same sections as dpremiumhomes.com/user/dashboard):
+ * Member Portal:
  * Overview, Saved Properties, Explore Projects, Support & Inquiries — plus Account Settings.
  */
 defined('ABSPATH') || exit;

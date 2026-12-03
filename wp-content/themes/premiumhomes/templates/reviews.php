@@ -2,7 +2,7 @@
 /**
  * Template Name: Reviews
  *
- * Client video reviews (Dashboard → Reviews), laid out like dpremiumhomes.com/reviews.
+ * Client video reviews (Dashboard → Reviews).
  */
 defined('ABSPATH') || exit;
 

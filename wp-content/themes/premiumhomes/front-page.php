@@ -1,6 +1,6 @@
 <?php
 /**
- * Homepage (same sections and order as dpremiumhomes.com).
+ * Homepage.
  */
 defined('ABSPATH') || exit;
 
@@ -16,7 +16,7 @@ $slides = ph_hero_slides();
 ?>
 
 <?php /* 1. Hero slider */ ?>
-<section class="hs" data-slider data-autoplay="5000" aria-roledescription="carousel" aria-label="<?php esc_attr_e('Featured projects', 'premiumhomes'); ?>">
+<section class="hs" data-slider data-transition="slide" data-autoplay="2800" aria-roledescription="carousel" aria-label="<?php esc_attr_e('Featured projects', 'premiumhomes'); ?>">
     <div class="hs__slides">
         <?php if ($slides) :
             foreach ($slides as $i => $aid) : ?>

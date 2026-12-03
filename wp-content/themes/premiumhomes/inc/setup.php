@@ -165,6 +165,9 @@ add_action('wp_head', function () {
     echo '<script type="application/ld+json">' . wp_json_encode($data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . '</script>' . "\n";
 });
 
+/* The .htaccess in git works in any folder; keep WordPress from replacing it with a folder-specific copy. */
+add_filter('flush_rewrite_rules_hard', '__return_false');
+
 /* Theme activation: register types, then flush permalinks. */
 add_action('after_switch_theme', function () {
     ph_register_content_types();
