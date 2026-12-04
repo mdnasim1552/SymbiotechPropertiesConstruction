@@ -76,6 +76,11 @@ function ph_handle_lead(): void
     if ($project && get_post_type($project) !== 'project') {
         $project = 0;
     }
+    // "Ask about this unit": "projectID:index" into that project's unit list (details come from the project, not the browser).
+    $unit = [];
+    if (preg_match('/^(\d+):(\d+)$/', sanitize_text_field(wp_unslash($_POST['unit'] ?? '')), $m) && $project && (int) $m[1] === $project) {
+        $unit = ph_unit_mix($project)[(int) $m[2]] ?? [];
+    }
 
     // Simple rate limit: 5 enquiries per IP per 10 minutes.
     $ip  = isset($_SERVER['REMOTE_ADDR']) ? sanitize_text_field(wp_unslash($_SERVER['REMOTE_ADDR'])) : '';
@@ -101,6 +106,7 @@ function ph_handle_lead(): void
         'ph_phone'   => $phone,
         'ph_email'   => $email,
         'ph_project' => $project ?: '',
+        'ph_unit'    => $unit ? implode("\n", ph_unit_details($unit)) : '',
         'ph_subject' => $subject,
         'ph_message' => $message,
         'ph_source'  => $back,
@@ -120,6 +126,7 @@ function ph_handle_lead(): void
         __('Phone', 'premiumhomes') . ': ' . $phone,
         $email ? __('Email', 'premiumhomes') . ': ' . $email : '',
         $project ? __('Project', 'premiumhomes') . ': ' . get_the_title($project) : '',
+        $unit ? "\n" . __('Unit enquired about', 'premiumhomes') . ":\n  " . implode("\n  ", ph_unit_details($unit)) . "\n" : '',
         $subject ? __('Subject', 'premiumhomes') . ': ' . $subject : '',
         $message ? __('Message', 'premiumhomes') . ":\n" . $message : '',
         '',
@@ -127,9 +134,35 @@ function ph_handle_lead(): void
         admin_url('post.php?post=' . $lead_id . '&action=edit'),
     ], fn($line) => $line !== null));
     $headers = $email ? ['Reply-To: ' . $name . ' <' . $email . '>'] : [];
-    wp_mail($to, sprintf(__('New enquiry: %s', 'premiumhomes'), $name), $body, $headers);
+    $mail_subject = sprintf(__('New enquiry: %s', 'premiumhomes'), $name);
+    if ($unit) {
+        $mail_subject .= ' – ' . get_the_title($project) . ', ' . $unit['name'];
+    }
+    wp_mail($to, $mail_subject, $body, $headers);
 
     $respond(true, $thanks);
+}
+
+/** One line per known detail of a unit from the project's unit list, e.g. "Size: 1,930 sqft". */
+function ph_unit_details(array $u): array
+{
+    $size = str_replace(',', '', $u['size']);
+    $rows = [
+        __('Unit', 'premiumhomes')      => $u['name'],
+        __('Size', 'premiumhomes')      => $u['size'] !== '' ? (is_numeric($size) ? number_format((float) $size) : $u['size']) . ' ' . __('sqft', 'premiumhomes') : '',
+        __('Bedrooms', 'premiumhomes')  => $u['beds'],
+        __('Bathrooms', 'premiumhomes') => $u['baths'],
+        __('Balconies', 'premiumhomes') => $u['balcony'],
+        __('Facing', 'premiumhomes')    => $u['facing'],
+        __('Status', 'premiumhomes')    => $u['status'],
+    ];
+    $lines = [];
+    foreach ($rows as $label => $value) {
+        if ($value !== '') {
+            $lines[] = $label . ': ' . $value;
+        }
+    }
+    return $lines;
 }
 
 /* ---------- Newsletter signup (footer) ---------- */
@@ -328,6 +361,7 @@ function ph_lead_details_box(WP_Post $post): void
         __('Phone', 'premiumhomes')    => $phone ? '<a href="' . esc_attr(ph_tel($phone)) . '">' . esc_html($phone) . '</a>' : '—',
         __('Email', 'premiumhomes')    => $email ? '<a href="mailto:' . esc_attr($email) . '">' . esc_html($email) . '</a>' : '—',
         __('Project', 'premiumhomes')  => $pid ? '<a href="' . esc_url(get_permalink($pid)) . '" target="_blank">' . esc_html(get_the_title($pid)) . '</a>' : '—',
+        __('Unit', 'premiumhomes')     => nl2br(esc_html(get_post_meta($post->ID, 'ph_unit', true))) ?: '—',
         __('Subject', 'premiumhomes')  => esc_html(get_post_meta($post->ID, 'ph_subject', true)) ?: '—',
         __('Message', 'premiumhomes')  => nl2br(esc_html(get_post_meta($post->ID, 'ph_message', true))) ?: '—',
         __('Sent from', 'premiumhomes') => esc_html(get_post_meta($post->ID, 'ph_source', true)) ?: '—',

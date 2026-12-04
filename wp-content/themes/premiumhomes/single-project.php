@@ -133,7 +133,7 @@ while (have_posts()) : the_post();
                 <section id="units" class="project-section">
                     <h2><?php esc_html_e('Available units', 'premiumhomes'); ?></h2>
                     <div class="units">
-                        <?php foreach ($units as $u) :
+                        <?php foreach ($units as $ui => $u) :
                             $sold = (bool) preg_match('/sold|booked|বিক্রি/i', $u['status']); ?>
                             <article class="unit<?php echo $sold ? ' unit--sold' : ''; ?>">
                                 <header class="unit__head">
@@ -150,7 +150,7 @@ while (have_posts()) : the_post();
                                     <?php if ($u['facing'] !== '') : ?><li><?php echo ph_icon('pin'); ?> <?php echo esc_html($u['facing']); ?></li><?php endif; ?>
                                 </ul>
                                 <?php if (!$sold) : ?>
-                                    <button type="button" class="link-arrow" data-open-modal="consult" data-project="<?php echo esc_attr($pid); ?>"><?php esc_html_e('Ask about this unit', 'premiumhomes'); ?> <?php echo ph_icon('arrow-right'); ?></button>
+                                    <button type="button" class="link-arrow" data-open-modal="consult" data-project="<?php echo esc_attr($pid); ?>" data-unit="<?php echo esc_attr($pid . ':' . $ui); ?>" data-unit-label="<?php echo esc_attr(ph_unit_label($u)); ?>"><?php esc_html_e('Ask about this unit', 'premiumhomes'); ?> <?php echo ph_icon('arrow-right'); ?></button>
                                 <?php endif; ?>
                             </article>
                         <?php endforeach; ?>

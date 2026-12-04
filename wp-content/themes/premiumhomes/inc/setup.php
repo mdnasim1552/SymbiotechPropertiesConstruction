@@ -48,6 +48,7 @@ add_action('wp_enqueue_scripts', function () {
             'sending'       => __('Sending…', 'premiumhomes'),
             'error'         => __('Something went wrong. Please call us instead.', 'premiumhomes'),
             'emptyWishlist' => __('Your wishlist is empty. Tap the heart on any project to save it here.', 'premiumhomes'),
+            'aboutUnit'     => __('Enquiring about:', 'premiumhomes'),
             'saved'         => __('Saved to wishlist', 'premiumhomes'),
             'save'          => __('Save to wishlist', 'premiumhomes'),
             'nameRequired'  => __('Please enter your name.', 'premiumhomes'),

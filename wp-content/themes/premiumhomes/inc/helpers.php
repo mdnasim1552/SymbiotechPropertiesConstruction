@@ -281,6 +281,17 @@ function ph_unit_mix(?int $id = null): array
     return $units;
 }
 
+/** Short label for a unit, e.g. "Unit A · 1,930 sqft". */
+function ph_unit_label(array $u): string
+{
+    $size = str_replace(',', '', $u['size']);
+    $parts = [$u['name']];
+    if ($u['size'] !== '') {
+        $parts[] = ph_num(is_numeric($size) ? number_format((float) $size) : $u['size']) . ' ' . __('sqft', 'premiumhomes');
+    }
+    return implode(' · ', $parts);
+}
+
 function ph_first_term(string $taxonomy, ?int $id = null): ?WP_Term
 {
     $terms = get_the_terms($id ?: get_the_ID(), $taxonomy);

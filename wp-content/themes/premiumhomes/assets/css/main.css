@@ -374,6 +374,7 @@ a.badge:hover { color: inherit; filter: brightness(1.08); }
 .field textarea { resize: vertical; min-height: 90px; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--brand-600); background: #fff; }
 .field .is-invalid { border-color: var(--danger); background: #fff6f5; }
+.lead-form__unit { margin: 0; padding: 10px 14px; border-radius: 10px; background: var(--brand-50); color: var(--brand-800); border: 1px solid var(--brand-100); font-weight: 600; font-size: .92rem; }
 .lead-form__status { margin: 0; font-size: .92rem; min-height: 0; }
 .lead-form__status:empty { display: none; }
 .lead-form__status.is-success { padding: 12px 14px; border-radius: 10px; background: var(--brand-50); color: var(--brand-800); border: 1px solid var(--brand-100); }
@@ -817,6 +818,7 @@ a.prog-card:hover::after { background: color-mix(in srgb, var(--brand-800) 55%, 
 /* Footer (their layout) */
 .site-footer { background: var(--brand-950); color: rgba(255, 255, 255, .85); }
 .site-footer__grid { grid-template-columns: 1.2fr 1fr 1.2fr 1.1fr; padding-block: 64px 40px; }
+.site-footer__grid--no-menu { grid-template-columns: 1.3fr 1.2fr 1.1fr; } /* Quick Menu switched off: three columns */
 .footer-logo img { width: 210px; height: auto; }
 .site-footer__brand p { margin: 16px 0; font-size: .92rem; }
 .site-footer__title { font-family: var(--font-body); font-size: 1.05rem; font-weight: 600; letter-spacing: 0; text-transform: none; color: #fff; margin-bottom: 16px; padding-bottom: 8px; position: relative; }

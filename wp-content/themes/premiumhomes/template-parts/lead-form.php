@@ -31,6 +31,10 @@ if (is_user_logged_in() && !current_user_can('edit_posts')) {
     <input type="hidden" name="ph_nonce" value="<?php echo esc_attr(wp_create_nonce('ph_public')); ?>">
     <input type="hidden" name="source" value="<?php echo esc_url(remove_query_arg('enquiry', $current)); ?>">
     <?php if ($contact) : ?><input type="hidden" name="form" value="contact"><?php endif; ?>
+    <?php if (!$contact) : ?>
+        <input type="hidden" name="unit" value="" data-lead-unit-input>
+        <p class="lead-form__unit" data-lead-unit hidden></p>
+    <?php endif; ?>
 
     <div class="hp" aria-hidden="true">
         <label>Leave this field empty <input type="text" name="ph_hp" value="" tabindex="-1" autocomplete="one-time-code"></label>

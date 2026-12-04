@@ -75,6 +75,14 @@
       const project = opener.dataset.project;
       const select = $('select[name="project"]', dialog);
       if (select && project) select.value = project;
+      // "Ask about this unit": send which unit, and show it in the form.
+      const unitInput = $('[data-lead-unit-input]', dialog);
+      const unitNote = $('[data-lead-unit]', dialog);
+      if (unitInput) unitInput.value = opener.dataset.unit || '';
+      if (unitNote) {
+        unitNote.textContent = opener.dataset.unitLabel ? (PHD.i18n.aboutUnit || 'Enquiring about:') + ' ' + opener.dataset.unitLabel : '';
+        unitNote.hidden = !opener.dataset.unitLabel;
+      }
       dialog.showModal();
       const first = $('input:not([type="hidden"]):not([tabindex="-1"])', dialog);
       if (first) setTimeout(() => first.focus(), 50);
@@ -315,6 +323,14 @@
   /* ---------- Lead forms (AJAX) ---------- */
   $$('[data-lead-form]').forEach((form) => {
     const status = $('[data-lead-status]', form);
+    // A unit belongs to one project: choosing another project drops it.
+    const unitInput = $('[data-lead-unit-input]', form);
+    form.elements.project && form.elements.project.addEventListener('change', () => {
+      if (!unitInput || !unitInput.value) return;
+      unitInput.value = '';
+      const note = $('[data-lead-unit]', form);
+      if (note) { note.textContent = ''; note.hidden = true; }
+    });
     const button = $('button[type="submit"]', form);
 
     form.addEventListener('submit', async (e) => {

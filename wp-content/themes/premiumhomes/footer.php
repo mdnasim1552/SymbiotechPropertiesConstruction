@@ -18,7 +18,7 @@ $feedback    = ph_opt_url('ph_feedback_url') ?: ph_page_url('contact');
 <?php endif; ?>
 
 <footer class="site-footer">
-    <div class="container site-footer__grid">
+    <div class="container site-footer__grid<?php echo ph_footer_menu_on() ? '' : ' site-footer__grid--no-menu'; ?>">
         <div class="site-footer__brand">
             <a class="footer-logo" href="<?php echo esc_url(home_url('/')); ?>">
                 <?php if ($light_logo) : ?>
@@ -41,6 +41,7 @@ $feedback    = ph_opt_url('ph_feedback_url') ?: ph_page_url('contact');
             <?php ph_social_links('social social--footer'); ?>
         </div>
 
+        <?php if (ph_footer_menu_on()) : ?>
         <div>
             <h3 class="site-footer__title"><?php esc_html_e('Quick Menu', 'premiumhomes'); ?></h3>
             <?php
@@ -53,6 +54,7 @@ $feedback    = ph_opt_url('ph_feedback_url') ?: ph_page_url('contact');
             ]);
             ?>
         </div>
+        <?php endif; ?>
 
         <div>
             <h3 class="site-footer__title"><?php esc_html_e('Contact Us', 'premiumhomes'); ?></h3>
