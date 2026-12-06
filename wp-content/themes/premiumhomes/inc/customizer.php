@@ -89,6 +89,7 @@ add_action('customize_register', function (WP_Customize_Manager $wp) {
             'ph_feedback_qr'     => [__('Feedback QR code image', 'premiumhomes'), 'image'],
             'ph_feedback_url'    => [__('"Give Feedback" link (empty = contact page)', 'premiumhomes'), 'url'],
             'ph_newsletter_text' => [__('Newsletter text', 'premiumhomes'), 'text'],
+            'ph_copyright'       => [__('Copyright text, shown after "© year" (empty = Site Title. All rights reserved.)', 'premiumhomes'), 'text'],
             'ph_app_title'       => [__('App block heading', 'premiumhomes'), 'text'],
             'ph_app_text'        => [__('App block text', 'premiumhomes'), 'text'],
             'ph_app_cta'         => [__('App block small text', 'premiumhomes'), 'text'],

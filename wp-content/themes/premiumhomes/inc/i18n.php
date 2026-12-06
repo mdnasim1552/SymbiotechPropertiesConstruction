@@ -36,6 +36,7 @@ add_filter('pll_copy_post_metas', function (array $keys, bool $sync) {
         'ph_about_stats', 'ph_why_title', 'ph_why_text', 'ph_why_points', 'ph_values_title', 'ph_values_text', 'ph_values',
         'ph_journey_title', 'ph_journey', 'ph_partners_title', 'ph_about_cta_title', 'ph_about_cta_text', 'ph_about_cta_button',
         'ph_contact_title', 'ph_contact_title_hl', 'ph_contact_text', 'ph_offices', 'ph_departments', 'ph_subject',
+        'ph_dept_eyebrow', 'ph_dept_title', 'ph_dept_title_hl', 'ph_dept_text',
     ];
     return array_values(array_diff($keys, $per_language));
 }, 10, 2);

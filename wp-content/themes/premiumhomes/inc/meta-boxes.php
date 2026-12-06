@@ -78,6 +78,10 @@ function ph_field_sets(): array
                 'ph_contact_text'     => ['label' => __('Text under heading', 'premiumhomes'), 'type' => 'text', 'wide' => true],
                 'ph_offices'          => ['label' => __('Offices (one per line: name | address | phone | email | hours — separate hour lines with ;)', 'premiumhomes'), 'type' => 'textarea', 'wide' => true, 'placeholder' => 'Corporate Office | Land View Commercial Center… | +8801958253300 | info@… | Saturday - Thursday: 9:30 AM - 6:30 PM; Friday: Closed'],
                 'ph_departments'      => ['label' => __('Departments (one per line: name | email | phone)', 'premiumhomes'), 'type' => 'textarea', 'wide' => true],
+                'ph_dept_eyebrow'     => ['label' => __('Departments: small label above the heading (empty = default)', 'premiumhomes'), 'type' => 'text', 'placeholder' => 'Departments'],
+                'ph_dept_title'       => ['label' => __('Departments: heading, first part (empty = default)', 'premiumhomes'), 'type' => 'text', 'placeholder' => 'Reach the Right'],
+                'ph_dept_title_hl'    => ['label' => __('Departments: heading, green part (empty = default)', 'premiumhomes'), 'type' => 'text', 'placeholder' => 'Department'],
+                'ph_dept_text'        => ['label' => __('Departments: text under the heading (empty = default)', 'premiumhomes'), 'type' => 'text', 'wide' => true, 'placeholder' => 'Contact the relevant team directly for faster and more personalised assistance.'],
             ],
         ],
         'page:policy' => [

@@ -79,9 +79,10 @@ while (have_posts()) : the_post();
         <section class="section section--tight">
             <div class="container">
                 <div class="center-head center-head--team">
-                    <p class="center-head__eyebrow"><?php esc_html_e('Departments', 'premiumhomes'); ?></p>
-                    <h2><?php esc_html_e('Reach the Right', 'premiumhomes'); ?> <span><?php esc_html_e('Department', 'premiumhomes'); ?></span></h2>
-                    <p><?php esc_html_e('Contact the relevant team directly for faster and more personalised assistance.', 'premiumhomes'); ?></p>
+                    <?php // Editable in Pages → Contact → "Contact page sections"; empty fields use the default (translated) text. ?>
+                    <p class="center-head__eyebrow"><?php echo esc_html(ph_meta('ph_dept_eyebrow') ?: __('Departments', 'premiumhomes')); ?></p>
+                    <h2><?php echo esc_html(ph_meta('ph_dept_title') ?: __('Reach the Right', 'premiumhomes')); ?> <span><?php echo esc_html(ph_meta('ph_dept_title_hl') ?: __('Department', 'premiumhomes')); ?></span></h2>
+                    <p><?php echo esc_html(ph_meta('ph_dept_text') ?: __('Contact the relevant team directly for faster and more personalised assistance.', 'premiumhomes')); ?></p>
                 </div>
                 <div class="depts">
                     <?php foreach ($depts as $d) :

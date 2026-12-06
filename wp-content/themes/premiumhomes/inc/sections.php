@@ -36,6 +36,18 @@ function ph_footer_menu_on(): bool
     return (bool) get_theme_mod('ph_show_footer_menu', true);
 }
 
+/** Is the footer's Mobile App block (store buttons) switched on? Off unless ticked. */
+function ph_app_band_on(): bool
+{
+    return (bool) get_theme_mod('ph_show_app_band', false);
+}
+
+/** Is the language switcher (English / বাংলা) shown in the header and mobile menu? */
+function ph_language_switcher_on(): bool
+{
+    return (bool) get_theme_mod('ph_show_lang_switch', true);
+}
+
 /** Which switchable section a page belongs to (English or Bangla copy), or ''. */
 function ph_section_of_page(int $page_id): string
 {
@@ -131,10 +143,24 @@ add_action('customize_register', function (WP_Customize_Manager $wp) {
         'section'     => 'ph_sections',
         'type'        => 'checkbox',
     ]);
+    $wp->add_setting('ph_show_lang_switch', ['default' => true, 'sanitize_callback' => fn($v) => (bool) $v]);
+    $wp->add_control('ph_show_lang_switch', [
+        'label'       => __('Show the language switcher (English / বাংলা)', 'premiumhomes'),
+        'description' => __('Hides the switcher in the header and the mobile menu. The Bangla pages keep working at their /bn/ links.', 'premiumhomes'),
+        'section'     => 'ph_sections',
+        'type'        => 'checkbox',
+    ]);
     $wp->add_setting('ph_show_footer_menu', ['default' => true, 'sanitize_callback' => fn($v) => (bool) $v]);
     $wp->add_control('ph_show_footer_menu', [
         'label'       => __('Show the Quick Menu in the footer', 'premiumhomes'),
         'description' => __('Its links are edited in Appearance → Menus (Footer menu).', 'premiumhomes'),
+        'section'     => 'ph_sections',
+        'type'        => 'checkbox',
+    ]);
+    $wp->add_setting('ph_show_app_band', ['default' => false, 'sanitize_callback' => fn($v) => (bool) $v]);
+    $wp->add_control('ph_show_app_band', [
+        'label'       => __('Show the Mobile App block in the footer', 'premiumhomes'),
+        'description' => __('Its heading, text and store links are set under Premium Homes settings → Footer.', 'premiumhomes'),
         'section'     => 'ph_sections',
         'type'        => 'checkbox',
     ]);

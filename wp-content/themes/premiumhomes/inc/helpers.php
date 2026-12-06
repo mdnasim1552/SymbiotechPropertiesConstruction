@@ -72,6 +72,7 @@ function ph_defaults(): array
         'ph_footer_text'  => 'Empowering communities through compassion and dedication to making a positive difference.',
         'ph_feedback_url' => '',
         'ph_newsletter_text' => 'Stay updated with our latest news and promotions.',
+        'ph_copyright'       => '',
         'ph_app_title'    => 'Mobile App',
         'ph_app_text'     => 'Get Your Own Home Through Us',
         'ph_app_cta'      => 'Get It On App Stores Now!',
@@ -91,7 +92,7 @@ function ph_translatable_opts(): array
         'ph_find_title', 'ph_find_text', 'ph_progress_title', 'ph_progress_text',
         'ph_progress1_title', 'ph_progress1_sub', 'ph_progress2_title', 'ph_progress2_sub', 'ph_progress3_title', 'ph_progress3_sub',
         'ph_cta_title', 'ph_cta_text', 'ph_cta_button',
-        'ph_footer_text', 'ph_newsletter_text', 'ph_app_title', 'ph_app_text', 'ph_app_cta',
+        'ph_footer_text', 'ph_newsletter_text', 'ph_copyright', 'ph_app_title', 'ph_app_text', 'ph_app_cta',
         'ph_support_hours', 'ph_support_office',
     ];
 }
@@ -174,7 +175,7 @@ function ph_tr_id(int $id): int
 /** EN | বাংলা switcher. */
 function ph_language_switcher(string $class = 'lang-switch', bool $compact = false): void
 {
-    if (!function_exists('pll_the_languages')) {
+    if (!function_exists('pll_the_languages') || !ph_language_switcher_on()) {
         return;
     }
     $langs = pll_the_languages(['raw' => 1, 'hide_if_empty' => 0, 'hide_if_no_translation' => 0]);
