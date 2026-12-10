@@ -1,33 +1,50 @@
 <#
-  Builds a deployment package of this site in a folder next to the project:
+  Builds a ready-to-publish copy of this site in a folder next to the project:
 
     premiumhomes-deploy\site-files.zip   all site files, without git data, wp-config.php,
                                          logs, backups and this deploy folder
-    premiumhomes-deploy\database.sql     export of the local database
-    premiumhomes-deploy\wp-config.php    live-server config template to fill in
+    premiumhomes-deploy\database.sql     the local database, with every link already changed
+                                         from the local address to the live one
+    premiumhomes-deploy\wp-config.php    live-server config template (live address filled in)
 
   Run from anywhere (XAMPP's MySQL must be running):
     powershell -ExecutionPolicy Bypass -File C:\xampp\htdocs\premiumhomes\deploy\package.ps1
 
-  Options:
-    -Database premiumhomes  -DbUser root  -DbPassword ""  -MysqlBin C:\xampp\mysql\bin  -OutDir <folder>
+  To publish to a different address:
+    ... package.ps1 -SiteUrl https://www.example.com
+
+  Other options:
+    -Database premiumhomes  -DbUser root  -DbPassword ""  -XamppDir C:\xampp  -OutDir <folder>
 #>
 param(
+    [string]$SiteUrl    = 'http://www.symbiotechpropertiesandconstructionbd.wuaze.com',
     [string]$Database   = 'premiumhomes',
     [string]$DbUser     = 'root',
     [string]$DbPassword = '',
-    [string]$MysqlBin   = 'C:\xampp\mysql\bin',
+    [string]$XamppDir   = 'C:\xampp',
     [string]$OutDir     = ''
 )
 
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
 
+$SiteUrl = $SiteUrl.TrimEnd('/')
+if ($SiteUrl -notmatch '^https?://[^/]+') { throw "-SiteUrl must start with http:// or https:// (got '$SiteUrl')" }
+
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path.TrimEnd('\')
 if (-not $OutDir) { $OutDir = Join-Path (Split-Path -Parent $root) 'premiumhomes-deploy' }
 New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
 $zipPath = Join-Path $OutDir 'site-files.zip'
 $sqlPath = Join-Path $OutDir 'database.sql'
+
+$mysql = Join-Path $XamppDir 'mysql\bin\mysql.exe'
+$dump  = Join-Path $XamppDir 'mysql\bin\mysqldump.exe'
+$php   = Join-Path $XamppDir 'php\php.exe'
+foreach ($exe in @($mysql, $dump, $php)) {
+    if (-not (Test-Path $exe)) { throw "$exe not found (use -XamppDir)" }
+}
+$auth = @("--user=$DbUser", '--default-character-set=utf8mb4')
+if ($DbPassword) { $auth += "--password=$DbPassword" }
 
 # Paths are relative to the project root, with forward slashes.
 function Test-Skip([string]$rel) {
@@ -55,26 +72,49 @@ try {
 finally { $zip.Dispose() }
 Write-Host ("  {0} files -> {1} ({2:N0} MB)" -f $count, $zipPath, ((Get-Item $zipPath).Length / 1MB))
 
-# wp-config template for the server
-Copy-Item (Join-Path $PSScriptRoot 'wp-config.production.php') (Join-Path $OutDir 'wp-config.php') -Force
+# 2. wp-config template with the live address filled in
+$forceSsl = if ($SiteUrl.StartsWith('https://')) { 'true' } else { 'false' }
+$config = (Get-Content -Raw -Encoding UTF8 (Join-Path $PSScriptRoot 'wp-config.production.php')).
+    Replace('__SITE_URL__', $SiteUrl).Replace('__FORCE_SSL__', $forceSsl)
+[System.IO.File]::WriteAllText((Join-Path $OutDir 'wp-config.php'), $config, (New-Object System.Text.UTF8Encoding $false))
 Write-Host "  wp-config template -> $(Join-Path $OutDir 'wp-config.php')"
 
-# 2. Database -> .sql
-$dump = Join-Path $MysqlBin 'mysqldump.exe'
-if (-not (Test-Path $dump)) { throw "mysqldump.exe not found in $MysqlBin (use -MysqlBin)" }
-Write-Host "Exporting database '$Database' ..."
-$dumpArgs = @("--user=$DbUser", '--default-character-set=utf8mb4', '--single-transaction',
-              '--add-drop-table', '--routines', '--triggers', "--result-file=$sqlPath", $Database)
-if ($DbPassword) { $dumpArgs = @("--password=$DbPassword") + $dumpArgs }
-& $dump @dumpArgs
-if ($LASTEXITCODE -ne 0) { throw "mysqldump failed (exit $LASTEXITCODE). Is MySQL running?" }
-Write-Host ("  -> {0} ({1:N1} MB)" -f $sqlPath, ((Get-Item $sqlPath).Length / 1MB))
+# 3. Database: copy it, change the address in the copy, export the copy
+$localUrl = (& $mysql @auth --batch --skip-column-names `
+    "--execute=SELECT option_value FROM wp_options WHERE option_name='siteurl'" $Database)
+if ($LASTEXITCODE -ne 0 -or -not $localUrl) { throw "Could not read the site address from '$Database'. Is MySQL running?" }
+$localUrl = "$localUrl".Trim().TrimEnd('/')
+Write-Host "Exporting database '$Database' ($localUrl -> $SiteUrl) ..."
+
+$tmpDb  = "${Database}_deploy_tmp"
+$tmpSql = Join-Path $OutDir "$tmpDb.sql"
+try {
+    & $dump @auth --single-transaction --add-drop-table --routines --triggers "--result-file=$tmpSql" $Database
+    if ($LASTEXITCODE -ne 0) { throw "mysqldump failed (exit $LASTEXITCODE). Is MySQL running?" }
+
+    & $mysql @auth "--execute=DROP DATABASE IF EXISTS ``$tmpDb``; CREATE DATABASE ``$tmpDb`` CHARACTER SET utf8mb4"
+    if ($LASTEXITCODE -ne 0) { throw 'Could not create the temporary database.' }
+    & $mysql @auth "--execute=source $($tmpSql.Replace('\', '/'))" $tmpDb
+    if ($LASTEXITCODE -ne 0) { throw 'Could not load the database copy.' }
+
+    $srArgs = @((Join-Path $PSScriptRoot 'search-replace.php'), '--host=127.0.0.1', "--user=$DbUser",
+                "--db=$tmpDb", "--from=$localUrl", "--to=$SiteUrl")
+    if ($DbPassword) { $srArgs += "--pass=$DbPassword" }
+    & $php @srArgs
+    if ($LASTEXITCODE -ne 0) { throw 'Changing the site address failed (see above).' }
+
+    & $dump @auth --single-transaction --add-drop-table --routines --triggers "--result-file=$sqlPath" $tmpDb
+    if ($LASTEXITCODE -ne 0) { throw "mysqldump of the copy failed (exit $LASTEXITCODE)." }
+}
+finally {
+    & $mysql @auth "--execute=DROP DATABASE IF EXISTS ``$tmpDb``"
+    if (Test-Path $tmpSql) { Remove-Item $tmpSql -Force }
+}
+Write-Host ("  -> {0} ({1:N1} MB), links point to {2}" -f $sqlPath, ((Get-Item $sqlPath).Length / 1MB), $SiteUrl)
 
 Write-Host ''
-Write-Host 'Done. On the server:'
-Write-Host '  1. Extract site-files.zip into public_html (or the domain folder).'
-Write-Host '  2. Create a database and import database.sql.'
-Write-Host '  3. Fill in wp-config.php (database + fresh keys) and upload it to the site root.'
-Write-Host '  4. Replace http://localhost:8080/premiumhomes with https://your-domain in the database'
-Write-Host '     (Better Search Replace plugin, or: wp search-replace ... --all-tables).'
-Write-Host '  5. Settings -> Permalinks -> Save.'
+Write-Host "Done. To publish to $SiteUrl :"
+Write-Host '  1. Upload site-files.zip to the site folder (htdocs / public_html) and extract it there.'
+Write-Host '  2. In phpMyAdmin, open the site database, drop its tables, then import database.sql.'
+Write-Host '  3. First time only: fill in the database details in wp-config.php and upload it.'
+Write-Host '  4. Open the site in a private window. Nothing else to change.'

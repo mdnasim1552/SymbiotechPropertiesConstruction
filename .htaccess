@@ -1,12 +1,15 @@
 # BEGIN WordPress
-# Works in any folder (http://localhost:8080/premiumhomes/ or a domain root), so the same
-# file is used locally and on the server. The theme stops WordPress from rewriting it.
+# One file for every location: it works in a subfolder (http://localhost:8080/premiumhomes/)
+# and at a domain root (the live site). BASE is the folder the site is in, worked out on
+# each request, so no RewriteBase is needed. The theme stops WordPress from rewriting this file.
 <IfModule mod_rewrite.c>
 RewriteEngine On
+RewriteCond %{REQUEST_URI}::$0 ^(/.+)/(.*)::\2$
+RewriteRule .* - [E=BASE:%1]
 RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
 RewriteRule ^index\.php$ - [L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule . index.php [L]
+RewriteRule . %{ENV:BASE}/index.php [L]
 </IfModule>
 # END WordPress

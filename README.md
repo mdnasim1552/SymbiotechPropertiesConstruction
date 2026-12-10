@@ -84,11 +84,47 @@ wp eval-file wp-content/themes/premiumhomes/languages/build-bn.php
 
 ## Deploying to a server
 
-1. Upload the files (or `git pull` on the server) and create `wp-config.php` with the server's
-   database details and fresh security keys.
-2. Import the database, then replace the local address with the live one:
+The live site is **http://www.symbiotechpropertiesandconstructionbd.wuaze.com** (InfinityFree).
+
+### 1. Build the package (on your PC)
+
+With XAMPP's MySQL running, in PowerShell:
+```
+powershell -ExecutionPolicy Bypass -File C:\xampp\htdocs\premiumhomes\deploy\package.ps1
+```
+This creates `C:\xampp\htdocs\premiumhomes-deploy\`:
+
+| File | What it is |
+|---|---|
+| `site-files.zip` | All site files (no git data, no local `wp-config.php`) |
+| `database.sql` | A copy of the local database with every link already changed to the live address. Settings stored by WordPress and plugins are changed safely, so nothing breaks. Your local database is not touched. |
+| `wp-config.php` | Live-server config template with the live address filled in |
+
+To publish somewhere else, add `-SiteUrl https://www.example.com`.
+
+### 2. Upload (InfinityFree control panel)
+
+1. **Files:** in the file manager, open `htdocs`, choose **Upload → Zip & Extract** and pick
+   `site-files.zip`. Keep the server's own `wp-config.php`.
+2. **Database:** in phpMyAdmin, open the site database, select all tables → **Drop**, then
+   **Import** `database.sql`.
+3. **First time only:** fill in the database details and fresh keys in the generated
+   `wp-config.php` and upload it to `htdocs`. The live server's copy must keep `$table_prefix = 'wp_'`
+   and these two lines (above "That's all, stop editing!"):
+   ```php
+   define( 'WP_HOME', 'http://www.symbiotechpropertiesandconstructionbd.wuaze.com' );
+   define( 'WP_SITEURL', 'http://www.symbiotechpropertiesandconstructionbd.wuaze.com' );
    ```
-   wp search-replace http://localhost:8080/premiumhomes https://your-domain --all-tables
-   ```
-3. In **Settings → Permalinks**, click Save.
-4. Set up outgoing mail in **WP Mail SMTP** so form notifications are delivered.
+4. Open the site in a private window. No search-replace plugin or permalink saving is needed.
+
+### Good to know
+
+- `.htaccess` works both locally (in `/premiumhomes/`) and at a domain root, so the same file is
+  uploaded everywhere. The theme stops WordPress from rewriting it.
+- **Once the site is live, its database is the real one.** Importing `database.sql` again replaces
+  everything on the live site (new leads, edits made in the live admin). For code-only changes,
+  upload just the changed files, e.g. `wp-content/themes/premiumhomes/`.
+- InfinityFree limits single files to 10 MB, so WordPress's 14 MB
+  `wp-includes/js/dist/script-modules/vips/worker.min.js` isn't uploaded. Media uploads still work.
+- Moving to HTTPS later: build with `-SiteUrl https://…`, and change `WP_HOME`/`WP_SITEURL` on the server.
+- Set up outgoing mail in **WP Mail SMTP** on the live site so form notifications are delivered.
