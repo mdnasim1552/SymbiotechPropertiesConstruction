@@ -1,5 +1,5 @@
-# Translation of WordPress - 7.0.x - Continents & Cities in Bengali (Bangladesh)
-# This file is distributed under the same license as the WordPress - 7.0.x - Continents & Cities package.
+# Translation of WordPress - 7.2.x - Development - Continents & Cities in Bengali (Bangladesh)
+# This file is distributed under the same license as the WordPress - 7.2.x - Development - Continents & Cities package.
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-02-07 06:53:14+0000\n"
@@ -9,7 +9,171 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: GlotPress/4.1.0\n"
 "Language: bn_BD\n"
-"Project-Id-Version: WordPress - 7.0.x - Continents & Cities\n"
+"Project-Id-Version: WordPress - 7.2.x - Development - Continents & Cities\n"
+
+#: wp-admin/includes/continents-cities.php:523
+msgid "Kanton"
+msgstr "ক্যান্টন"
+
+#: wp-admin/includes/continents-cities.php:451
+msgid "Kyiv"
+msgstr "কিয়েভ"
+
+#: wp-admin/includes/continents-cities.php:319
+msgid "Qostanay"
+msgstr "কস্তানায়"
+
+#: wp-admin/includes/continents-cities.php:187
+msgid "Nuuk"
+msgstr "নিউক"
+
+#: wp-admin/includes/continents-cities.php:347
+msgid "Yangon"
+msgstr "ইয়াংগুন"
+
+#: wp-admin/includes/continents-cities.php:281
+msgid "Famagusta"
+msgstr "ফামাগুস্তা"
+
+#: wp-admin/includes/continents-cities.php:260
+msgid "Atyrau"
+msgstr "আতিরাউ"
+
+#: wp-admin/includes/continents-cities.php:198
+msgid "Punta Arenas"
+msgstr "পুনটা আরেনাস"
+
+#: wp-admin/includes/continents-cities.php:472
+msgid "Saratov"
+msgstr "সারাটোভ"
+
+#: wp-admin/includes/continents-cities.php:93
+msgid "Bahia Banderas"
+msgstr "বাহিয়া বান্দেরাস"
+
+#: wp-admin/includes/continents-cities.php:111
+msgid "Creston"
+msgstr "ক্রেসটন"
+
+#: wp-admin/includes/continents-cities.php:124
+msgid "Fort Nelson"
+msgstr "ফোর্ট নেলসন"
+
+#: wp-admin/includes/continents-cities.php:156
+msgid "Kralendijk"
+msgstr "ক্রালেনডিজ্ক"
+
+#: wp-admin/includes/continents-cities.php:166
+msgid "Matamoros"
+msgstr "মাতামোরোস"
+
+#: wp-admin/includes/continents-cities.php:170
+msgid "Metlakatla"
+msgstr "মেটলাকাটলা"
+
+#: wp-admin/includes/continents-cities.php:184
+msgid "Beulah"
+msgstr "বেউলাহ"
+
+#: wp-admin/includes/continents-cities.php:188
+msgid "Ojinaga"
+msgstr "ওজিনাগা"
+
+#: wp-admin/includes/continents-cities.php:206
+msgid "Santa Isabel"
+msgstr "সান্টা ইসাবেল"
+
+#: wp-admin/includes/continents-cities.php:207
+msgid "Santarem"
+msgstr "সান্টারেম"
+
+#: wp-admin/includes/continents-cities.php:213
+msgid "Sitka"
+msgstr "সিটকা"
+
+#: wp-admin/includes/continents-cities.php:238
+msgid "Macquarie"
+msgstr "ম্যাকুয়ারী"
+
+#: wp-admin/includes/continents-cities.php:245
+msgid "Troll"
+msgstr "ট্রল"
+
+#: wp-admin/includes/continents-cities.php:265
+msgid "Barnaul"
+msgstr "বারনাউল"
+
+#: wp-admin/includes/continents-cities.php:270
+msgid "Chita"
+msgstr "চিতা"
+
+#: wp-admin/includes/continents-cities.php:284
+msgid "Hebron"
+msgstr "হেবরন"
+
+#: wp-admin/includes/continents-cities.php:296
+msgid "Kathmandu"
+msgstr "কাঠমান্ডু"
+
+#: wp-admin/includes/continents-cities.php:298
+msgid "Khandyga"
+msgstr "খানডীগা"
+
+#: wp-admin/includes/continents-cities.php:311
+msgid "Novokuznetsk"
+msgstr "নোভোকুযনেত্স্ক"
+
+#: wp-admin/includes/continents-cities.php:329
+msgid "Srednekolymsk"
+msgstr "স্রেদনেকোলীম্স্ক"
+
+#: wp-admin/includes/continents-cities.php:338
+msgid "Tomsk"
+msgstr "তোম্সক"
+
+#: wp-admin/includes/continents-cities.php:343
+msgid "Ust-Nera"
+msgstr "উস্ত-নেরা"
+
+#: wp-admin/includes/continents-cities.php:430
+msgid "Astrakhan"
+msgstr "আস্ত্রাখান"
+
+#: wp-admin/includes/continents-cities.php:439
+msgid "Busingen"
+msgstr "বুসিজেন"
+
+#: wp-admin/includes/continents-cities.php:452
+msgid "Kirov"
+msgstr "কিরোভ"
+
+#: wp-admin/includes/continents-cities.php:480
+msgid "Ulyanovsk"
+msgstr "উলাইয়ানোভ্স্ক"
+
+#: wp-admin/includes/continents-cities.php:510
+msgid "Chuuk"
+msgstr "চূক"
+
+#: wp-admin/includes/continents-cities.php:537
+msgid "Pohnpei"
+msgstr "পহ্‌নপেই"
+
+#: wp-admin/includes/continents-cities.php:160
+msgid "Lower Princes"
+msgstr "লোয়ার প্রিন্সেস "
+
+#: wp-admin/includes/continents-cities.php:508
+msgid "Bougainville"
+msgstr "বোগেনভিল"
+
+#: wp-admin/includes/continents-cities.php:39
+msgid "Juba"
+msgstr "জুবা"
+
+#: wp-admin/includes/continents-cities.php:83
+msgid "Salta"
+msgstr "সাল্টা"
 
 #: wp-admin/includes/continents-cities.php:158
 msgid "Lima"
@@ -871,285 +1035,9 @@ msgstr "তাহিতি"
 msgid "Tarawa"
 msgstr "তারাওয়া"
 
-#: wp-admin/includes/continents-cities.php:38
-msgid "Johannesburg"
-msgstr "জোহানেসবার্গ"
-
-#: wp-admin/includes/continents-cities.php:40
-msgid "Kampala"
-msgstr "Kampala"
-
-#: wp-admin/includes/continents-cities.php:56
-msgid "Nairobi"
-msgstr "নাইরোবি"
-
-#: wp-admin/includes/continents-cities.php:54
-msgid "Mogadishu"
-msgstr "মোগাদিসু"
-
-#: wp-admin/includes/continents-cities.php:79
-msgid "Jujuy"
-msgstr "Jujuy"
-
-#: wp-admin/includes/continents-cities.php:77
-msgid "ComodRivadavia"
-msgstr "ComodRivadavia"
-
-#: wp-admin/includes/continents-cities.php:76
-msgid "Catamarca"
-msgstr "Catamarca"
-
-#: wp-admin/includes/continents-cities.php:74
-msgid "Argentina"
-msgstr "আর্জেন্টিনা"
-
-#: wp-admin/includes/continents-cities.php:73
-msgid "Araguaina"
-msgstr "Araguaina"
-
-#: wp-admin/includes/continents-cities.php:71
-msgid "Anguilla"
-msgstr "Anguilla"
-
-#: wp-admin/includes/continents-cities.php:70
-msgid "Anchorage"
-msgstr "Anchorage"
-
-#: wp-admin/includes/continents-cities.php:69
-msgid "Adak"
-msgstr "Adak"
-
-#: wp-admin/includes/continents-cities.php:68
-msgid "America"
-msgstr "আমেরিকা"
-
-#: wp-admin/includes/continents-cities.php:66
-msgid "Windhoek"
-msgstr "Windhoek"
-
-#: wp-admin/includes/continents-cities.php:65
-msgid "Tunis"
-msgstr "তিউনিস"
-
-#: wp-admin/includes/continents-cities.php:64
-msgid "Tripoli"
-msgstr "ত্রিপলি"
-
-#: wp-admin/includes/continents-cities.php:62
-msgid "Sao Tome"
-msgstr "Sao Tome"
-
-#: wp-admin/includes/continents-cities.php:61
-msgid "Porto-Novo"
-msgstr "Porto-Novo"
-
-#: wp-admin/includes/continents-cities.php:60
-msgid "Ouagadougou"
-msgstr "Ouagadougou"
-
-#: wp-admin/includes/continents-cities.php:59
-msgid "Nouakchott"
-msgstr "Nouakchott"
-
-#: wp-admin/includes/continents-cities.php:58
-msgid "Niamey"
-msgstr "Niamey"
-
-#: wp-admin/includes/continents-cities.php:34
-msgid "El Aaiun"
-msgstr "El Aaiun"
-
-#: wp-admin/includes/continents-cities.php:33
-msgid "Douala"
-msgstr "Douala"
-
-#: wp-admin/includes/continents-cities.php:37
-msgid "Harare"
-msgstr "হারারে"
-
-#: wp-admin/includes/continents-cities.php:36
-msgid "Gaborone"
-msgstr "Gaborone"
-
-#: wp-admin/includes/continents-cities.php:31
-msgid "Dar es Salaam"
-msgstr "Dar es Salaam"
-
-#: wp-admin/includes/continents-cities.php:29
-msgid "Conakry"
-msgstr "Conakry"
-
-#: wp-admin/includes/continents-cities.php:28
-msgid "Ceuta"
-msgstr "Ceuta"
-
-#: wp-admin/includes/continents-cities.php:26
-msgid "Cairo"
-msgstr "কায়রো"
-
-#: wp-admin/includes/continents-cities.php:25
-msgid "Bujumbura"
-msgstr "Bujumbura"
-
-#: wp-admin/includes/continents-cities.php:24
-msgid "Brazzaville"
-msgstr "Brazzaville"
-
-#: wp-admin/includes/continents-cities.php:23
-msgid "Blantyre"
-msgstr "Blantyre"
-
-#: wp-admin/includes/continents-cities.php:21
-msgid "Banjul"
-msgstr "Banjul"
-
-#: wp-admin/includes/continents-cities.php:20
-msgid "Bangui"
-msgstr "Bangui"
-
-#: wp-admin/includes/continents-cities.php:19
-msgid "Bamako"
-msgstr "Bamako"
-
-#: wp-admin/includes/continents-cities.php:18
-msgid "Asmera"
-msgstr "Asmera"
-
-#: wp-admin/includes/continents-cities.php:17
-msgid "Asmara"
-msgstr "Asmara"
-
-#: wp-admin/includes/continents-cities.php:12
-msgid "Africa"
-msgstr "আফ্রিকা"
-
-#: wp-admin/includes/continents-cities.php:82
-msgid "Rio Gallegos"
-msgstr "Rio Gallegos"
-
-#: wp-admin/includes/continents-cities.php:86
-msgid "Tucuman"
-msgstr "Tucuman"
-
-#: wp-admin/includes/continents-cities.php:87
-msgid "Ushuaia"
-msgstr "Ushuaia"
-
-#: wp-admin/includes/continents-cities.php:88
-msgid "Aruba"
-msgstr "Aruba"
-
-#: wp-admin/includes/continents-cities.php:89
-msgid "Asuncion"
-msgstr "Asuncion"
-
-#: wp-admin/includes/continents-cities.php:90
-msgid "Atikokan"
-msgstr "Atikokan"
-
-#: wp-admin/includes/continents-cities.php:95
-msgid "Belem"
-msgstr "Belem"
-
-#: wp-admin/includes/continents-cities.php:100
-msgid "Boise"
-msgstr "Boise"
-
-#: wp-admin/includes/continents-cities.php:101
-msgid "Cambridge Bay"
-msgstr "Cambridge Bay"
-
-#: wp-admin/includes/continents-cities.php:103
-msgid "Cancun"
-msgstr "Cancun"
-
-#: wp-admin/includes/continents-cities.php:107
-msgid "Chicago"
-msgstr "শিকাগো"
-
-#: wp-admin/includes/continents-cities.php:110
-msgid "Costa Rica"
-msgstr "কোস্টা রিকা"
-
-#: wp-admin/includes/continents-cities.php:120
-msgid "Edmonton"
-msgstr "Edmonton"
-
-#: wp-admin/includes/continents-cities.php:121
-msgid "Eirunepe"
-msgstr "Eirunepe"
-
-#: wp-admin/includes/continents-cities.php:122
-msgid "El Salvador"
-msgstr "El Salvador"
-
-#: wp-admin/includes/continents-cities.php:123
-msgid "Ensenada"
-msgstr "Ensenada"
-
-#: wp-admin/includes/continents-cities.php:125
-msgid "Fort Wayne"
-msgstr "Fort Wayne"
-
-#: wp-admin/includes/continents-cities.php:128
-msgid "Godthab"
-msgstr "Godthab"
-
-#: wp-admin/includes/continents-cities.php:132
-msgid "Guadeloupe"
-msgstr "Guadeloupe"
-
-#: wp-admin/includes/continents-cities.php:133
-msgid "Guatemala"
-msgstr "Guatemala"
-
-#: wp-admin/includes/continents-cities.php:134
-msgid "Guayaquil"
-msgstr "Guayaquil"
-
-#: wp-admin/includes/continents-cities.php:137
-msgid "Havana"
-msgstr "Havana"
-
-#: wp-admin/includes/continents-cities.php:138
-msgid "Hermosillo"
-msgstr "Hermosillo"
-
-#: wp-admin/includes/continents-cities.php:142
-msgid "Marengo"
-msgstr "Marengo"
-
-#: wp-admin/includes/continents-cities.php:143
-msgid "Petersburg"
-msgstr "Petersburg"
-
-#: wp-admin/includes/continents-cities.php:145
-msgid "Vevay"
-msgstr "Vevay"
-
-#: wp-admin/includes/continents-cities.php:96
-msgid "Belize"
-msgstr "বেলিজ"
-
 #: wp-admin/includes/continents-cities.php:433
 msgid "Belgrade"
 msgstr "বেলগ্রেড"
-
-#: wp-admin/includes/continents-cities.php:27
-msgid "Casablanca"
-msgstr "কাসাব্লাঙ্কা"
-
-#: wp-admin/includes/continents-cities.php:32
-msgid "Djibouti"
-msgstr "জিবুতি"
-
-#: wp-admin/includes/continents-cities.php:119
-msgid "Dominica"
-msgstr "ডোমিনিকা"
-
-#: wp-admin/includes/continents-cities.php:117
-msgid "Denver"
-msgstr "ডেনভার"
 
 #: wp-admin/includes/continents-cities.php:236
 msgid "Davis"
@@ -1159,17 +1047,9 @@ msgstr "ডেইভিস"
 msgid "Greenwich"
 msgstr "গ্রীনিচ"
 
-#: wp-admin/includes/continents-cities.php:135
-msgid "Guyana"
-msgstr "গায়ানা"
-
 #: wp-admin/includes/continents-cities.php:492
 msgid "Indian"
 msgstr "ভারতীয়"
-
-#: wp-admin/includes/continents-cities.php:139
-msgid "Indiana"
-msgstr "ইন্ডিয়ানা"
 
 #: wp-admin/includes/continents-cities.php:150
 msgid "Jamaica"
@@ -1231,10 +1111,6 @@ msgstr "রিও ব্র্যাঙ্কো"
 msgid "Rosario"
 msgstr "রোসারিও"
 
-#: wp-admin/includes/continents-cities.php:144
-msgid "Tell City"
-msgstr "টেল নগর"
-
 #: wp-admin/includes/continents-cities.php:228
 msgid "Virgin"
 msgstr "ভার্জিন"
@@ -1250,126 +1126,6 @@ msgstr "উইনিপেগ"
 #: wp-admin/includes/continents-cities.php:246
 msgid "Vostok"
 msgstr "ভোস্টোক"
-
-#: wp-admin/includes/continents-cities.php:93
-msgid "Bahia Banderas"
-msgstr "বাহিয়া বান্দেরাস"
-
-#: wp-admin/includes/continents-cities.php:111
-msgid "Creston"
-msgstr "ক্রেসটন"
-
-#: wp-admin/includes/continents-cities.php:124
-msgid "Fort Nelson"
-msgstr "ফোর্ট নেলসন"
-
-#: wp-admin/includes/continents-cities.php:156
-msgid "Kralendijk"
-msgstr "ক্রালেনডিজ্ক"
-
-#: wp-admin/includes/continents-cities.php:166
-msgid "Matamoros"
-msgstr "মাতামোরোস"
-
-#: wp-admin/includes/continents-cities.php:170
-msgid "Metlakatla"
-msgstr "মেটলাকাটলা"
-
-#: wp-admin/includes/continents-cities.php:184
-msgid "Beulah"
-msgstr "বেউলাহ"
-
-#: wp-admin/includes/continents-cities.php:188
-msgid "Ojinaga"
-msgstr "ওজিনাগা"
-
-#: wp-admin/includes/continents-cities.php:206
-msgid "Santa Isabel"
-msgstr "সান্টা ইসাবেল"
-
-#: wp-admin/includes/continents-cities.php:207
-msgid "Santarem"
-msgstr "সান্টারেম"
-
-#: wp-admin/includes/continents-cities.php:213
-msgid "Sitka"
-msgstr "সিটকা"
-
-#: wp-admin/includes/continents-cities.php:238
-msgid "Macquarie"
-msgstr "ম্যাকুয়ারী"
-
-#: wp-admin/includes/continents-cities.php:245
-msgid "Troll"
-msgstr "ট্রল"
-
-#: wp-admin/includes/continents-cities.php:265
-msgid "Barnaul"
-msgstr "বারনাউল"
-
-#: wp-admin/includes/continents-cities.php:270
-msgid "Chita"
-msgstr "চিতা"
-
-#: wp-admin/includes/continents-cities.php:284
-msgid "Hebron"
-msgstr "হেবরন"
-
-#: wp-admin/includes/continents-cities.php:296
-msgid "Kathmandu"
-msgstr "কাঠমান্ডু"
-
-#: wp-admin/includes/continents-cities.php:298
-msgid "Khandyga"
-msgstr "খানডীগা"
-
-#: wp-admin/includes/continents-cities.php:311
-msgid "Novokuznetsk"
-msgstr "নোভোকুযনেত্স্ক"
-
-#: wp-admin/includes/continents-cities.php:329
-msgid "Srednekolymsk"
-msgstr "স্রেদনেকোলীম্স্ক"
-
-#: wp-admin/includes/continents-cities.php:338
-msgid "Tomsk"
-msgstr "তোম্সক"
-
-#: wp-admin/includes/continents-cities.php:343
-msgid "Ust-Nera"
-msgstr "উস্ত-নেরা"
-
-#: wp-admin/includes/continents-cities.php:430
-msgid "Astrakhan"
-msgstr "আস্ত্রাখান"
-
-#: wp-admin/includes/continents-cities.php:439
-msgid "Busingen"
-msgstr "বুসিজেন"
-
-#: wp-admin/includes/continents-cities.php:452
-msgid "Kirov"
-msgstr "কিরোভ"
-
-#: wp-admin/includes/continents-cities.php:480
-msgid "Ulyanovsk"
-msgstr "উলাইয়ানোভ্স্ক"
-
-#: wp-admin/includes/continents-cities.php:510
-msgid "Chuuk"
-msgstr "চূক"
-
-#: wp-admin/includes/continents-cities.php:537
-msgid "Pohnpei"
-msgstr "পহ্‌নপেই"
-
-#: wp-admin/includes/continents-cities.php:39
-msgid "Juba"
-msgstr "জুবা"
-
-#: wp-admin/includes/continents-cities.php:83
-msgid "Salta"
-msgstr "সাল্টা"
 
 #: wp-admin/includes/continents-cities.php:149
 msgid "Iqaluit"
@@ -1422,10 +1178,6 @@ msgstr "মন্টেভিডিও"
 #: wp-admin/includes/continents-cities.php:177
 msgid "Montserrat"
 msgstr "মনসেরাট"
-
-#: wp-admin/includes/continents-cities.php:160
-msgid "Lower Princes"
-msgstr "লোয়ার প্রিন্সেস "
 
 #: wp-admin/includes/continents-cities.php:549
 msgid "Yap"
@@ -1503,58 +1255,6 @@ msgstr "কিরিটিমাটি "
 msgid "Johnston"
 msgstr "জন্সটন "
 
-#: wp-admin/includes/continents-cities.php:80
-msgid "La Rioja"
-msgstr "লা রিওজা "
-
-#: wp-admin/includes/continents-cities.php:55
-msgid "Monrovia"
-msgstr "মনরোভিয়া "
-
-#: wp-admin/includes/continents-cities.php:52
-msgid "Maseru"
-msgstr "মাসেরু "
-
-#: wp-admin/includes/continents-cities.php:57
-msgid "Ndjamena"
-msgstr "নডজামেনা "
-
-#: wp-admin/includes/continents-cities.php:49
-msgid "Lusaka"
-msgstr "লুসাকা"
-
-#: wp-admin/includes/continents-cities.php:50
-msgid "Malabo"
-msgstr "মালাবো"
-
-#: wp-admin/includes/continents-cities.php:45
-msgid "Libreville"
-msgstr "লিভ্রেভিলি "
-
-#: wp-admin/includes/continents-cities.php:46
-msgid "Lome"
-msgstr "লোম "
-
-#: wp-admin/includes/continents-cities.php:47
-msgid "Luanda"
-msgstr "লুয়ান্ডা "
-
-#: wp-admin/includes/continents-cities.php:48
-msgid "Lubumbashi"
-msgstr "লুবুম্বাশি "
-
-#: wp-admin/includes/continents-cities.php:51
-msgid "Maputo"
-msgstr "মাপুতো "
-
-#: wp-admin/includes/continents-cities.php:43
-msgid "Kinshasa"
-msgstr "কিনশাসা "
-
-#: wp-admin/includes/continents-cities.php:42
-msgid "Kigali"
-msgstr "কিগালি "
-
 #: wp-admin/includes/continents-cities.php:536
 msgid "Pitcairn"
 msgstr "পিটকেয়ার্ন"
@@ -1562,14 +1262,6 @@ msgstr "পিটকেয়ার্ন"
 #: wp-admin/includes/continents-cities.php:532
 msgid "Norfolk"
 msgstr "নোরফোক"
-
-#: wp-admin/includes/continents-cities.php:44
-msgid "Lagos"
-msgstr "লাগোস"
-
-#: wp-admin/includes/continents-cities.php:508
-msgid "Bougainville"
-msgstr "বোগেনভিল"
 
 #: wp-admin/includes/continents-cities.php:546
 msgid "Truk"
@@ -1867,6 +1559,402 @@ msgstr "পোর্ট-অউ-প্রিন্স"
 msgid "New Salem"
 msgstr "নিউ সেলেম"
 
+#: wp-admin/includes/continents-cities.php:521
+msgid "Honolulu"
+msgstr "হনোলুলু"
+
+#: wp-admin/includes/continents-cities.php:517
+msgid "Galapagos"
+msgstr "গালাপাগোস"
+
+#: wp-admin/includes/continents-cities.php:516
+msgid "Funafuti"
+msgstr "ফুনাফুটি"
+
+#: wp-admin/includes/continents-cities.php:488
+msgid "Zagreb"
+msgstr "জাগরেব"
+
+#: wp-admin/includes/continents-cities.php:465
+msgid "Podgorica"
+msgstr "পোডগোরিকা"
+
+#: wp-admin/includes/continents-cities.php:358
+msgid "Jan Mayen"
+msgstr "জ্যান মায়ান"
+
+#: wp-admin/includes/continents-cities.php:224
+msgid "Tijuana"
+msgstr "টিউয়ানা"
+
+#: wp-admin/includes/continents-cities.php:528
+msgid "Marquesas"
+msgstr "মার্কেসাস"
+
+#: wp-admin/includes/continents-cities.php:496
+msgid "Cocos"
+msgstr "কোকোস"
+
+#: wp-admin/includes/continents-cities.php:481
+msgid "Uzhgorod"
+msgstr "উজগোরোড"
+
+#: wp-admin/includes/continents-cities.php:361
+msgid "South Georgia"
+msgstr "দক্ষিণ জর্জিয়া"
+
+#: wp-admin/includes/continents-cities.php:337
+msgid "Tokyo"
+msgstr "টোকিও"
+
+#: wp-admin/includes/continents-cities.php:282
+msgid "Gaza"
+msgstr "গাজা"
+
+#: wp-admin/includes/continents-cities.php:38
+msgid "Johannesburg"
+msgstr "জোহানেসবার্গ"
+
+#: wp-admin/includes/continents-cities.php:40
+msgid "Kampala"
+msgstr "Kampala"
+
+#: wp-admin/includes/continents-cities.php:56
+msgid "Nairobi"
+msgstr "নাইরোবি"
+
+#: wp-admin/includes/continents-cities.php:54
+msgid "Mogadishu"
+msgstr "মোগাদিসু"
+
+#: wp-admin/includes/continents-cities.php:79
+msgid "Jujuy"
+msgstr "Jujuy"
+
+#: wp-admin/includes/continents-cities.php:77
+msgid "ComodRivadavia"
+msgstr "ComodRivadavia"
+
+#: wp-admin/includes/continents-cities.php:76
+msgid "Catamarca"
+msgstr "Catamarca"
+
+#: wp-admin/includes/continents-cities.php:74
+msgid "Argentina"
+msgstr "আর্জেন্টিনা"
+
+#: wp-admin/includes/continents-cities.php:73
+msgid "Araguaina"
+msgstr "Araguaina"
+
+#: wp-admin/includes/continents-cities.php:71
+msgid "Anguilla"
+msgstr "Anguilla"
+
+#: wp-admin/includes/continents-cities.php:70
+msgid "Anchorage"
+msgstr "Anchorage"
+
+#: wp-admin/includes/continents-cities.php:69
+msgid "Adak"
+msgstr "Adak"
+
+#: wp-admin/includes/continents-cities.php:68
+msgid "America"
+msgstr "আমেরিকা"
+
+#: wp-admin/includes/continents-cities.php:66
+msgid "Windhoek"
+msgstr "Windhoek"
+
+#: wp-admin/includes/continents-cities.php:65
+msgid "Tunis"
+msgstr "তিউনিস"
+
+#: wp-admin/includes/continents-cities.php:64
+msgid "Tripoli"
+msgstr "ত্রিপলি"
+
+#: wp-admin/includes/continents-cities.php:62
+msgid "Sao Tome"
+msgstr "Sao Tome"
+
+#: wp-admin/includes/continents-cities.php:61
+msgid "Porto-Novo"
+msgstr "Porto-Novo"
+
+#: wp-admin/includes/continents-cities.php:60
+msgid "Ouagadougou"
+msgstr "Ouagadougou"
+
+#: wp-admin/includes/continents-cities.php:59
+msgid "Nouakchott"
+msgstr "Nouakchott"
+
+#: wp-admin/includes/continents-cities.php:58
+msgid "Niamey"
+msgstr "Niamey"
+
+#: wp-admin/includes/continents-cities.php:34
+msgid "El Aaiun"
+msgstr "El Aaiun"
+
+#: wp-admin/includes/continents-cities.php:33
+msgid "Douala"
+msgstr "Douala"
+
+#: wp-admin/includes/continents-cities.php:37
+msgid "Harare"
+msgstr "হারারে"
+
+#: wp-admin/includes/continents-cities.php:36
+msgid "Gaborone"
+msgstr "Gaborone"
+
+#: wp-admin/includes/continents-cities.php:31
+msgid "Dar es Salaam"
+msgstr "Dar es Salaam"
+
+#: wp-admin/includes/continents-cities.php:29
+msgid "Conakry"
+msgstr "Conakry"
+
+#: wp-admin/includes/continents-cities.php:28
+msgid "Ceuta"
+msgstr "Ceuta"
+
+#: wp-admin/includes/continents-cities.php:26
+msgid "Cairo"
+msgstr "কায়রো"
+
+#: wp-admin/includes/continents-cities.php:25
+msgid "Bujumbura"
+msgstr "Bujumbura"
+
+#: wp-admin/includes/continents-cities.php:24
+msgid "Brazzaville"
+msgstr "Brazzaville"
+
+#: wp-admin/includes/continents-cities.php:23
+msgid "Blantyre"
+msgstr "Blantyre"
+
+#: wp-admin/includes/continents-cities.php:21
+msgid "Banjul"
+msgstr "Banjul"
+
+#: wp-admin/includes/continents-cities.php:20
+msgid "Bangui"
+msgstr "Bangui"
+
+#: wp-admin/includes/continents-cities.php:19
+msgid "Bamako"
+msgstr "Bamako"
+
+#: wp-admin/includes/continents-cities.php:18
+msgid "Asmera"
+msgstr "Asmera"
+
+#: wp-admin/includes/continents-cities.php:17
+msgid "Asmara"
+msgstr "Asmara"
+
+#: wp-admin/includes/continents-cities.php:12
+msgid "Africa"
+msgstr "আফ্রিকা"
+
+#: wp-admin/includes/continents-cities.php:82
+msgid "Rio Gallegos"
+msgstr "Rio Gallegos"
+
+#: wp-admin/includes/continents-cities.php:86
+msgid "Tucuman"
+msgstr "Tucuman"
+
+#: wp-admin/includes/continents-cities.php:87
+msgid "Ushuaia"
+msgstr "Ushuaia"
+
+#: wp-admin/includes/continents-cities.php:88
+msgid "Aruba"
+msgstr "Aruba"
+
+#: wp-admin/includes/continents-cities.php:89
+msgid "Asuncion"
+msgstr "Asuncion"
+
+#: wp-admin/includes/continents-cities.php:90
+msgid "Atikokan"
+msgstr "Atikokan"
+
+#: wp-admin/includes/continents-cities.php:95
+msgid "Belem"
+msgstr "Belem"
+
+#: wp-admin/includes/continents-cities.php:100
+msgid "Boise"
+msgstr "Boise"
+
+#: wp-admin/includes/continents-cities.php:101
+msgid "Cambridge Bay"
+msgstr "Cambridge Bay"
+
+#: wp-admin/includes/continents-cities.php:103
+msgid "Cancun"
+msgstr "Cancun"
+
+#: wp-admin/includes/continents-cities.php:107
+msgid "Chicago"
+msgstr "শিকাগো"
+
+#: wp-admin/includes/continents-cities.php:110
+msgid "Costa Rica"
+msgstr "কোস্টা রিকা"
+
+#: wp-admin/includes/continents-cities.php:120
+msgid "Edmonton"
+msgstr "Edmonton"
+
+#: wp-admin/includes/continents-cities.php:121
+msgid "Eirunepe"
+msgstr "Eirunepe"
+
+#: wp-admin/includes/continents-cities.php:122
+msgid "El Salvador"
+msgstr "El Salvador"
+
+#: wp-admin/includes/continents-cities.php:123
+msgid "Ensenada"
+msgstr "Ensenada"
+
+#: wp-admin/includes/continents-cities.php:125
+msgid "Fort Wayne"
+msgstr "Fort Wayne"
+
+#: wp-admin/includes/continents-cities.php:128
+msgid "Godthab"
+msgstr "Godthab"
+
+#: wp-admin/includes/continents-cities.php:132
+msgid "Guadeloupe"
+msgstr "Guadeloupe"
+
+#: wp-admin/includes/continents-cities.php:133
+msgid "Guatemala"
+msgstr "Guatemala"
+
+#: wp-admin/includes/continents-cities.php:134
+msgid "Guayaquil"
+msgstr "Guayaquil"
+
+#: wp-admin/includes/continents-cities.php:137
+msgid "Havana"
+msgstr "Havana"
+
+#: wp-admin/includes/continents-cities.php:138
+msgid "Hermosillo"
+msgstr "Hermosillo"
+
+#: wp-admin/includes/continents-cities.php:142
+msgid "Marengo"
+msgstr "Marengo"
+
+#: wp-admin/includes/continents-cities.php:143
+msgid "Petersburg"
+msgstr "Petersburg"
+
+#: wp-admin/includes/continents-cities.php:145
+msgid "Vevay"
+msgstr "Vevay"
+
+#: wp-admin/includes/continents-cities.php:96
+msgid "Belize"
+msgstr "বেলিজ"
+
+#: wp-admin/includes/continents-cities.php:27
+msgid "Casablanca"
+msgstr "কাসাব্লাঙ্কা"
+
+#: wp-admin/includes/continents-cities.php:32
+msgid "Djibouti"
+msgstr "জিবুতি"
+
+#: wp-admin/includes/continents-cities.php:119
+msgid "Dominica"
+msgstr "ডোমিনিকা"
+
+#: wp-admin/includes/continents-cities.php:117
+msgid "Denver"
+msgstr "ডেনভার"
+
+#: wp-admin/includes/continents-cities.php:135
+msgid "Guyana"
+msgstr "গায়ানা"
+
+#: wp-admin/includes/continents-cities.php:139
+msgid "Indiana"
+msgstr "ইন্ডিয়ানা"
+
+#: wp-admin/includes/continents-cities.php:144
+msgid "Tell City"
+msgstr "টেল নগর"
+
+#: wp-admin/includes/continents-cities.php:80
+msgid "La Rioja"
+msgstr "লা রিওজা "
+
+#: wp-admin/includes/continents-cities.php:55
+msgid "Monrovia"
+msgstr "মনরোভিয়া "
+
+#: wp-admin/includes/continents-cities.php:52
+msgid "Maseru"
+msgstr "মাসেরু "
+
+#: wp-admin/includes/continents-cities.php:57
+msgid "Ndjamena"
+msgstr "নডজামেনা "
+
+#: wp-admin/includes/continents-cities.php:49
+msgid "Lusaka"
+msgstr "লুসাকা"
+
+#: wp-admin/includes/continents-cities.php:50
+msgid "Malabo"
+msgstr "মালাবো"
+
+#: wp-admin/includes/continents-cities.php:45
+msgid "Libreville"
+msgstr "লিভ্রেভিলি "
+
+#: wp-admin/includes/continents-cities.php:46
+msgid "Lome"
+msgstr "লোম "
+
+#: wp-admin/includes/continents-cities.php:47
+msgid "Luanda"
+msgstr "লুয়ান্ডা "
+
+#: wp-admin/includes/continents-cities.php:48
+msgid "Lubumbashi"
+msgstr "লুবুম্বাশি "
+
+#: wp-admin/includes/continents-cities.php:51
+msgid "Maputo"
+msgstr "মাপুতো "
+
+#: wp-admin/includes/continents-cities.php:43
+msgid "Kinshasa"
+msgstr "কিনশাসা "
+
+#: wp-admin/includes/continents-cities.php:42
+msgid "Kigali"
+msgstr "কিগালি "
+
+#: wp-admin/includes/continents-cities.php:44
+msgid "Lagos"
+msgstr "লাগোস"
+
 #: wp-admin/includes/continents-cities.php:141
 msgid "Knox"
 msgstr "নক্স"
@@ -2007,85 +2095,9 @@ msgstr "কুরাসাও"
 msgid "Cuiaba"
 msgstr "কুইয়াবা"
 
-#: wp-admin/includes/continents-cities.php:521
-msgid "Honolulu"
-msgstr "হনোলুলু"
-
-#: wp-admin/includes/continents-cities.php:517
-msgid "Galapagos"
-msgstr "গালাপাগোস"
-
-#: wp-admin/includes/continents-cities.php:516
-msgid "Funafuti"
-msgstr "ফুনাফুটি"
-
-#: wp-admin/includes/continents-cities.php:488
-msgid "Zagreb"
-msgstr "জাগরেব"
-
-#: wp-admin/includes/continents-cities.php:465
-msgid "Podgorica"
-msgstr "পোডগোরিকা"
-
-#: wp-admin/includes/continents-cities.php:358
-msgid "Jan Mayen"
-msgstr "জ্যান মায়ান"
-
-#: wp-admin/includes/continents-cities.php:224
-msgid "Tijuana"
-msgstr "টিউয়ানা"
-
 #: wp-admin/includes/continents-cities.php:91
 msgid "Atka"
 msgstr "আটকা"
-
-#: wp-admin/includes/continents-cities.php:347
-msgid "Yangon"
-msgstr "ইয়াংগুন"
-
-#: wp-admin/includes/continents-cities.php:281
-msgid "Famagusta"
-msgstr "ফামাগুস্তা"
-
-#: wp-admin/includes/continents-cities.php:260
-msgid "Atyrau"
-msgstr "আতিরাউ"
-
-#: wp-admin/includes/continents-cities.php:198
-msgid "Punta Arenas"
-msgstr "পুনটা আরেনাস"
-
-#: wp-admin/includes/continents-cities.php:319
-msgid "Qostanay"
-msgstr "কস্তানায়"
-
-#: wp-admin/includes/continents-cities.php:187
-msgid "Nuuk"
-msgstr "নিউক"
-
-#: wp-admin/includes/continents-cities.php:528
-msgid "Marquesas"
-msgstr "মার্কেসাস"
-
-#: wp-admin/includes/continents-cities.php:496
-msgid "Cocos"
-msgstr "কোকোস"
-
-#: wp-admin/includes/continents-cities.php:481
-msgid "Uzhgorod"
-msgstr "উজগোরোড"
-
-#: wp-admin/includes/continents-cities.php:361
-msgid "South Georgia"
-msgstr "দক্ষিণ জর্জিয়া"
-
-#: wp-admin/includes/continents-cities.php:337
-msgid "Tokyo"
-msgstr "টোকিও"
-
-#: wp-admin/includes/continents-cities.php:282
-msgid "Gaza"
-msgstr "গাজা"
 
 #: wp-admin/includes/continents-cities.php:53
 msgid "Mbabane"
@@ -2110,15 +2122,3 @@ msgstr "আক্রা"
 #: wp-admin/includes/continents-cities.php:13
 msgid "Abidjan"
 msgstr "আবিদজান"
-
-#: wp-admin/includes/continents-cities.php:523
-msgid "Kanton"
-msgstr "ক্যান্টন"
-
-#: wp-admin/includes/continents-cities.php:451
-msgid "Kyiv"
-msgstr "কিয়েভ"
-
-#: wp-admin/includes/continents-cities.php:472
-msgid "Saratov"
-msgstr "সারাটোভ"

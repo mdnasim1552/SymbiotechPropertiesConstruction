@@ -16,24 +16,24 @@ function ph_asset_ver(string $rel): string
 function ph_defaults(): array
 {
     return [
-        'ph_phone'        => '+8801958253301',
-        'ph_whatsapp'     => '+8801958253301',
-        'ph_email'        => 'info@dpremiumhomes.com',
-        'ph_address'      => 'Land View Commercial Center, 9th Floor 28 Gulshan North C/A, Gulshan Circle-2, Dhaka',
+        'ph_phone'        => '+880 1333-321333',
+        'ph_whatsapp'     => '+8801333321333',
+        'ph_email'        => 'symbiotech.spc@gmail.com',
+        'ph_address'      => '1052/1 Shopno Bilash Tower (A1), Nayagaon, Ghatarchar, Keraniganj, Dhaka-1312',
         'ph_hours'        => '',
         'ph_lead_email'   => '',
-        'ph_facebook'     => 'https://www.facebook.com/thepremiumhomesltd/',
-        'ph_linkedin'     => 'https://www.linkedin.com/company/thepremiumhomes',
-        'ph_youtube'      => 'https://www.youtube.com/@ThePremiumHomesLTD',
-        'ph_instagram'    => 'https://www.instagram.com/thepremiumhomes.ltd/',
+        'ph_facebook'     => 'https://www.facebook.com/symbiotech.spc',
+        'ph_linkedin'     => '',
+        'ph_youtube'      => '',
+        'ph_instagram'    => '',
 
         // Member Portal → Support & Inquiries
-        'ph_support_phone'  => '+880 1713-255555',
-        'ph_support_hours'  => 'Saturday – Thursday: 9:30 AM – 6:30 PM',
-        'ph_support_office' => 'Dhaka, Bangladesh',
+        'ph_support_phone'  => '+880 1725-414373',
+        'ph_support_hours'  => '',
+        'ph_support_office' => 'Ghatarchar, Keraniganj, Dhaka-1312',
 
         // Header buttons
-        'ph_nature_label'    => 'The Nature',
+        'ph_nature_label'    => '',
         'ph_nature_url'      => '',   // empty = button hidden
         'ph_predictor_label' => 'Property Price Predictor Ai',
         'ph_predictor_url'   => '',   // empty = button hidden
@@ -45,14 +45,14 @@ function ph_defaults(): array
         'ph_intro_text'   => 'Symbiotech Properties and Construction BD is a visionary real estate company dedicated to creating modern, community-focused living spaces. With a commitment to affordability, transparency, and smart innovation, we design homes where families feel secure, connected, and proud to belong.',
         'ph_find_title'   => 'FIND WHERE YOU WANT TO LIVE',
         'ph_find_text'    => "Symbiotech's vast range of developments are ongoing. Your home is a place that enlivens you. With all that Dhaka has to offer, choose a community that fits your lifestyle.",
-        'ph_stat1_num'    => '1200+',
-        'ph_stat1_label'  => 'Happy Clients',
-        'ph_stat2_num'    => '4.9/5',
-        'ph_stat2_label'  => 'Average Rating',
-        'ph_stat3_num'    => '98%',
-        'ph_stat3_label'  => 'Satisfaction Rate',
-        'ph_stat4_num'    => '52+',
-        'ph_stat4_label'  => 'Ongoing Projects',
+        'ph_stat1_num'    => '6',
+        'ph_stat1_label'  => 'Projects',
+        'ph_stat2_num'    => '4',
+        'ph_stat2_label'  => 'Ongoing projects',
+        'ph_stat3_num'    => '1',
+        'ph_stat3_label'  => 'Completed project',
+        'ph_stat4_num'    => '10K+',
+        'ph_stat4_label'  => 'Facebook followers',
         'ph_progress_title' => 'PROGRESS OF OUR PROJECTS',
         'ph_progress_text'  => 'Rest Assured, check everything in live to make yourself comfortable',
         'ph_progress1_title' => 'Virtual Tour',
@@ -60,7 +60,7 @@ function ph_defaults(): array
         'ph_progress1_url'   => '/project-progress/',
         'ph_progress2_title' => 'See Our Progress',
         'ph_progress2_sub'   => 'See Our Progress',
-        'ph_progress2_url'   => 'https://tphlcamera.xyz/tphl',
+        'ph_progress2_url'   => 'https://www.facebook.com/symbiotech.spc',
         'ph_progress3_title' => 'Project Map',
         'ph_progress3_sub'   => 'Coming Soon',
         'ph_progress3_url'   => '',
@@ -76,8 +76,8 @@ function ph_defaults(): array
         'ph_app_title'    => 'Mobile App',
         'ph_app_text'     => 'Get Your Own Home Through Us',
         'ph_app_cta'      => 'Get It On App Stores Now!',
-        'ph_play_store'   => 'https://play.google.com/store/apps/details?id=com.premium_homes.tech',
-        'ph_app_store'    => 'https://apps.apple.com/us/app/tphl/id6752620266',
+        'ph_play_store'   => '',
+        'ph_app_store'    => '',
     ];
 }
 

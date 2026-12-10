@@ -76,7 +76,7 @@ function ph_field_sets(): array
                 'ph_contact_title'    => ['label' => __('Heading (first part)', 'premiumhomes'), 'type' => 'text', 'placeholder' => 'Get In'],
                 'ph_contact_title_hl' => ['label' => __('Heading (green part)', 'premiumhomes'), 'type' => 'text', 'placeholder' => 'Touch'],
                 'ph_contact_text'     => ['label' => __('Text under heading', 'premiumhomes'), 'type' => 'text', 'wide' => true],
-                'ph_offices'          => ['label' => __('Offices (one per line: name | address | phone | email | hours — separate hour lines with ;)', 'premiumhomes'), 'type' => 'textarea', 'wide' => true, 'placeholder' => 'Corporate Office | Land View Commercial Center… | +8801958253300 | info@… | Saturday - Thursday: 9:30 AM - 6:30 PM; Friday: Closed'],
+                'ph_offices'          => ['label' => __('Offices (one per line: name | address | phone | email | hours — separate hour lines with ;)', 'premiumhomes'), 'type' => 'textarea', 'wide' => true, 'placeholder' => 'Corporate Office | 1052/1 Shopno Bilash Tower (A1), Ghatarchar… | +880 1333-321333 | symbiotech.spc@gmail.com | Saturday - Thursday: 9:30 AM - 6:30 PM; Friday: Closed'],
                 'ph_departments'      => ['label' => __('Departments (one per line: name | email | phone)', 'premiumhomes'), 'type' => 'textarea', 'wide' => true],
                 'ph_dept_eyebrow'     => ['label' => __('Departments: small label above the heading (empty = default)', 'premiumhomes'), 'type' => 'text', 'placeholder' => 'Departments'],
                 'ph_dept_title'       => ['label' => __('Departments: heading, first part (empty = default)', 'premiumhomes'), 'type' => 'text', 'placeholder' => 'Reach the Right'],
