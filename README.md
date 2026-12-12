@@ -1,130 +1,91 @@
 # Symbiotech Properties & Construction – WordPress site
 
-The website of Symbiotech Properties and Construction BD, built on WordPress with a custom theme
-(`wp-content/themes/premiumhomes`).
+Website of Symbiotech Properties and Construction BD: WordPress with the custom theme
+`wp-content/themes/premiumhomes` and the plugins Polylang (English/Bangla), Yoast SEO and WP Mail SMTP.
 
-## Features
+Live site: http://www.symbiotechpropertiesandconstructionbd.wuaze.com (InfinityFree)
 
-- Projects with a filterable listing, project detail pages and a wishlist
-- About, Team, FAQ, Reviews, Progress, Contact and policy pages
-- Lead and contact forms (saved under **Leads** in the dashboard and emailed through WP Mail SMTP)
-- Customer accounts: login, registration, password reset and a member portal at `/my-account/`
-  (`/user/dashboard` redirects there)
-- English and Bangla versions (Polylang; Bangla pages live under `/bn/`)
-- SEO through Yoast SEO plus the theme's own structured data (schema)
-
-## Requirements
-
-- PHP 8.0 or newer (8.2 recommended)
-- MySQL 5.7+ or MariaDB 10.4+
-- Apache with `mod_rewrite` (for pretty permalinks)
-
-## Repository contents
-
-| Path | What it is |
-| --- | --- |
-| WordPress core | `wp-admin`, `wp-includes` and the root PHP files |
-| `wp-content/themes/premiumhomes` | The custom theme |
-| `wp-content/plugins` | Polylang, Yoast SEO, WP Mail SMTP |
-| `wp-content/uploads` | All media |
-
-Not in the repository (see `.gitignore`):
-
-- `wp-config.php` – database credentials and security keys
-- The database – pages, projects, settings, menus and customer accounts
-- Database dumps (`*.sql`), logs and caches
+`wp-config.php` and the database are not in the repository.
 
 ## Running it locally (XAMPP)
 
-1. Clone the repository into `xampp/htdocs/premiumhomes`:
+1. Clone into `C:\xampp\htdocs`:
    ```
-   cd C:\xampp\htdocs
    git clone https://github.com/mdnasim1552/SymbiotechPropertiesConstruction.git premiumhomes
    ```
-2. In phpMyAdmin, create a database named `premiumhomes` with collation `utf8mb4_unicode_520_ci`,
-   select it, and import a database export (`.sql`) of the site.
-3. Copy `wp-config-sample.php` to `wp-config.php` and fill in:
-   - `DB_NAME`, `DB_USER`, `DB_PASSWORD` (XAMPP default: `premiumhomes`, `root`, empty password)
-   - security keys from https://api.wordpress.org/secret-key/1.1/salt/
-4. Open http://localhost:8080/premiumhomes and go to **Settings → Permalinks → Save** to rebuild
-   the rewrite rules.
+2. In phpMyAdmin, create a database `premiumhomes` (collation `utf8mb4_unicode_520_ci`) and import a
+   `.sql` export of the site.
+3. Copy `wp-config-sample.php` to `wp-config.php` and set `DB_NAME` = `premiumhomes`,
+   `DB_USER` = `root`, `DB_PASSWORD` = empty.
+4. Open http://localhost:8080/premiumhomes.
 
-The site expects the address `http://localhost:8080/premiumhomes`. If yours is different (for example
-Apache on port 80), update the stored address after importing:
-
-```
-wp search-replace http://localhost:8080/premiumhomes http://localhost/premiumhomes --all-tables
-```
-
-Without WP-CLI, the Better Search Replace plugin does the same from the dashboard.
-
-**Large database imports:** if phpMyAdmin reports that no data was received, raise `upload_max_filesize`
-and `post_max_size` in `php/php.ini`, and `max_allowed_packet` in `mysql/bin/my.ini`, then restart
-Apache and MySQL.
+If phpMyAdmin says no data was received, raise `upload_max_filesize` and `post_max_size` in
+`php/php.ini`, then restart Apache.
 
 ## Managing content
 
-- **Projects, team members, FAQs, testimonials:** their own menus in the WordPress dashboard.
-- **Contact details, social links, homepage text, header buttons and colours:**
-  **Appearance → Customize → Premium Homes settings**.
-- **Bangla versions:** create or link translations with Polylang (**Languages** menu and the language
-  box on each page or project).
-- **Account pages:** Login (`/account/`), Register (`/register/`), Forgot password
-  (`/forgot-password/`) and My Account (`/my-account/`) are ordinary pages using the theme's
-  *Account* templates.
+- **Projects, team, FAQs, testimonials:** their own menus in the dashboard.
+- **Contact details, homepage text, footer logo, colours:** **Appearance → Customize → Premium Homes settings**.
+- **Header logo and site icon:** **Appearance → Customize → Site Identity**.
+- **Bangla versions:** Polylang (**Languages** menu and the language box on each page).
 
-## Theme translations
+## Publishing to the live site
 
-The theme's own Bangla strings are listed in `wp-content/themes/premiumhomes/languages/build-bn.php`.
-After editing that list, rebuild `bn_BD.po` and `bn_BD.mo`:
+### 1. Generate the publish files
 
-```
-wp eval-file wp-content/themes/premiumhomes/languages/build-bn.php
-```
+Start **MySQL** in the XAMPP Control Panel, then run in PowerShell:
 
-## Deploying to a server
-
-The live site is **http://www.symbiotechpropertiesandconstructionbd.wuaze.com** (InfinityFree).
-
-### 1. Build the package (on your PC)
-
-With XAMPP's MySQL running, in PowerShell:
 ```
 powershell -ExecutionPolicy Bypass -File C:\xampp\htdocs\premiumhomes\deploy\package.ps1
 ```
-This creates `C:\xampp\htdocs\premiumhomes-deploy\`:
 
-| File | What it is |
+It creates `C:\xampp\htdocs\premiumhomes-deploy\`:
+
+| File | Contents |
 |---|---|
-| `site-files.zip` | All site files (no git data, no local `wp-config.php`) |
-| `database.sql` | A copy of the local database with every link already changed to the live address. Settings stored by WordPress and plugins are changed safely, so nothing breaks. Your local database is not touched. |
-| `wp-config.php` | Live-server config template with the live address filled in |
+| `site-files.zip` | All site files (without `.git`, `deploy`, `wp-config.php`, logs and `.sql` files) |
+| `database.sql` | A copy of the local database with all links changed to the live address |
+| `wp-config.php` | Live config template with the live address already set |
 
-To publish somewhere else, add `-SiteUrl https://www.example.com`.
+To publish to another address, add `-SiteUrl https://www.example.com`.
 
 ### 2. Upload (InfinityFree control panel)
 
-1. **Files:** in the file manager, open `htdocs`, choose **Upload → Zip & Extract** and pick
-   `site-files.zip`. Keep the server's own `wp-config.php`.
-2. **Database:** in phpMyAdmin, open the site database, select all tables → **Drop**, then
-   **Import** `database.sql`.
-3. **First time only:** fill in the database details and fresh keys in the generated
-   `wp-config.php` and upload it to `htdocs`. The live server's copy must keep `$table_prefix = 'wp_'`
-   and these two lines (above "That's all, stop editing!"):
-   ```php
-   define( 'WP_HOME', 'http://www.symbiotechpropertiesandconstructionbd.wuaze.com' );
-   define( 'WP_SITEURL', 'http://www.symbiotechpropertiesandconstructionbd.wuaze.com' );
+1. **File Manager:** open `htdocs` → **Upload → Zip & Extract** → `site-files.zip`.
+2. **phpMyAdmin:** select all tables → **Drop**, then **Import** `database.sql`.
+3. **First time only:** fill in the database details and security keys in the generated
+   `wp-config.php` and upload it to `htdocs`. Later uploads leave it in place.
+
+### Notes
+
+- Importing `database.sql` replaces the whole live database, including leads and accounts made on the
+  live site. Export a backup first. For theme-only changes, upload just
+  `wp-content/themes/premiumhomes/`.
+- InfinityFree rejects files over 10 MB, so `wp-includes/js/dist/script-modules/vips/worker.min.js`
+  won't upload. The site works without it.
+
+## Moving the live site to another server
+
+The live site has the real data (leads, accounts, edits, new images), so first copy it back to
+local, then publish from local as usual.
+
+1. **Back up the live site**
+   - Live phpMyAdmin → **Export** → save as `live.sql`.
+   - With FTP (e.g. FileZilla), download `htdocs/wp-content/uploads` into
+     `C:\xampp\htdocs\premiumhomes\wp-content\uploads`, overwriting.
+2. **Load it into local**
+   - Local phpMyAdmin → `premiumhomes` → select all tables → **Drop**, then **Import** `live.sql`.
+   - Change the links back to the local address:
+     ```
+     C:\xampp\php\php.exe C:\xampp\htdocs\premiumhomes\deploy\search-replace.php --db=premiumhomes --from=http://www.symbiotechpropertiesandconstructionbd.wuaze.com --to=http://localhost:8080/premiumhomes
+     ```
+   - Check http://localhost:8080/premiumhomes shows the latest content.
+3. **Build for the new server**
    ```
-4. Open the site in a private window. No search-replace plugin or permalink saving is needed.
+   powershell -ExecutionPolicy Bypass -File C:\xampp\htdocs\premiumhomes\deploy\package.ps1 -SiteUrl https://www.newdomain.com
+   ```
+4. **Upload** as in "Publishing to the live site", including the first-time `wp-config.php` step.
+5. **Switch over:** for the same domain, point its DNS to the new host. Then set up WP Mail SMTP
+   and test the contact form.
 
-### Good to know
-
-- `.htaccess` works both locally (in `/premiumhomes/`) and at a domain root, so the same file is
-  uploaded everywhere. The theme stops WordPress from rewriting it.
-- **Once the site is live, its database is the real one.** Importing `database.sql` again replaces
-  everything on the live site (new leads, edits made in the live admin). For code-only changes,
-  upload just the changed files, e.g. `wp-content/themes/premiumhomes/`.
-- InfinityFree limits single files to 10 MB, so WordPress's 14 MB
-  `wp-includes/js/dist/script-modules/vips/worker.min.js` isn't uploaded. Media uploads still work.
-- Moving to HTTPS later: build with `-SiteUrl https://…`, and change `WP_HOME`/`WP_SITEURL` on the server.
-- Set up outgoing mail in **WP Mail SMTP** on the live site so form notifications are delivered.
+Make no changes on the old site between step 1 and the switch, or they will be lost.
