@@ -192,7 +192,15 @@ a.badge:hover { color: inherit; filter: brightness(1.08); }
 .main-nav .menu a { display: block; padding: 10px 12px; border-radius: var(--radius-sm); color: var(--ink); font-weight: 500; font-size: .95rem; position: relative; }
 .main-nav .menu a::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 4px; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .25s var(--ease); }
 .main-nav .menu a:hover::after, .main-nav .current-menu-item > a::after, .main-nav .current_page_item > a::after, .main-nav .current-menu-ancestor > a::after { transform: scaleX(1); }
-.main-nav .menu .sub-menu { display: none; }
+/* Dropdown (a menu item with sub-items, e.g. Division) */
+.main-nav .menu .menu-item-has-children { position: relative; }
+.main-nav .menu .menu-item-has-children > a { padding-right: 22px; }
+.main-nav .menu .menu-item-has-children > a::before { content: ""; position: absolute; right: 8px; top: 50%; width: 6px; height: 6px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-70%) rotate(45deg); transition: transform .25s var(--ease); }
+.main-nav .menu .sub-menu { position: absolute; top: 100%; left: 0; z-index: 60; min-width: 250px; margin: 0; padding: 8px; list-style: none; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .2s var(--ease), transform .2s var(--ease), visibility .2s; }
+.main-nav .menu .menu-item-has-children:hover > .sub-menu, .main-nav .menu .menu-item-has-children:focus-within > .sub-menu { opacity: 1; visibility: visible; transform: none; }
+.main-nav .menu .sub-menu a { padding: 10px 12px; border-radius: var(--radius-sm); text-transform: none; font-size: 14px; letter-spacing: 0; white-space: nowrap; }
+.main-nav .menu .sub-menu a::after, .main-nav .menu .sub-menu a::before { display: none; }
+.main-nav .menu .sub-menu a:hover, .main-nav .menu .sub-menu .current-menu-item > a { background: var(--brand-50); color: var(--brand-800); }
 .main-nav__extra { display: none; }
 
 .wishlist-link .icon { width: 22px; height: 22px; }
@@ -1360,3 +1368,14 @@ a.mp-support__item:hover { background: rgba(255, 255, 255, .14); color: #fff; }
 .palette-picker__item[aria-checked="true"] { background: var(--brand-50); color: var(--brand-800); font-weight: 600; }
 .palette-picker__item[aria-checked="true"]::after { content: "✓"; margin-left: auto; color: var(--brand-800); }
 .palette-picker__swatch { flex: none; width: 22px; height: 22px; border-radius: 50%; background: linear-gradient(135deg, var(--sw-a) 50%, var(--sw-b) 50%); box-shadow: 0 0 0 1px rgba(0, 0, 0, .08); }
+
+/* Dropdown on phones and tablets: sub-items open below their parent when tapped */
+@media (max-width: 1024px) {
+  .main-nav .menu .menu-item-has-children > a { padding-right: 28px; }
+  .main-nav .menu .menu-item-has-children > a::before { display: block; right: 8px; }
+  .main-nav .menu .menu-item-has-children.is-open > a::before { transform: translateY(-30%) rotate(-135deg); }
+  .main-nav .menu .sub-menu { position: static; display: none; min-width: 0; padding: 0 0 0 16px; border: 0; border-radius: 0; box-shadow: none; background: none; opacity: 1; visibility: visible; transform: none; transition: none; }
+  .main-nav .menu .is-open > .sub-menu { display: block; }
+  .main-nav .menu .sub-menu a { padding: 14px 4px; font-size: 1rem; border-bottom: 1px solid var(--line); border-radius: 0; white-space: normal; }
+  .main-nav .menu .sub-menu a:hover { background: none; }
+}

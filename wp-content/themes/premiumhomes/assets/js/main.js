@@ -24,7 +24,19 @@
   }
   if (toggle) {
     toggle.addEventListener('click', () => setNav(!document.body.classList.contains('nav-open')));
-    nav.addEventListener('click', (e) => { if (e.target.closest('a')) setNav(false); });
+    nav.addEventListener('click', (e) => {
+      const a = e.target.closest('a');
+      if (!a) return;
+      const item = a.parentElement;
+      // On phones, tapping a parent item (e.g. Division) opens its sub-items instead of leaving the page
+      if (item.classList.contains('menu-item-has-children') && window.matchMedia('(max-width: 1024px)').matches) {
+        e.preventDefault();
+        a.setAttribute('aria-expanded', String(item.classList.toggle('is-open')));
+        return;
+      }
+      if (a.getAttribute('href') === '#') { e.preventDefault(); return; }
+      setNav(false);
+    });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setNav(false); });
     window.matchMedia('(min-width: 1025px)').addEventListener('change', (m) => { if (m.matches) { setNav(false); nav.style.top = ''; } });
   }
