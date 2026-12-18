@@ -44,13 +44,20 @@ $slides = ph_hero_slides();
         <p><?php echo esc_html(ph_opt('ph_intro_text')); ?></p>
     </div>
     <?php
-    $half = (int) ceil(count($with_image) / 2);
-    $rows = [array_slice($with_image, 0, $half), array_slice($with_image, $half)];
+    // Split the projects evenly over the number of rows set in Customize → Homepage texts
+    $row_count = min(max(0, (int) ph_opt('ph_marquee_rows')), count($with_image));
+    $rows = [];
+    for ($r = 0, $start = 0; $r < $row_count; $r++) {
+        $size = intdiv(count($with_image), $row_count) + ($r < count($with_image) % $row_count ? 1 : 0);
+        $rows[] = array_slice($with_image, $start, $size);
+        $start += $size;
+    }
     foreach ($rows as $r => $row) :
-        if (!$row) {
-            continue;
+        // Repeat a short row so the strip always fills the screen while it scrolls
+        for ($base = $row; count($row) < 8;) {
+            $row = array_merge($row, $base);
         } ?>
-        <div class="marquee<?php echo $r ? ' marquee--reverse' : ''; ?>" aria-hidden="<?php echo $r ? 'true' : 'false'; ?>">
+        <div class="marquee<?php echo $r % 2 ? ' marquee--reverse' : ''; ?>" aria-hidden="<?php echo $r ? 'true' : 'false'; ?>">
             <div class="marquee__track">
                 <?php for ($copy = 0; $copy < 2; $copy++) :
                     foreach ($row as $p) : ?>
@@ -72,7 +79,7 @@ $communities = get_terms(['taxonomy' => 'project_location', 'hide_empty' => true
     <div class="container">
         <div class="hsec__head">
             <div>
-                <h2 class="hsec__title"><?php esc_html_e('Projects by Community', 'premiumhomes'); ?></h2>
+                <h2 class="hsec__title"><?php echo esc_html(ph_opt('ph_community_title') ?: __('Projects by Community', 'premiumhomes')); ?></h2>
             </div>
         </div>
         <?php if (!is_wp_error($communities) && $communities) : ?>
@@ -114,15 +121,18 @@ $communities = get_terms(['taxonomy' => 'project_location', 'hide_empty' => true
     </div>
 </section>
 
-<?php /* 4. Find where you want to live */ ?>
+<?php /* 4. Find where you want to live */
+if (ph_home_section_on('find')) : ?>
 <section class="find-where">
     <div class="container">
         <h2><?php echo esc_html(ph_opt('ph_find_title')); ?></h2>
         <p><?php echo esc_html(ph_opt('ph_find_text')); ?></p>
     </div>
 </section>
+<?php endif; ?>
 
 <?php /* 5. Featured properties */
+if (ph_home_section_on('featured')) :
 $featured = array_values(array_filter($with_image, function ($p) {
     $s = ph_first_term('project_status', $p->ID);
     return !$s || ph_term_key($s) !== 'sold-out';
@@ -160,10 +170,12 @@ $featured = array_values(array_filter($with_image, function ($p) {
         </div>
     </div>
 </section>
+<?php endif; ?>
 
 <?php /* 6. Client reviews (videos) + stats */
-$reviews = !ph_section_on('reviews') ? [] : get_posts(['post_type' => 'testimonial', 'posts_per_page' => 12, 'orderby' => ['menu_order' => 'ASC', 'date' => 'DESC']]);
-?>
+$reviews = !ph_section_on('reviews') || !ph_home_section_on('reviews') ? [] : get_posts(['post_type' => 'testimonial', 'posts_per_page' => 12, 'orderby' => ['menu_order' => 'ASC', 'date' => 'DESC']]);
+$show_stats = ph_home_section_on('stats');
+if ($reviews || $show_stats) : ?>
 <section class="section section--tight hsec hsec--soft">
     <div class="container">
         <?php if ($reviews) : ?>
@@ -206,6 +218,7 @@ $reviews = !ph_section_on('reviews') ? [] : get_posts(['post_type' => 'testimoni
             </div>
         <?php endif; ?>
 
+        <?php if ($show_stats) : ?>
         <ul class="hstats">
             <?php
             $stat_icons = ['users', 'star', 'check', 'building'];
@@ -222,10 +235,13 @@ $reviews = !ph_section_on('reviews') ? [] : get_posts(['post_type' => 'testimoni
                 </li>
             <?php endfor; ?>
         </ul>
+        <?php endif; ?>
     </div>
 </section>
+<?php endif; ?>
 
-<?php /* 7. Progress of our projects */ ?>
+<?php /* 7. Progress of our projects */
+if (ph_home_section_on('progress')) : ?>
 <section class="section section--tight hsec">
     <div class="container">
         <div class="find-where find-where--inline">
@@ -253,6 +269,7 @@ $reviews = !ph_section_on('reviews') ? [] : get_posts(['post_type' => 'testimoni
         </div>
     </div>
 </section>
+<?php endif; ?>
 
 <?php /* 8. Latest blog posts */
 $posts = ph_section_on('blog') ? get_posts(['post_type' => 'post', 'posts_per_page' => 12, 'ignore_sticky_posts' => true]) : [];
@@ -261,8 +278,11 @@ if ($posts) : ?>
     <div class="container">
         <div class="hsec__head">
             <div>
-                <h2 class="hsec__title"><?php esc_html_e('Latest Blog Posts', 'premiumhomes'); ?></h2>
-                <p class="hsec__sub"><?php esc_html_e('Rest Assured, check everything in live to make yourself comfortable', 'premiumhomes'); ?></p>
+                <h2 class="hsec__title"><?php echo esc_html(ph_opt('ph_blog_title') ?: __('Latest Blog Posts', 'premiumhomes')); ?></h2>
+                <?php $blog_sub = ph_opt('ph_blog_text') ?: __('Rest Assured, check everything in live to make yourself comfortable', 'premiumhomes');
+                if (trim($blog_sub) !== '-') : ?>
+                    <p class="hsec__sub"><?php echo esc_html($blog_sub); ?></p>
+                <?php endif; ?>
             </div>
             <div class="hsec__nav hsec__nav--inline">
                 <button type="button" class="sq-btn" data-carousel-prev="blog" aria-label="<?php esc_attr_e('Previous', 'premiumhomes'); ?>"><?php echo ph_icon('arrow-left'); ?></button>

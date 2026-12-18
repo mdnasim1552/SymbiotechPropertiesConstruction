@@ -18,7 +18,7 @@ function ph_defaults(): array
     return [
         'ph_phone'        => '+880 1333-321333',
         'ph_whatsapp'     => '+8801333321333',
-        'ph_email'        => 'symbiotech.spc@gmail.com',
+        'ph_email'        => 'info@symbiotechgroup.com',
         'ph_address'      => '1052/1 Shopno Bilash Tower (A1), Nayagaon, Ghatarchar, Keraniganj, Dhaka-1312',
         'ph_hours'        => '',
         'ph_lead_email'   => '',
@@ -42,6 +42,7 @@ function ph_defaults(): array
 
         // Homepage
         'ph_intro_title'  => 'YOUR DREAM HOME AWAITS',
+        'ph_marquee_rows' => '2',
         'ph_intro_text'   => 'Symbiotech Properties and Construction BD is a visionary real estate company dedicated to creating modern, community-focused living spaces. With a commitment to affordability, transparency, and smart innovation, we design homes where families feel secure, connected, and proud to belong.',
         'ph_find_title'   => 'FIND WHERE YOU WANT TO LIVE',
         'ph_find_text'    => "Symbiotech's vast range of developments are ongoing. Your home is a place that enlivens you. With all that Dhaka has to offer, choose a community that fits your lifestyle.",
@@ -69,9 +70,14 @@ function ph_defaults(): array
         'ph_cta_button'   => 'Schedule a Consultation',
 
         // Footer
-        'ph_footer_text'  => 'Empowering communities through compassion and dedication to making a positive difference.',
+        'ph_footer_text'  => 'Building Stronger Communities Through Care, Commitment and Purpose.',
+        'ph_quickmenu_title'  => 'Quick Menu',
+        'ph_phone_label'      => 'Mobile:',
+        'ph_newsletter_title' => 'Stay Connected',
+        'ph_newsletter_placeholder' => 'Enter Your Email Address',
+        'ph_newsletter_button' => 'Join Us',
         'ph_feedback_url' => '',
-        'ph_newsletter_text' => 'Stay updated with our latest news and promotions.',
+        'ph_newsletter_text' => 'Stay Connected with Our Latest News, Updates and Developments.',
         'ph_copyright'       => '',
         'ph_app_title'    => 'Mobile App',
         'ph_app_text'     => 'Get Your Own Home Through Us',
@@ -85,14 +91,14 @@ function ph_defaults(): array
 function ph_translatable_opts(): array
 {
     return [
-        'ph_address', 'ph_hours', 'ph_intro_title', 'ph_intro_text',
+        'ph_address', 'ph_hours', 'ph_intro_title', 'ph_intro_text', 'ph_community_title', 'ph_blog_title', 'ph_blog_text',
         'ph_stat1_num', 'ph_stat1_label', 'ph_stat2_num', 'ph_stat2_label',
         'ph_stat3_num', 'ph_stat3_label', 'ph_stat4_num', 'ph_stat4_label',
         'ph_nature_label', 'ph_predictor_label', 'ph_login_label',
         'ph_find_title', 'ph_find_text', 'ph_progress_title', 'ph_progress_text',
         'ph_progress1_title', 'ph_progress1_sub', 'ph_progress2_title', 'ph_progress2_sub', 'ph_progress3_title', 'ph_progress3_sub',
         'ph_cta_title', 'ph_cta_text', 'ph_cta_button',
-        'ph_footer_text', 'ph_newsletter_text', 'ph_copyright', 'ph_app_title', 'ph_app_text', 'ph_app_cta',
+        'ph_footer_text', 'ph_newsletter_text', 'ph_quickmenu_title', 'ph_phone_label', 'ph_newsletter_title', 'ph_newsletter_placeholder', 'ph_newsletter_button', 'ph_copyright', 'ph_app_title', 'ph_app_text', 'ph_app_cta',
         'ph_support_hours', 'ph_support_office',
     ];
 }
@@ -514,12 +520,21 @@ function ph_palette(): string
     return isset(ph_palettes()[$p]) ? $p : 'symbiotech';
 }
 
+/** Is the colour button shown in the header? (Appearance → Customize → Theme colours) */
+function ph_palette_picker_on(): bool
+{
+    return (bool) get_theme_mod('ph_palette_picker', true);
+}
+
 /** <meta theme-color> plus a tiny script that applies the visitor's saved palette before the page paints. */
 function ph_palette_head(): void
 {
     $palettes = ph_palettes();
     $colors   = array_map(fn($p) => $p[1], $palettes);
     printf('<meta name="theme-color" content="%s">' . "\n", esc_attr($colors[ph_palette()]));
+    if (!ph_palette_picker_on()) {
+        return; // no colour button: everyone sees the default palette, earlier choices are ignored
+    }
     echo '<script>(function(){try{var c=' . wp_json_encode($colors) . ',p=localStorage.getItem("ph_palette");'
         . 'if(p&&c[p]){document.documentElement.setAttribute("data-palette",p);document.querySelector(\'meta[name="theme-color"]\').content=c[p];}}catch(e){}})();</script>' . "\n";
 }
@@ -527,6 +542,9 @@ function ph_palette_head(): void
 /** The colour picker button shown in the header. */
 function ph_palette_picker(string $class = ''): void
 {
+    if (!ph_palette_picker_on()) {
+        return;
+    }
     $current = ph_palette();
     ?>
     <div class="palette-picker <?php echo esc_attr($class); ?>" data-palette-picker>

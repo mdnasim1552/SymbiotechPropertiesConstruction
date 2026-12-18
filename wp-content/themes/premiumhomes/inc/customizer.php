@@ -53,6 +53,10 @@ add_action('customize_register', function (WP_Customize_Manager $wp) {
         'ph_home' => [__('Homepage texts', 'premiumhomes'), [
             'ph_intro_title' => [__('Intro heading', 'premiumhomes'), 'text'],
             'ph_intro_text'  => [__('Intro text', 'premiumhomes'), 'textarea'],
+            'ph_marquee_rows' => [__('Scrolling project rows below the intro (0 = hide)', 'premiumhomes'), 'number'],
+            'ph_community_title' => [__('"Projects by Community" heading (empty = default)', 'premiumhomes'), 'text'],
+            'ph_blog_title'      => [__('"Latest Blog Posts" heading (empty = default)', 'premiumhomes'), 'text'],
+            'ph_blog_text'       => [__('"Latest Blog Posts" text (empty = default, - = no text)', 'premiumhomes'), 'textarea'],
             'ph_find_title'  => [__('"Find where you want to live" heading', 'premiumhomes'), 'text'],
             'ph_find_text'   => [__('"Find where you want to live" text', 'premiumhomes'), 'textarea'],
             'ph_stat1_num'   => [__('Stat 1 number', 'premiumhomes'), 'text'],
@@ -86,9 +90,14 @@ add_action('customize_register', function (WP_Customize_Manager $wp) {
         'ph_footer' => [__('Footer', 'premiumhomes'), [
             'ph_logo_light'      => [__('Footer logo (white)', 'premiumhomes'), 'image'],
             'ph_footer_text'     => [__('Footer text', 'premiumhomes'), 'textarea'],
+            'ph_quickmenu_title' => [__('Quick Menu heading', 'premiumhomes'), 'text'],
+            'ph_phone_label'     => [__('Phone label in Contact Us (e.g. Mobile:)', 'premiumhomes'), 'text'],
+            'ph_newsletter_title' => [__('Newsletter heading', 'premiumhomes'), 'text'],
             'ph_feedback_qr'     => [__('Feedback QR code image', 'premiumhomes'), 'image'],
             'ph_feedback_url'    => [__('"Give Feedback" link (empty = contact page)', 'premiumhomes'), 'url'],
             'ph_newsletter_text' => [__('Newsletter text', 'premiumhomes'), 'text'],
+            'ph_newsletter_placeholder' => [__('Newsletter email box placeholder', 'premiumhomes'), 'text'],
+            'ph_newsletter_button' => [__('Newsletter button text', 'premiumhomes'), 'text'],
             'ph_copyright'       => [__('Copyright text, shown after "© year" (empty = Site Title. All rights reserved.)', 'premiumhomes'), 'text'],
             'ph_app_title'       => [__('App block heading', 'premiumhomes'), 'text'],
             'ph_app_text'        => [__('App block text', 'premiumhomes'), 'text'],
@@ -106,6 +115,7 @@ add_action('customize_register', function (WP_Customize_Manager $wp) {
                 'email'    => 'sanitize_email',
                 'textarea' => 'sanitize_textarea_field',
                 'image'    => 'absint',
+                'number'   => fn($v) => min(10, absint($v)),
                 default    => 'sanitize_text_field',
             };
             $wp->add_setting($key, [
@@ -115,7 +125,8 @@ add_action('customize_register', function (WP_Customize_Manager $wp) {
             if ($type === 'image') {
                 $wp->add_control(new WP_Customize_Media_Control($wp, $key, ['label' => $label, 'section' => $section, 'mime_type' => 'image']));
             } else {
-                $wp->add_control($key, ['label' => $label, 'section' => $section, 'type' => $type]);
+                $wp->add_control($key, ['label' => $label, 'section' => $section, 'type' => $type]
+                    + ($type === 'number' ? ['input_attrs' => ['min' => 0, 'max' => 10, 'step' => 1]] : []));
             }
         }
     }
@@ -132,5 +143,15 @@ add_action('customize_register', function (WP_Customize_Manager $wp) {
         'section'     => 'ph_colors',
         'type'        => 'radio',
         'choices'     => array_map(fn($p) => $p[0], ph_palettes()),
+    ]);
+    $wp->add_setting('ph_palette_picker', [
+        'default'           => true,
+        'sanitize_callback' => fn($v) => (bool) $v,
+    ]);
+    $wp->add_control('ph_palette_picker', [
+        'label'       => __('Show the colour button in the header', 'premiumhomes'),
+        'description' => __('When hidden, every visitor sees the default colour palette above.', 'premiumhomes'),
+        'section'     => 'ph_colors',
+        'type'        => 'checkbox',
     ]);
 });

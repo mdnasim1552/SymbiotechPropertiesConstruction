@@ -24,6 +24,25 @@ function ph_section_on(string $key): bool
     return (bool) get_theme_mod("ph_show_{$key}", true);
 }
 
+/** Homepage blocks that can be hidden (Customize → Show / hide pages). */
+function ph_home_sections(): array
+{
+    return [
+        'find'     => __('the "Find where you want to live" block', 'premiumhomes'),
+        'featured' => __('the "Featured Properties" block', 'premiumhomes'),
+        'reviews'  => __('the "Client Reviews" block', 'premiumhomes'),
+        'stats'    => __('the numbers row (happy clients, projects…)', 'premiumhomes'),
+        'progress' => __('the "Progress of our projects" block', 'premiumhomes'),
+        'cta'      => __('the "Ready to find your dream home?" box', 'premiumhomes'),
+    ];
+}
+
+/** Is this homepage block switched on? */
+function ph_home_section_on(string $key): bool
+{
+    return (bool) get_theme_mod("ph_home_{$key}", true);
+}
+
 /** Is the header's Login / My Account button switched on? */
 function ph_account_button_on(): bool
 {
@@ -132,6 +151,15 @@ add_action('customize_register', function (WP_Customize_Manager $wp) {
         $wp->add_control("ph_show_{$key}", [
             /* translators: %s: section name, e.g. Blog */
             'label'   => sprintf(__('Show %s', 'premiumhomes'), $label),
+            'section' => 'ph_sections',
+            'type'    => 'checkbox',
+        ]);
+    }
+    foreach (ph_home_sections() as $key => $label) {
+        $wp->add_setting("ph_home_{$key}", ['default' => true, 'sanitize_callback' => fn($v) => (bool) $v]);
+        $wp->add_control("ph_home_{$key}", [
+            /* translators: %s: homepage block, e.g. the "Featured Properties" block */
+            'label'   => sprintf(__('Show %s on the homepage', 'premiumhomes'), $label),
             'section' => 'ph_sections',
             'type'    => 'checkbox',
         ]);

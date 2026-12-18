@@ -5,7 +5,7 @@ $feedback    = ph_opt_url('ph_feedback_url') ?: ph_page_url('contact');
 ?>
 </main>
 
-<?php if (is_front_page()) : // Their site shows this box on the homepage only. ?>
+<?php if (is_front_page() && ph_home_section_on('cta')) : // Homepage only; can be hidden in Customize → Show / hide pages ?>
 <section class="cta-box-wrap">
     <div class="container">
         <div class="cta-box">
@@ -43,7 +43,7 @@ $feedback    = ph_opt_url('ph_feedback_url') ?: ph_page_url('contact');
 
         <?php if (ph_footer_menu_on()) : ?>
         <div>
-            <h3 class="site-footer__title"><?php esc_html_e('Quick Menu', 'premiumhomes'); ?></h3>
+            <h3 class="site-footer__title"><?php echo esc_html(ph_opt('ph_quickmenu_title')); ?></h3>
             <?php
             wp_nav_menu([
                 'theme_location' => 'footer',
@@ -60,7 +60,7 @@ $feedback    = ph_opt_url('ph_feedback_url') ?: ph_page_url('contact');
             <h3 class="site-footer__title"><?php esc_html_e('Contact Us', 'premiumhomes'); ?></h3>
             <ul class="footer-contact">
                 <li><?php echo ph_icon('pin'); ?><span><strong><?php esc_html_e('Address:', 'premiumhomes'); ?></strong><?php echo esc_html(ph_opt('ph_address')); ?></span></li>
-                <li><?php echo ph_icon('phone'); ?><span><strong><?php esc_html_e('Phone:', 'premiumhomes'); ?></strong><a href="<?php echo esc_attr(ph_tel(ph_opt('ph_phone'))); ?>"><?php echo esc_html(ph_opt('ph_phone')); ?></a></span></li>
+                <li><?php echo ph_icon('phone'); ?><span><strong><?php echo esc_html(ph_opt('ph_phone_label')); ?></strong><a href="<?php echo esc_attr(ph_tel(ph_opt('ph_phone'))); ?>"><?php echo esc_html(ph_opt('ph_phone')); ?></a></span></li>
                 <li><?php echo ph_icon('mail'); ?><span><strong><?php esc_html_e('Email:', 'premiumhomes'); ?></strong><a href="mailto:<?php echo esc_attr(ph_opt('ph_email')); ?>"><?php echo esc_html(ph_opt('ph_email')); ?></a></span></li>
                 <?php if (ph_opt('ph_hours')) : ?>
                     <li><?php echo ph_icon('clock'); ?><span><?php echo esc_html(ph_opt('ph_hours')); ?></span></li>
@@ -69,16 +69,16 @@ $feedback    = ph_opt_url('ph_feedback_url') ?: ph_page_url('contact');
         </div>
 
         <div>
-            <h3 class="site-footer__title"><?php esc_html_e('Newsletter', 'premiumhomes'); ?></h3>
+            <h3 class="site-footer__title"><?php echo esc_html(ph_opt('ph_newsletter_title')); ?></h3>
             <p class="site-footer__small"><?php echo esc_html(ph_opt('ph_newsletter_text')); ?></p>
             <form class="newsletter" method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>" data-newsletter-form novalidate>
                 <input type="hidden" name="action" value="ph_subscribe">
                 <input type="hidden" name="ph_nonce" value="<?php echo esc_attr(wp_create_nonce('ph_public')); ?>">
                 <input type="hidden" name="lang" value="<?php echo esc_attr(ph_current_lang()); ?>">
                 <div class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="ph_hp" value="" tabindex="-1" autocomplete="one-time-code"></label></div>
-                <label class="screen-reader-text" for="nl-email"><?php esc_html_e('Your email address', 'premiumhomes'); ?></label>
-                <input id="nl-email" type="email" name="email" required autocomplete="email" placeholder="<?php esc_attr_e('Your email address', 'premiumhomes'); ?>">
-                <button type="submit" class="btn btn--emerald btn--block"><?php echo ph_icon('arrow-right'); ?> <?php esc_html_e('Subscribe', 'premiumhomes'); ?></button>
+                <label class="screen-reader-text" for="nl-email"><?php echo esc_html(ph_opt('ph_newsletter_placeholder')); ?></label>
+                <input id="nl-email" type="email" name="email" required autocomplete="email" placeholder="<?php echo esc_attr(ph_opt('ph_newsletter_placeholder')); ?>">
+                <button type="submit" class="btn btn--emerald btn--block"><?php echo ph_icon('arrow-right'); ?> <?php echo esc_html(ph_opt('ph_newsletter_button')); ?></button>
                 <p class="newsletter__status" role="status" aria-live="polite" data-newsletter-status></p>
             </form>
         </div>
